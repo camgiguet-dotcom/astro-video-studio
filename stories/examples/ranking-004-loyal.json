@@ -12,7 +12,7 @@
   {"rank":1,"sign":"taurus","level":5,"prop":{"beats":[
     {"type":"person","mood":"happy","glow":true,"bubble":{"at":"same","text":"same order since 2014"}},
     {"type":"form","at":"replace","title":"NEW BEST FRIEND","kicker":"APPLICATION","stamp":"DENIED","stampAt":"never"},
-    {"type":"crowd","at":"last","n":4,"star":2,"starAt":"still","starMood":"happy"}]}}
+    {"type":"crowd","at":"everyone","n":4,"star":2,"starAt":"still","starMood":"happy"}]}}
  ],
  "scenes":[
   {"id":"intro","text":"Official ranking. The three most loyal signs. And number one is a secret."},
