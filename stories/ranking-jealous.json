@@ -1,0 +1,24 @@
+{
+  "format": "ranking",
+  "series": "OFFICIAL RANKING",
+  "number": "001",
+  "title": ["THE 3 MOST", "JEALOUS", "SIGNS"],
+  "trait": "JEALOUSY LEVEL",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "ranks": [
+    {"rank": 3, "sign": "leo", "level": 3, "prop": "dog"},
+    {"rank": 2, "sign": "taurus", "fake": "cancer", "level": 4, "prop": "calendar"},
+    {"rank": 1, "sign": "scorpio", "level": 5, "prop": "phone"}
+  ],
+  "scenes": [
+    {"id": "intro", "text": "Official ranking. The three most jealous signs."},
+    {"id": "r3", "text": "Number three... Leo."},
+    {"id": "r3story", "text": "Not jealous of your ex. Jealous of anyone getting more attention than them. Even your dog."},
+    {"id": "r2", "text": "Number two... Cancer? No, wait. Taurus."},
+    {"id": "r2story", "text": "They say it's fine. It's not fine. They remember the date, the time, and what you were wearing."},
+    {"id": "r1", "text": "And number one... obviously. Scorpio."},
+    {"id": "r1story", "text": "They already checked who liked your photo. At three in the morning. From a second account."},
+    {"id": "outro", "text": "Did your sign make the list? Write it in the comments."}
+  ]
+}

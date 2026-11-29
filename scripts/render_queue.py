@@ -1,0 +1,60 @@
+"""Fabrique toutes les histoires en attente : stories/queue/*.json -> out/videos/<nom>.mp4 (+ .txt légende).
+
+TTS_ENGINE=chatterbox (défaut, voix la plus réelle) ou kokoro (léger, pour tester sur le Mac).
+Une histoire faite est déplacée dans stories/done/.
+"""
+import json, os, re, shutil, subprocess, sys, glob
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+ENGINE = os.environ.get('TTS_ENGINE', 'chatterbox')
+PY = os.environ.get('TTS_PY') or ('.venv-cb/bin/python' if ENGINE == 'chatterbox' else '.venv-tts/bin/python')
+SIGNS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo', 'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
+
+
+def check(story, name):
+    errs = []
+    ids = [s['id'] for s in story['scenes']]
+    for need in ['intro', 'r3', 'r3story', 'r2', 'r2story', 'r1', 'r1story', 'outro']:
+        if need not in ids:
+            errs.append(f'scène manquante: {need}')
+    for r in story.get('ranks', []):
+        for k in ('sign', 'fake'):
+            if r.get(k) and r[k] not in SIGNS:
+                errs.append(f'signe inconnu: {r[k]}')
+        txt = next((s['text'] for s in story['scenes'] if s['id'] == f"r{r['rank']}"), '')
+        for k in ('sign', 'fake'):
+            if r.get(k) and r[k].lower() not in txt.lower():
+                errs.append(f"r{r['rank']}: le texte doit prononcer « {r[k]} »")
+    if len(story.get('title', [])) != 3:
+        errs.append('title doit avoir 3 lignes')
+    if errs:
+        raise SystemExit(f'{name}: ' + ' ; '.join(errs))
+
+
+def run(cmd):
+    print('$', ' '.join(cmd), flush=True)
+    subprocess.run(cmd, check=True)
+
+
+os.makedirs('out/videos', exist_ok=True); os.makedirs('out/props', exist_ok=True); os.makedirs('stories/done', exist_ok=True)
+files = sorted(glob.glob('stories/queue/*.json'))
+if not files:
+    print('Aucune histoire en attente.'); sys.exit(0)
+made = []
+for f in files:
+    name = re.sub(r'[^a-z0-9-]', '-', os.path.splitext(os.path.basename(f))[0].lower())
+    story = json.load(open(f))
+    check(story, name)
+    if ENGINE == 'chatterbox':
+        run([PY, 'scripts/tts_chatterbox.py', f, name, story.get('voice_ref', 'voices/af_heart.wav')])
+    else:
+        run([PY, 'scripts/tts_kokoro.py', f, name])
+    v = json.load(open(f'public/{name}.json'))
+    json.dump({'v': v, 'story': story, 'voice': f'{name}.wav'}, open(f'out/props/{name}.json', 'w'))
+    run(['npx', 'remotion', 'render', 'src/index.jsx', 'Ranking', f'out/videos/{name}.mp4', f'--props=out/props/{name}.json', '--concurrency=' + os.environ.get('CONCURRENCY', '4')])
+    with open(f'out/videos/{name}.txt', 'w') as o:
+        o.write(story.get('caption', ' '.join(story['title']).title()) + '\n\n' + ' '.join(story.get('hashtags', ['#astrology', '#zodiac', '#zodiacsigns', '#horoscope'])) + '\n')
+    shutil.move(f, f'stories/done/{os.path.basename(f)}')
+    made.append(name)
+print('FAIT:', ', '.join(made))

@@ -1,0 +1,539 @@
+{
+ "words": [
+  {
+   "w": "Official",
+   "start": 0.25,
+   "end": 0.6,
+   "scene": "intro"
+  },
+  {
+   "w": "ranking",
+   "start": 0.6,
+   "end": 1.225,
+   "scene": "intro"
+  },
+  {
+   "w": "The",
+   "start": 1.325,
+   "end": 1.462,
+   "scene": "intro"
+  },
+  {
+   "w": "three",
+   "start": 1.462,
+   "end": 1.7,
+   "scene": "intro"
+  },
+  {
+   "w": "most",
+   "start": 1.7,
+   "end": 1.95,
+   "scene": "intro"
+  },
+  {
+   "w": "jealous",
+   "start": 1.95,
+   "end": 2.3,
+   "scene": "intro"
+  },
+  {
+   "w": "signs",
+   "start": 2.3,
+   "end": 2.975,
+   "scene": "intro"
+  },
+  {
+   "w": "Number",
+   "start": 3.705,
+   "end": 3.993,
+   "scene": "r3"
+  },
+  {
+   "w": "three",
+   "start": 3.993,
+   "end": 4.43,
+   "scene": "r3"
+  },
+  {
+   "w": "Leo",
+   "start": 4.605,
+   "end": 5.18,
+   "scene": "r3"
+  },
+  {
+   "w": "Not",
+   "start": 5.91,
+   "end": 6.147,
+   "scene": "r3story"
+  },
+  {
+   "w": "jealous",
+   "start": 6.147,
+   "end": 6.547,
+   "scene": "r3story"
+  },
+  {
+   "w": "of",
+   "start": 6.547,
+   "end": 6.622,
+   "scene": "r3story"
+  },
+  {
+   "w": "your",
+   "start": 6.622,
+   "end": 6.735,
+   "scene": "r3story"
+  },
+  {
+   "w": "ex",
+   "start": 6.735,
+   "end": 7.335,
+   "scene": "r3story"
+  },
+  {
+   "w": "Jealous",
+   "start": 7.485,
+   "end": 7.872,
+   "scene": "r3story"
+  },
+  {
+   "w": "of",
+   "start": 7.872,
+   "end": 7.96,
+   "scene": "r3story"
+  },
+  {
+   "w": "anyone",
+   "start": 7.96,
+   "end": 8.435,
+   "scene": "r3story"
+  },
+  {
+   "w": "getting",
+   "start": 8.435,
+   "end": 8.735,
+   "scene": "r3story"
+  },
+  {
+   "w": "more",
+   "start": 8.735,
+   "end": 8.935,
+   "scene": "r3story"
+  },
+  {
+   "w": "attention",
+   "start": 8.935,
+   "end": 9.385,
+   "scene": "r3story"
+  },
+  {
+   "w": "than",
+   "start": 9.385,
+   "end": 9.523,
+   "scene": "r3story"
+  },
+  {
+   "w": "them",
+   "start": 9.523,
+   "end": 9.96,
+   "scene": "r3story"
+  },
+  {
+   "w": "Even",
+   "start": 10.072,
+   "end": 10.385,
+   "scene": "r3story"
+  },
+  {
+   "w": "your",
+   "start": 10.385,
+   "end": 10.535,
+   "scene": "r3story"
+  },
+  {
+   "w": "dog",
+   "start": 10.535,
+   "end": 11.16,
+   "scene": "r3story"
+  },
+  {
+   "w": "Number",
+   "start": 11.865,
+   "end": 12.127,
+   "scene": "r2"
+  },
+  {
+   "w": "two",
+   "start": 12.127,
+   "end": 12.49,
+   "scene": "r2"
+  },
+  {
+   "w": "Cancer",
+   "start": 12.615,
+   "end": 13.19,
+   "scene": "r2"
+  },
+  {
+   "w": "No",
+   "start": 13.315,
+   "end": 13.465,
+   "scene": "r2"
+  },
+  {
+   "w": "wait",
+   "start": 13.502,
+   "end": 13.665,
+   "scene": "r2"
+  },
+  {
+   "w": "Taurus",
+   "start": 13.715,
+   "end": 14.415,
+   "scene": "r2"
+  },
+  {
+   "w": "They",
+   "start": 15.095,
+   "end": 15.245,
+   "scene": "r2story"
+  },
+  {
+   "w": "say",
+   "start": 15.245,
+   "end": 15.445,
+   "scene": "r2story"
+  },
+  {
+   "w": "it's",
+   "start": 15.445,
+   "end": 15.645,
+   "scene": "r2story"
+  },
+  {
+   "w": "fine",
+   "start": 15.645,
+   "end": 16.045,
+   "scene": "r2story"
+  },
+  {
+   "w": "It's",
+   "start": 16.12,
+   "end": 16.282,
+   "scene": "r2story"
+  },
+  {
+   "w": "not",
+   "start": 16.282,
+   "end": 16.495,
+   "scene": "r2story"
+  },
+  {
+   "w": "fine",
+   "start": 16.495,
+   "end": 17.17,
+   "scene": "r2story"
+  },
+  {
+   "w": "They",
+   "start": 17.32,
+   "end": 17.495,
+   "scene": "r2story"
+  },
+  {
+   "w": "remember",
+   "start": 17.495,
+   "end": 17.832,
+   "scene": "r2story"
+  },
+  {
+   "w": "the",
+   "start": 17.832,
+   "end": 17.92,
+   "scene": "r2story"
+  },
+  {
+   "w": "date",
+   "start": 17.92,
+   "end": 18.245,
+   "scene": "r2story"
+  },
+  {
+   "w": "the",
+   "start": 18.282,
+   "end": 18.37,
+   "scene": "r2story"
+  },
+  {
+   "w": "time",
+   "start": 18.37,
+   "end": 18.77,
+   "scene": "r2story"
+  },
+  {
+   "w": "and",
+   "start": 18.82,
+   "end": 18.945,
+   "scene": "r2story"
+  },
+  {
+   "w": "what",
+   "start": 18.945,
+   "end": 19.095,
+   "scene": "r2story"
+  },
+  {
+   "w": "you",
+   "start": 19.095,
+   "end": 19.182,
+   "scene": "r2story"
+  },
+  {
+   "w": "were",
+   "start": 19.182,
+   "end": 19.295,
+   "scene": "r2story"
+  },
+  {
+   "w": "wearing",
+   "start": 19.295,
+   "end": 19.92,
+   "scene": "r2story"
+  },
+  {
+   "w": "And",
+   "start": 20.6,
+   "end": 20.737,
+   "scene": "r1"
+  },
+  {
+   "w": "number",
+   "start": 20.737,
+   "end": 21.0,
+   "scene": "r1"
+  },
+  {
+   "w": "one",
+   "start": 21.0,
+   "end": 21.4,
+   "scene": "r1"
+  },
+  {
+   "w": "obviously",
+   "start": 21.525,
+   "end": 22.175,
+   "scene": "r1"
+  },
+  {
+   "w": "Scorpio",
+   "start": 22.262,
+   "end": 23.1,
+   "scene": "r1"
+  },
+  {
+   "w": "They",
+   "start": 23.78,
+   "end": 23.93,
+   "scene": "r1story"
+  },
+  {
+   "w": "already",
+   "start": 23.93,
+   "end": 24.317,
+   "scene": "r1story"
+  },
+  {
+   "w": "checked",
+   "start": 24.317,
+   "end": 24.617,
+   "scene": "r1story"
+  },
+  {
+   "w": "who",
+   "start": 24.617,
+   "end": 24.73,
+   "scene": "r1story"
+  },
+  {
+   "w": "liked",
+   "start": 24.73,
+   "end": 24.967,
+   "scene": "r1story"
+  },
+  {
+   "w": "your",
+   "start": 24.967,
+   "end": 25.08,
+   "scene": "r1story"
+  },
+  {
+   "w": "photo",
+   "start": 25.08,
+   "end": 25.705,
+   "scene": "r1story"
+  },
+  {
+   "w": "At",
+   "start": 25.83,
+   "end": 26.042,
+   "scene": "r1story"
+  },
+  {
+   "w": "three",
+   "start": 26.042,
+   "end": 26.292,
+   "scene": "r1story"
+  },
+  {
+   "w": "in",
+   "start": 26.292,
+   "end": 26.367,
+   "scene": "r1story"
+  },
+  {
+   "w": "the",
+   "start": 26.367,
+   "end": 26.455,
+   "scene": "r1story"
+  },
+  {
+   "w": "morning",
+   "start": 26.455,
+   "end": 27.055,
+   "scene": "r1story"
+  },
+  {
+   "w": "From",
+   "start": 27.155,
+   "end": 27.317,
+   "scene": "r1story"
+  },
+  {
+   "w": "a",
+   "start": 27.317,
+   "end": 27.38,
+   "scene": "r1story"
+  },
+  {
+   "w": "second",
+   "start": 27.38,
+   "end": 27.692,
+   "scene": "r1story"
+  },
+  {
+   "w": "account",
+   "start": 27.692,
+   "end": 28.38,
+   "scene": "r1story"
+  },
+  {
+   "w": "Did",
+   "start": 29.06,
+   "end": 29.172,
+   "scene": "outro"
+  },
+  {
+   "w": "your",
+   "start": 29.172,
+   "end": 29.322,
+   "scene": "outro"
+  },
+  {
+   "w": "sign",
+   "start": 29.322,
+   "end": 29.622,
+   "scene": "outro"
+  },
+  {
+   "w": "make",
+   "start": 29.622,
+   "end": 29.822,
+   "scene": "outro"
+  },
+  {
+   "w": "the",
+   "start": 29.822,
+   "end": 29.91,
+   "scene": "outro"
+  },
+  {
+   "w": "list",
+   "start": 29.91,
+   "end": 30.385,
+   "scene": "outro"
+  },
+  {
+   "w": "Write",
+   "start": 30.522,
+   "end": 30.747,
+   "scene": "outro"
+  },
+  {
+   "w": "it",
+   "start": 30.747,
+   "end": 30.822,
+   "scene": "outro"
+  },
+  {
+   "w": "in",
+   "start": 30.822,
+   "end": 30.897,
+   "scene": "outro"
+  },
+  {
+   "w": "the",
+   "start": 30.897,
+   "end": 30.985,
+   "scene": "outro"
+  },
+  {
+   "w": "comments",
+   "start": 30.985,
+   "end": 31.76,
+   "scene": "outro"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 3.405
+  },
+  {
+   "id": "r3",
+   "start": 3.405,
+   "end": 5.635
+  },
+  {
+   "id": "r3story",
+   "start": 5.635,
+   "end": 11.59
+  },
+  {
+   "id": "r2",
+   "start": 11.59,
+   "end": 14.845
+  },
+  {
+   "id": "r2story",
+   "start": 14.845,
+   "end": 20.35
+  },
+  {
+   "id": "r1",
+   "start": 20.35,
+   "end": 23.53
+  },
+  {
+   "id": "r1story",
+   "start": 23.53,
+   "end": 28.81
+  },
+  {
+   "id": "outro",
+   "start": 28.81,
+   "end": 32.19
+  }
+ ],
+ "duration": 32.99
+}

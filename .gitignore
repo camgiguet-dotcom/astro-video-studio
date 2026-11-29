@@ -1,0 +1,15 @@
+node_modules/
+.venv*/
+out/
+.DS_Store
+blender/
+public/blender
+public/ranking-*.wav
+public/ranking-*.json
+public/scorpion.*
+public/voice.mp3
+public/words.json
+src/AstroCity.jsx
+src/AstroBlender.jsx
+story.json
+story-scorpion.json
