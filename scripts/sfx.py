@@ -51,3 +51,19 @@ no = np.sin(2 * np.pi * 1046.5 * t) * env(n, 0.002, 0.08)
 no[int(0.12 * SR):] += (np.sin(2 * np.pi * 1568 * t) * env(n, 0.002, 0.12))[: n - int(0.12 * SR)]
 save('notif', no)
 print('sfx ok')
+
+# stamp (tampon : impact sourd + claquement)
+n = int(0.35 * SR); t = np.arange(n) / SR
+thump = np.sin(2 * np.pi * (140 * np.exp(-t * 20) + 55) * t) * env(n, 0.001, 0.09)
+clack = rng.standard_normal(n) * env(n, 0.0005, 0.012)
+save('stamp', thump + 0.5 * clack)
+
+# tada (révélation : arpège montant)
+n = int(1.2 * SR); t = np.arange(n) / SR
+tada = np.zeros(n)
+for i, f in enumerate([523.25, 659.25, 783.99, 1046.5]):
+    o = int(i * 0.08 * SR)
+    seg = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)) * env(n, 0.003, 0.5)
+    tada[o:] += seg[: n - o]
+save('tada', tada)
+print('sfx+ ok')

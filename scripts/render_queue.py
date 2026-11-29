@@ -15,17 +15,25 @@ SIGNS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo', 'libra', 'scorpi
 def check(story, name):
     errs = []
     ids = [s['id'] for s in story['scenes']]
-    for need in ['intro', 'r3', 'r3story', 'r2', 'r2story', 'r1', 'r1story', 'outro']:
+    need_ids = ['intro', 'r3', 'r3story', 'r2', 'r2story', 'r1', 'r1story', 'outro']
+    if story.get('mystery'):
+        need_ids += ['r1clues', 'reveal']
+    for need in need_ids:
         if need not in ids:
             errs.append(f'scène manquante: {need}')
     for r in story.get('ranks', []):
         for k in ('sign', 'fake'):
             if r.get(k) and r[k] not in SIGNS:
                 errs.append(f'signe inconnu: {r[k]}')
-        txt = next((s['text'] for s in story['scenes'] if s['id'] == f"r{r['rank']}"), '')
-        for k in ('sign', 'fake'):
-            if r.get(k) and r[k].lower() not in txt.lower():
-                errs.append(f"r{r['rank']}: le texte doit prononcer « {r[k]} »")
+        def txt_of(sid):
+            return next((s['text'] for s in story['scenes'] if s['id'] == sid), '')
+        real_sid = 'reveal' if (story.get('mystery') and r['rank'] == 1) else f"r{r['rank']}"
+        if r['sign'].lower() not in txt_of(real_sid).lower():
+            errs.append(f"{real_sid}: le texte doit prononcer « {r['sign']} »")
+        if r.get('fake') and r['fake'].lower() not in txt_of(f"r{r['rank']}").lower():
+            errs.append(f"r{r['rank']}: le texte doit prononcer « {r['fake']} »")
+        if story.get('mystery') and r['rank'] == 1 and r['sign'].lower() in (txt_of('r1') + txt_of('r1clues') + txt_of('r1story')).lower():
+            errs.append('mystère : le signe n°1 ne doit pas être prononcé avant la révélation')
     if len(story.get('title', [])) != 3:
         errs.append('title doit avoir 3 lignes')
     if errs:
