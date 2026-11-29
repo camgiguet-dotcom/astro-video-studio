@@ -1,6 +1,7 @@
 import { registerRoot, Composition, Still, staticFile } from 'remotion';
 import { ProfilePic, YoutubeBanner, LogoMark, LogoWide } from './Brand.jsx';
 import { Horoscope, About, Tarot } from './formats.jsx';
+import { Tarot2, Horoscope2 } from './formats2.jsx';
 import './fonts.js';
 import { Ranking } from './Ranking.jsx';
 import jealousV from '../public/jealous.json';
@@ -37,6 +38,12 @@ const Root = () => (
     defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
   <Composition id="Tarot" component={Tarot} durationInFrames={300} fps={FPS} width={1080} height={1920}
+    defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
+  <Composition id="Tarot2" component={Tarot2} durationInFrames={300} fps={FPS} width={1080} height={1920}
+    defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
+  <Composition id="Horoscope2" component={Horoscope2} durationInFrames={300} fps={FPS} width={1080} height={1920}
     defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
   <Still id="LogoMark" component={LogoMark} width={1080} height={1080} />
