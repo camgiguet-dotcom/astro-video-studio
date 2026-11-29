@@ -5,6 +5,7 @@ import { SIGNS, ORDER, G, INK, PAPER, YELLOW, RED, FONT, MONO, SYMBOL } from './
 import { Paper, Captions, Sfx, IdCard, DarkBg, Confetti, Cta } from './Ranking.jsx';
 import { Beats, Stamp, LINE, at as atWord } from './lineart.jsx';
 import { Prop } from './props.jsx';
+import { BgMusic } from './music.jsx';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const sceneOf = (v, id) => v.scenes.find((s) => s.id === id);
@@ -164,6 +165,7 @@ export const Horoscope = ({ v, story, voice }) => {
       
       <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
+      <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'sp' + x} name="spin" at={x - 0.05} fps={fps} volume={0.3} />)}
       {starts.map((x) => <Sfx key={'d' + x} name="ding" at={x + 0.6} fps={fps} volume={0.4} />)}
       {starts.map((x) => <Sfx key={'p' + x} name="pop" at={x + 0.9} fps={fps} volume={0.5} />)}
@@ -292,6 +294,7 @@ export const About = ({ v, story, voice }) => {
         return <div key={'wipe' + c} style={{ position: 'absolute', top: -200, left: 0, width: 1500, height: 2400, background: YELLOW, borderLeft: `14px solid ${INK}`, transform: `translateX(${1200 - u * 2900}px) rotate(8deg)` }} />;
       })}
       <Audio src={staticFile(voice)} />
+      <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.15} fps={fps} volume={0.5} />)}
     </AbsoluteFill>
   );
@@ -416,6 +419,7 @@ export const Tarot = ({ v, story, voice }) => {
       <Captions v={v} frame={frame} fps={fps} />
       {revealAt && <Confetti t={t} at={revealAt} fps={fps} />}
       <Audio src={staticFile(voice)} />
+      <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.15} fps={fps} volume={0.45} />)}
       {flips.map((x, i) => <Sfx key={'f' + i} name="ding" at={x + 0.2} fps={fps} volume={0.45} />)}
       {revealAt && <Sfx name="tada" at={revealAt} fps={fps} volume={0.7} />}

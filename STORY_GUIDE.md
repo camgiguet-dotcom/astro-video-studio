@@ -1,6 +1,9 @@
 # Guide des histoires — The Zodiac Report
 
 ## PLANNING QUOTIDIEN (validé) : 4 vidéos par jour
+
+Tarot et horoscope : versions animées v2 validées le 2026-11-29 (rendues par Tarot2 / Horoscope2, mêmes JSON).
+Musique de fond automatique (4 ambiances maison libres de droits). Optionnel : `"music": "dreamy" | "lofi" | "mystic" | "sparkle"`.
 1. **Horoscope du jour** (`format: "horoscope"`) — exemple : `stories/examples/horoscope-2026-11-30.json`
 2. **Classement mystère** (`format: "ranking"`, `mystery: true`) — exemple : `stories/examples/ranking-004-loyal.json`
 3. **Everything about [sign]** (`format: "about"`) — exemple : `stories/examples/about-gemini.json`

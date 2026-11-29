@@ -4,6 +4,7 @@ import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoCon
 import { SIGNS, ORDER, G, INK, PAPER, YELLOW, RED, FONT, MONO, SYMBOL } from './zodiac.js';
 import { Prop } from './props.jsx';
 import { Beats, Stamp, LINE, beatTimes, at as atWord } from './lineart.jsx';
+import { BgMusic } from './music.jsx';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const ROWH = 150;
@@ -501,6 +502,7 @@ export const Ranking = ({ v, story, voice }) => {
       })}
 
       <Audio src={staticFile(voice)} />
+      <BgMusic v={v} story={story} />
       {[0, 1.2, 2.4].filter((x) => x < firstStop - 0.6).map((x) => <Sfx key={x} name="spin" at={x} fps={fps} volume={0.35} />)}
       {stopsAt.map((x) => <Sfx key={'s' + x} name="spin" at={x - 1.1} fps={fps} volume={0.35} />)}
       {stopsAt.map((x) => <Sfx key={'d' + x} name="ding" at={x} fps={fps} volume={0.45} />)}

@@ -6,6 +6,7 @@ import { Captions, Sfx, Confetti } from './Ranking.jsx';
 import { Beats, Stamp, at as atWord } from './lineart.jsx';
 import { Prop } from './props.jsx';
 import { Wheel } from './formats.jsx';
+import { BgMusic } from './music.jsx';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const sceneOf = (v, id) => v.scenes.find((s) => s.id === id);
@@ -231,6 +232,7 @@ export const Tarot2 = ({ v, story, voice }) => {
       {t >= revealAt && t < revealAt + 0.1 && <AbsoluteFill style={{ background: '#fff', opacity: 0.85 }} />}
       <Confetti t={t} at={revealAt} fps={fps} />
       <Audio src={staticFile(voice)} />
+      <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.15} fps={fps} volume={0.45} />)}
       {flips.map((x, i) => <Sfx key={'f' + i} name="whoosh" at={x} fps={fps} volume={0.35} />)}
       {flips.map((x, i) => <Sfx key={'d' + i} name="ding" at={x + 0.35} fps={fps} volume={0.45} />)}
@@ -372,6 +374,7 @@ export const Horoscope2 = ({ v, story, voice }) => {
       </div>
       <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
+      <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.05} fps={fps} volume={0.5} />)}
       {starts.map((x) => <Sfx key={'d' + x} name="ding" at={x + 0.7} fps={fps} volume={0.4} />)}
       {starts.map((x) => <Sfx key={'p' + x} name="pop" at={x + 0.85} fps={fps} volume={0.5} />)}

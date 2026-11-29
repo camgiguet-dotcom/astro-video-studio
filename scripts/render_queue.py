@@ -12,7 +12,7 @@ PY = os.environ.get('TTS_PY') or ('.venv-cb/bin/python' if ENGINE == 'chatterbox
 SIGNS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo', 'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
 
 
-COMPOSITION = {'ranking': 'Ranking', 'horoscope': 'Horoscope', 'about': 'About', 'tarot': 'Tarot'}
+COMPOSITION = {'ranking': 'Ranking', 'horoscope': 'Horoscope2', 'about': 'About', 'tarot': 'Tarot2'}
 
 
 def check_other(story, name):
