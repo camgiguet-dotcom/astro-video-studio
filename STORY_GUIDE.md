@@ -37,6 +37,7 @@ Autres exemples : `stories/ranking-jealous.json` (001), `stories/done/ranking-00
 
 ## Ce qui fait percer (analyse des vidéos virales d'AstroFlash et Skyboo, 100K–1,6M vues)
 
+0. **ACCROCHE DÈS LA 1re SECONDE** : la première phrase dit directement le trait, de façon forte et émotionnelle (« The three signs who will never betray you. », « These 3 signs fall in love way too fast. », « Never lie to these 3 signs. »). JAMAIS « Official ranking » ni une intro neutre au début.
 1. **Le n°1 est un MYSTÈRE** (`"mystery": true`) : on ne dit pas le signe, on donne 3 indices (élément, mode,
    planète) puis on raconte, et on révèle à la toute fin (« So... did you guess? It's... Taurus. »).
    Les gens regardent jusqu'au bout pour vérifier et commentent « je l'avais trouvé ». À utiliser dans ~4 vidéos sur 5.
@@ -70,7 +71,7 @@ utilisés et interdit de refaire un trio déjà vu. Écrire ensuite une histoire
     {"rank": 1, "sign": "<signe>", "level": 5, "prop": {"beats": [ ...3 scènes... ]}}
   ],
   "scenes": [
-    {"id": "intro",   "text": "Official ranking. The three most <trait> signs. And number one is a secret."},
+    {"id": "intro",   "text": "<ACCROCHE directe sur le trait, ex: The three signs who will never betray you.> And number one... is a secret."},
     {"id": "r3",      "text": "Number three... <Sign>."},
     {"id": "r3story", "text": "<2-3 phrases concrètes>"},
     {"id": "r2",      "text": "Number two... <Fake>? No, wait. <Sign>."},

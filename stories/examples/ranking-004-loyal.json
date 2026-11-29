@@ -15,7 +15,7 @@
     {"type":"crowd","at":"everyone","n":4,"star":2,"starAt":"still","starMood":"happy"}]}}
  ],
  "scenes":[
-  {"id":"intro","text":"Official ranking. The three most loyal signs. And number one is a secret."},
+  {"id":"intro","text":"The three signs who will never betray you. And number one... is a secret."},
   {"id":"r3","text":"Number three... Leo."},
   {"id":"r3story","text":"Leo loves the spotlight. But the second someone talks bad about you? They defend you like it's their own name."},
   {"id":"r2","text":"Number two... Cancer? No, wait. Scorpio."},

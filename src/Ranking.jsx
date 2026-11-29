@@ -129,10 +129,11 @@ const Header = ({ v, story, color = RED }) => (
 export const Title = ({ story, frame, fps }) => (
   <div style={{ position: 'absolute', top: 210, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 800, color: INK, lineHeight: 0.95 }}>
     {story.title.map((line, i) => {
-      const pop = spring({ frame: frame - i * 5, fps, config: { damping: 12, stiffness: 180 } });
       const hi = i === 1;
+      const pop0 = spring({ frame: frame - i * 4, fps, config: { damping: hi ? 9 : 12, stiffness: hi ? 260 : 180 } });
+      const pop = hi ? 2.4 - 1.4 * pop0 : pop0;
       return (
-        <div key={i} style={{ whiteSpace: 'nowrap', fontSize: Math.min(hi ? 150 : 104, Math.floor((hi ? 880 : 960) / (line.length * 0.46 + 0.4))), transform: `scale(${pop}) rotate(${hi ? -2 : 0}deg)`, margin: hi ? '10px 0' : 0 }}>
+        <div key={i} style={{ whiteSpace: 'nowrap', fontSize: Math.min(hi ? 150 : 104, Math.floor((hi ? 880 : 960) / (line.length * 0.46 + 0.4))), transform: `scale(${hi && pop0 < 0.02 ? 0 : pop}) rotate(${hi ? -2 + Math.sin(frame / 7) * 1.2 : 0}deg)`, margin: hi ? '10px 0' : 0 }}>
           <span style={{ background: hi ? YELLOW : 'transparent', padding: hi ? '0 26px' : 0, border: hi ? `6px solid ${INK}` : 'none', borderRadius: 16, boxShadow: hi ? `10px 10px 0 ${INK}` : 'none' }}>{line}</span>
         </div>
       );
