@@ -1,4 +1,5 @@
-import { registerRoot, Composition, staticFile } from 'remotion';
+import { registerRoot, Composition, Still, staticFile } from 'remotion';
+import { ProfilePic, YoutubeBanner } from './Brand.jsx';
 import './fonts.js';
 import { Ranking } from './Ranking.jsx';
 import jealousV from '../public/jealous.json';
@@ -28,6 +29,8 @@ const Root = () => (
     defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })}
   />
+  <Still id="ProfilePic" component={ProfilePic} width={1080} height={1080} />
+  <Still id="YoutubeBanner" component={YoutubeBanner} width={2560} height={1440} />
   </>
 );
 
