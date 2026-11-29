@@ -1,0 +1,21 @@
+{"format":"about","sign":"gemini","number":"03","voice":"af_heart","speed":1.05,
+ "caption":"Everything about Gemini ♊ Tag the Gemini in your life 👇",
+ "hashtags":["#gemini","#astrology","#zodiacsigns","#geminiseason","#horoscope","#zodiac"],
+ "traits":["TALKS NONSTOP","CHANGES SUBJECT","NEVER BORING"],
+ "beats":{
+  "b1":{"type":"phone","title":"10 VOICE NOTES","sub":"FROM: GEMINI","items":[{"at":"voice","text":"🎤 0:47"},{"at":"ten","text":"🎤 2:13"},{"at":"row","text":"🎤 5:58"}]},
+  "b2":{"type":"crowd","n":4,"star":2,"starAt":"everyone","starMood":"happy","bubble":{"at":"party","text":"we just met 🤝"}},
+  "b3":{"beats":[{"type":"person","mood":"happy","bubble":{"at":"yes","text":"YES!"}},{"type":"person","at":"later","mood":"angry","bubble":{"at":"no","text":"NO."}}]}
+ },
+ "rankings":[{"place":1,"label":"MOST FUNNY","at":"funny"},{"place":2,"label":"BEST AT TEXTING","at":"texting"},{"place":3,"label":"MOST CURIOUS","at":"curious"}],
+ "match":{"best":["libra","aquarius"],"worst":"virgo"},
+ "scenes":[
+  {"id":"intro","text":"Everything about Gemini. Born between May twenty-one and June twenty? This is you."},
+  {"id":"id","text":"An air sign, ruled by Mercury. Talks nonstop. Changes subject every minute. But never boring."},
+  {"id":"b1","text":"A Gemini doesn't text. They send voice notes. Ten of them. In a row."},
+  {"id":"b2","text":"They walk into a party, and twenty minutes later, everyone knows them."},
+  {"id":"b3","text":"Twins, they say. One says yes. Five minutes later, the other says no."},
+  {"id":"rank","text":"In our rankings: number one most funny, number two best at texting, number three most curious."},
+  {"id":"match","text":"Best match: Libra and Aquarius. Worst match? Virgo."},
+  {"id":"outro","text":"Tag your Gemini in the comments."}
+ ]}

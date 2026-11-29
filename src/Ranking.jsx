@@ -54,7 +54,7 @@ function reelPos(t, stops, phase) {
 }
 
 // ---------- visual atoms ----------
-const Paper = ({ color = PAPER, glyphs = true, frame }) => (
+export const Paper = ({ color = PAPER, glyphs = true, frame }) => (
   <AbsoluteFill style={{ background: color, overflow: 'hidden' }}>
     <AbsoluteFill style={{ backgroundImage: 'radial-gradient(rgba(0,0,0,0.05) 1.4px, transparent 1.6px)', backgroundSize: '22px 22px', opacity: 0.7 }} />
     {glyphs && (
@@ -69,7 +69,7 @@ const Paper = ({ color = PAPER, glyphs = true, frame }) => (
   </AbsoluteFill>
 );
 
-const SignBlock = ({ sign, width = 640, height = ROWH - 26 }) => {
+export const SignBlock = ({ sign, width = 640, height = ROWH - 26 }) => {
   const s = SIGNS[sign];
   return (
     <div style={{
@@ -126,7 +126,7 @@ const Header = ({ v, story, color = RED }) => (
   </div>
 );
 
-const Title = ({ story, frame, fps }) => (
+export const Title = ({ story, frame, fps }) => (
   <div style={{ position: 'absolute', top: 210, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 800, color: INK, lineHeight: 0.95 }}>
     {story.title.map((line, i) => {
       const pop = spring({ frame: frame - i * 5, fps, config: { damping: 12, stiffness: 180 } });
@@ -149,7 +149,7 @@ const podiumStops = (v, story) => [1, 2, 3].map((rank) => {
   return { rank, stops };
 });
 
-const Cta = ({ text, from, to, t, fps, color = YELLOW }) => {
+export const Cta = ({ text, from, to, t, fps, color = YELLOW }) => {
   if (t < from || t > to) return null;
   const s = spring({ frame: Math.round((t - from) * fps), fps, config: { damping: 10, stiffness: 220 } });
   const wob = Math.sin(t * 8) * 2;
@@ -183,7 +183,7 @@ const Podium = ({ v, story, frame, fps }) => {
 };
 
 // ---------- n°1 mystère : dossier confidentiel ----------
-const DarkBg = ({ frame }) => (
+export const DarkBg = ({ frame }) => (
   <AbsoluteFill style={{ background: '#17151c', overflow: 'hidden' }}>
     <div style={{ position: 'absolute', inset: -200, transform: `translateY(${(frame * 0.5) % 220}px)`, display: 'flex', flexWrap: 'wrap', opacity: 0.06 }}>
       {Array.from({ length: 140 }, (_, i) => (
@@ -271,7 +271,7 @@ const MysteryStory = ({ v, story, r, frame, fps }) => {
   );
 };
 
-const Notification = ({ at, fps, frame, title, sub }) => {
+export const Notification = ({ at, fps, frame, title, sub }) => {
   const f = frame - Math.round(at * fps);
   if (f < 0 || f > fps * 2.4) return null;
   const inn = spring({ frame: f, fps, config: { damping: 14, stiffness: 200 } });
@@ -288,7 +288,7 @@ const Notification = ({ at, fps, frame, title, sub }) => {
 };
 
 // ---------- card view ----------
-const IdCard = ({ sign, rank, frame, fps }) => {
+export const IdCard = ({ sign, rank, frame, fps }) => {
   const s = SIGNS[sign];
   const inn = spring({ frame, fps, config: { damping: 13, stiffness: 150 } });
   const Field = ({ label, value, hi }) => (
@@ -315,7 +315,7 @@ const IdCard = ({ sign, rank, frame, fps }) => {
   );
 };
 
-const Meter = ({ trait, level, frame, fps }) => {
+export const Meter = ({ trait, level, frame, fps }) => {
   const inn = spring({ frame: frame - 8, fps, config: { damping: 14, stiffness: 160 } });
   return (
     <div style={{ position: 'absolute', top: 1100, left: 90, width: 900, transform: `translateX(${(1 - inn) * -1100}px)`, background: '#fff', border: `6px solid ${INK}`, borderRadius: 26, boxShadow: `12px 12px 0 ${INK}`, padding: '26px 36px', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -375,7 +375,7 @@ const CardView = ({ v, story, r, frame, fps }) => {
 };
 
 // ---------- captions ----------
-const Captions = ({ v, frame, fps, dark }) => {
+export const Captions = ({ v, frame, fps, dark }) => {
   const t = frame / fps;
   const idx = v.words.findIndex((w, i) => t >= w.start - 0.03 && t < (v.words[i + 1]?.start ?? w.end + 0.5) - 0.03);
   if (idx < 0) return null;
@@ -397,14 +397,14 @@ const Captions = ({ v, frame, fps, dark }) => {
 };
 
 // ---------- sound design ----------
-const Sfx = ({ name, at, fps, volume = 0.5 }) => (
+export const Sfx = ({ name, at, fps, volume = 0.5 }) => (
   <Sequence from={Math.max(0, Math.round(at * fps))} durationInFrames={fps * 2} layout="none">
     <Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} />
   </Sequence>
 );
 
 // confettis de la révélation
-const Confetti = ({ t, at, fps }) => {
+export const Confetti = ({ t, at, fps }) => {
   if (t < at || t > at + 3) return null;
   const k = t - at;
   const cols = [YELLOW, RED, '#2f7bff', '#3fbf6f', '#ff9ec4', '#fff'];

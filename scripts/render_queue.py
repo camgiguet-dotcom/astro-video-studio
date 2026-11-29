@@ -12,7 +12,52 @@ PY = os.environ.get('TTS_PY') or ('.venv-cb/bin/python' if ENGINE == 'chatterbox
 SIGNS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo', 'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
 
 
+COMPOSITION = {'ranking': 'Ranking', 'horoscope': 'Horoscope', 'about': 'About', 'tarot': 'Tarot'}
+
+
+def check_other(story, name):
+    fmt = story.get('format')
+    ids = [s['id'] for s in story['scenes']]
+    text = {s['id']: s['text'] for s in story['scenes']}
+    errs = []
+    def need(*xs):
+        for x in xs:
+            if x not in ids:
+                errs.append(f'scène manquante: {x}')
+    def sign_ok(k):
+        if k not in SIGNS:
+            errs.append(f'signe inconnu: {k}')
+    if fmt == 'horoscope':
+        need('intro', 'outro', *[f's{i}' for i in range(1, len(story['signs']) + 1)])
+        for i, it in enumerate(story['signs'], 1):
+            sign_ok(it['sign'])
+            if it['sign'].lower() not in text.get(f's{i}', '').lower():
+                errs.append(f's{i}: doit prononcer « {it["sign"]} »')
+    elif fmt == 'about':
+        need('intro', 'id', 'b1', 'b2', 'b3', 'rank', 'match', 'outro')
+        sign_ok(story['sign'])
+        for k in story.get('match', {}).get('best', []) + [story.get('match', {}).get('worst')]:
+            if k:
+                sign_ok(k)
+                if k.lower() not in text.get('match', '').lower():
+                    errs.append(f'match: doit prononcer « {k} »')
+    elif fmt == 'tarot':
+        need('intro', 'p3', 'p2', 'p1', 'reveal', 'outro')
+        for pk in story['picks']:
+            for k in pk['signs']:
+                sign_ok(k)
+                sid = 'reveal' if pk['rank'] == 1 else f"p{pk['rank']}"
+                if k.lower() not in text.get(sid, '').lower():
+                    errs.append(f'{sid}: doit prononcer « {k} »')
+                if pk['rank'] == 1 and k.lower() in text.get('p1', '').lower():
+                    errs.append('p1: ne pas dire le signe avant la révélation')
+    if errs:
+        raise SystemExit(f'{name}: ' + ' ; '.join(errs))
+
+
 def check(story, name):
+    if story.get('format', 'ranking') != 'ranking':
+        return check_other(story, name)
     errs = []
     ids = [s['id'] for s in story['scenes']]
     need_ids = ['intro', 'r3', 'r3story', 'r2', 'r2story', 'r1', 'r1story', 'outro']
@@ -60,9 +105,9 @@ for f in files:
         run([PY, 'scripts/tts_kokoro.py', f, name])
     v = json.load(open(f'public/{name}.json'))
     json.dump({'v': v, 'story': story, 'voice': f'{name}.wav'}, open(f'out/props/{name}.json', 'w'))
-    run(['npx', 'remotion', 'render', 'src/index.jsx', 'Ranking', f'out/videos/{name}.mp4', f'--props=out/props/{name}.json', '--concurrency=' + os.environ.get('CONCURRENCY', '4')])
+    run(['npx', 'remotion', 'render', 'src/index.jsx', COMPOSITION.get(story.get('format', 'ranking'), 'Ranking'), f'out/videos/{name}.mp4', f'--props=out/props/{name}.json', '--concurrency=' + os.environ.get('CONCURRENCY', '4')])
     with open(f'out/videos/{name}.txt', 'w') as o:
-        o.write(story.get('caption', ' '.join(story['title']).title()) + '\n\n' + ' '.join(story.get('hashtags', ['#astrology', '#zodiac', '#zodiacsigns', '#horoscope'])) + '\n')
+        o.write(story.get('caption', ' '.join(story.get('title', ['The Zodiac Report'])).title()) + '\n\n' + ' '.join(story.get('hashtags', ['#astrology', '#zodiac', '#zodiacsigns', '#horoscope'])) + '\n')
     shutil.move(f, f'stories/done/{os.path.basename(f)}')
     made.append(name)
 print('FAIT:', ', '.join(made))

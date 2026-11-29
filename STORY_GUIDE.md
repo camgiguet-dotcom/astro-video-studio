@@ -1,4 +1,33 @@
-# Guide des histoires — format « The Zodiac Report »
+# Guide des histoires — The Zodiac Report
+
+## PLANNING QUOTIDIEN (validé) : 4 vidéos par jour
+1. **Horoscope du jour** (`format: "horoscope"`) — exemple : `stories/examples/horoscope-2026-11-30.json`
+2. **Classement mystère** (`format: "ranking"`, `mystery: true`) — exemple : `stories/examples/ranking-004-loyal.json`
+3. **Everything about [sign]** (`format: "about"`) — exemple : `stories/examples/about-gemini.json`
+4. **Cartes de tarot** (`format: "tarot"`) OU un 2e classement mystère (alterner) — exemple : `stories/examples/tarot-couples-001.json`
+
+Fichiers : `stories/queue/<format>-<date ou numéro>-<slug>.json`. Que des vidéos (jamais de carrousels photo).
+Tous les signes cités doivent être de vrais signes : aries taurus gemini cancer leo virgo libra scorpio sagittarius capricorn aquarius pisces.
+
+### Horoscope du jour
+- Lancer `python3 scripts/sky.py <YYYY-MM-DD>` (date du jour) : n'utiliser QUE ces événements réels (signe de la Lune, entrée de la Lune dans un signe, phase, nouvelle/pleine Lune). Ne jamais inventer d'aspect planétaire.
+- 6 signes par vidéo : jour du mois PAIR = partie 1 (aries → virgo), IMPAIR = partie 2 (libra → pisces). `part` = 1 ou 2.
+- `date` = "MONDAY · NOV 30" ; `sky` = l'événement en court (ex "🌙 MOON → VIRGO", "🌕 FULL MOON IN GEMINI").
+- Scènes : intro (« Your horoscope for <day>. <événement réel>. Find your sign. »), s1…s6 (chaque texte COMMENCE par le nom du signe, puis 1-2 phrases concrètes et positives/intrigantes), outro (« Your sign isn't here? Part two is tomorrow. Follow so you don't miss it. »).
+- Chaque signe : `tag` ≤ 20 caractères en MAJUSCULES (SOMEONE IS WAITING, MONEY INCOMING…) + `beat` (un type de mini-scène, voir plus bas), varier les types.
+
+### Everything about [sign] (série 01/12 → 12/12)
+- Signe = le suivant dans l'ordre aries→pisces qui n'a pas encore d'« about » dans stories/done (recommencer à aries après pisces). `number` = son numéro (aries 01 … pisces 12).
+- Scènes : intro (« Everything about <Sign>. Born between <dates>? This is you. »), id (élément, planète + 3 traits), b1, b2, b3 (3 petites scènes du quotidien), rank (« In our rankings: number one most …, number two …, number three … »), match (« Best match: <A> and <B>. Worst match? <C>. » avec de vrais signes compatibles), outro (« Tag your <Sign> in the comments. »).
+- `traits` : 3 courts (≤ 16 car.), le 1er mot de chaque trait doit être prononcé dans la scène id. `beats` : {b1, b2, b3}, chacun un beat ou {"beats":[…]}. `rankings` : 3 lignes {place, label, at}. `match` : {best:[2 signes], worst: signe}.
+
+### Cartes de tarot (style Skyboo)
+- Thèmes : couples qui finissent ensemble, duos d'amis inséparables, signes qui vont rencontrer quelqu'un cet hiver, duos à ne jamais mettre ensemble…
+- Signes : lancer `python3 scripts/pick_signs.py 2` et utiliser les 6 signes tirés pour former les 3 paires.
+- Scènes : intro, p3 (« Number three. <A> and <B>. … »), p2, p1 (indices : « an earth sign and a water sign », SANS dire les signes), reveal (« Did you guess? It's <A> and <B>. »), outro.
+- `picks` : rank 3/2/1, `signs` [2], `items` [{at,text}] (≤ 2), `stamp` {at,text} optionnel ; rank 1 : `clues` ["EARTH","WATER"] (mots prononcés dans p1).
+
+## CLASSEMENT (format « ranking »)
 
 Une vidéo = un fichier `stories/queue/<nom>.json`. Pousser le fichier sur GitHub déclenche la fabrication
 (GitHub Actions → onglet **Releases** : la vidéo .mp4 + la légende .txt).

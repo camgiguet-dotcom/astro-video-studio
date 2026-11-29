@@ -155,7 +155,7 @@ const PhoneScene = ({ p, frame, fps, t, words }) => {
       <div style={{ ...box, position: 'absolute', left: 250, top: 40, width: 580, height: 840, borderRadius: 70, background: '#141420', padding: 26 }}>
         <div style={{ width: '100%', height: '100%', borderRadius: 48, background: `radial-gradient(circle at 50% 20%, rgba(120,90,255,${glow}), #1b1b2e 70%)`, overflow: 'hidden' }}>
           <div style={{ width: 160, height: 36, background: '#000', borderRadius: 20, margin: '18px auto 0' }} />
-          <div style={{ textAlign: 'center', fontFamily: FONT, fontWeight: 700, color: '#fff', fontSize: 190, marginTop: 40 }}>{p.title || '3:00'}</div>
+          <div style={{ textAlign: 'center', fontFamily: FONT, fontWeight: 700, color: '#fff', fontSize: (p.title || '3:00').length > 6 ? 96 : 190, marginTop: 40, lineHeight: 1 }}>{p.title || '3:00'}</div>
           <div style={{ textAlign: 'center', fontFamily: MONO, color: '#cfc6ff', fontSize: 30, marginTop: -10 }}>{p.sub || 'SUNDAY · AM'}</div>
         </div>
       </div>

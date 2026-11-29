@@ -76,3 +76,39 @@ export const YoutubeBanner = () => (
     </div>
   </AbsoluteFill>
 );
+
+// ---------- logo (fond transparent) ----------
+const Badge = ({ size = 760 }) => {
+  const r = size / 2;
+  return (
+    <div style={{ position: 'relative', width: size, height: size }}>
+      {ORDER.map((k, i) => {
+        const a = (i / 12) * Math.PI * 2 - Math.PI / 2;
+        const d = size * 0.1;
+        return <div key={k} style={{ position: 'absolute', left: r + Math.cos(a) * r * 0.86 - d / 2, top: r + Math.sin(a) * r * 0.86 - d / 2, width: d, height: d, borderRadius: d / 2, background: SIGNS[k].color, border: `${size * 0.009}px solid ${INK}`, boxSizing: 'border-box' }} />;
+      })}
+      <div style={{ position: 'absolute', inset: size * 0.17, borderRadius: '50%', background: YELLOW, border: `${size * 0.016}px solid ${INK}`, boxShadow: `${size * 0.018}px ${size * 0.018}px 0 ${INK}`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxSizing: 'border-box' }}>
+        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: size * 0.075, color: INK, letterSpacing: size * 0.005, marginBottom: -size * 0.03 }}>THE</div>
+        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: size * 0.17, color: INK, lineHeight: 1 }}>ZODIAC</div>
+        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: size * 0.115, color: '#fff', background: INK, padding: `0 ${size * 0.03}px`, borderRadius: size * 0.015, transform: 'rotate(-4deg)', lineHeight: 1.05 }}>REPORT</div>
+      </div>
+    </div>
+  );
+};
+
+export const LogoMark = () => (
+  <AbsoluteFill style={{ background: 'transparent', alignItems: 'center', justifyContent: 'center' }}><Badge size={1000} /></AbsoluteFill>
+);
+
+export const LogoWide = () => (
+  <AbsoluteFill style={{ background: 'transparent', flexDirection: 'row', alignItems: 'center', padding: 40, gap: 50 }}>
+    <Badge size={520} />
+    <div>
+      <div style={{ fontFamily: MONO, fontSize: 44, color: RED, letterSpacing: 10 }}>OFFICIAL RANKINGS</div>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 190, color: INK, lineHeight: 0.95 }}>
+        THE <span style={{ background: YELLOW, border: `10px solid ${INK}`, borderRadius: 22, padding: '0 26px', boxShadow: `12px 12px 0 ${INK}`, display: 'inline-block', transform: 'rotate(-2deg)' }}>ZODIAC</span>
+      </div>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 190, color: INK, lineHeight: 1.05 }}>REPORT</div>
+    </div>
+  </AbsoluteFill>
+);
