@@ -18,6 +18,13 @@ Autres exemples : `stories/ranking-jealous.json` (001), `stories/done/ranking-00
 4. Faux signe au n°2 (« No, wait »), appels à l'action au milieu (affichés automatiquement).
 5. Durée visée 40-55 s.
 
+## Choix des signes (OBLIGATOIRE)
+
+Ne jamais choisir les signes soi-même : lancer `python3 scripts/pick_signs.py 5` et utiliser EXACTEMENT
+les signes tirés (rank3, rank2 + son faux signe, rank1) pour chaque vidéo. Le tirage favorise les signes peu
+utilisés et interdit de refaire un trio déjà vu. Écrire ensuite une histoire qui colle à ces signes
+(choisir le trait en fonction des signes tirés pour que ce soit crédible).
+
 ## Format
 
 ```json
@@ -83,5 +90,6 @@ Varier les types : au moins 4 types différents par vidéo. Textes de bulles/not
 - Hook dans les 2 premières secondes.
 - Situations concrètes du quotidien (textos, ex, 3 h du matin, groupe d'amis, resto, boulot, argent), jamais des généralités.
 - Phrases courtes, anglais parlé, humour taquin, jamais méchant.
-- Varier les signes d'une vidéo à l'autre ; ne jamais réutiliser un trait déjà fait (regarder stories/done).
+- Signes = ceux du tirage (scripts/pick_signs.py) ; ne jamais réutiliser un trait déjà fait (regarder stories/done).
+- Que des vidéos (pas de carrousels photo).
 - Titre = 3 lignes, ligne du milieu ≤ 18 caractères.
