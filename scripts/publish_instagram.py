@@ -76,15 +76,33 @@ caption = open(f'dl/{name}.txt').read().strip() if os.path.exists(f'dl/{name}.tx
 size = os.path.getsize(video)
 print(f'Publication de {name} ({size / 1e6:.1f} Mo) depuis {tag}')
 
-# 1) conteneur Reel en mode envoi direct
-c = call('POST', f'{API}/{IG}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption,
-                                        'share_to_feed': 'true', 'access_token': TOKEN})
-cid = c['id']
-upload_uri = c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{API.rsplit("/", 1)[1]}/{cid}'
-# 2) envoi du fichier
+def try_call(*a, **k):
+    try:
+        return call(*a, **k)
+    except SystemExit as e:
+        print('  échec :', e)
+        return None
+
+
+# 1) + 2) conteneur Reel en envoi direct (3 essais), sinon Instagram va chercher la vidéo sur l'URL publique de la Release
+cid = None
 with open(video, 'rb') as f:
-    up = call('POST', upload_uri, data=f.read(), headers={'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size)})
-print('Envoi :', up)
+    data = f.read()
+for attempt in range(3):
+    c = call('POST', f'{API}/{IG}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption,
+                                            'share_to_feed': 'true', 'access_token': TOKEN})
+    upload_uri = c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{API.rsplit("/", 1)[1]}/{c["id"]}'
+    up = try_call('POST', upload_uri, data=data, headers={'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size)})
+    if up is not None:
+        cid = c['id']
+        print('Envoi :', up)
+        break
+    time.sleep(20)
+if not cid:
+    url = f'https://github.com/{REPO}/releases/download/{tag}/{name}.mp4'
+    print('Envoi direct refusé 3 fois → Instagram récupère la vidéo depuis', url)
+    cid = call('POST', f'{API}/{IG}/media', {'media_type': 'REELS', 'video_url': url, 'caption': caption,
+                                              'share_to_feed': 'true', 'access_token': TOKEN})['id']
 # 3) attente du traitement par Instagram
 for _ in range(60):
     st = call('GET', f'{API}/{cid}', {'fields': 'status_code,status', 'access_token': TOKEN})
