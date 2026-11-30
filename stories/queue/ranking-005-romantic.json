@@ -1,0 +1,28 @@
+{"format":"ranking","series":"OFFICIAL RANKING","number":"005","mystery":true,
+ "title":["THE 3","MOST ROMANTIC","SIGNS"],"trait":"ROMANCE LEVEL","voice":"af_heart","speed":1.05,
+ "caption":"Number one is a secret… did you guess it before the end? 💘",
+ "hashtags":["#astrology","#zodiacsigns","#romantic","#scorpio","#capricorn","#pisces","#zodiac","#horoscope"],
+ "ranks":[
+  {"rank":3,"sign":"scorpio","level":3,"prop":{"beats":[
+    {"type":"chat","title":"Scorpio ♏","items":[{"at":"coffee","text":"your usual? ordered ☕","me":false},{"at":"song","text":"this song = us 🎶","me":false}]},
+    {"type":"person","at":"love","mood":"happy","glow":true,"bubble":{"at":"nothing","text":"all in. always."}}]}},
+  {"rank":2,"sign":"capricorn","fake":"leo","level":4,"prop":{"beats":[
+    {"type":"calendar","title":"FEBRUARY","sub":"14","circleAt":"date","items":[{"at":"early","text":"table for 2 ✓"}]},
+    {"type":"list","at":"planner","title":"CAPRICORN'S PLANNER","items":[{"at":"planner","text":"anniversary: booked"},{"at":"birthday","text":"birthday: 3 gifts"}]}]}},
+  {"rank":1,"sign":"pisces","level":5,"prop":{"beats":[
+    {"type":"emoji","hero":"🎬","items":[{"at":"movie","text":"crying: movie #3"}]},
+    {"type":"phone","at":"playlist","title":"PLAYLIST","sub":"FOR: YOU 💙","items":[{"at":"playlist","text":"🎧 47 songs"},{"at":"two","text":"added: song 48"}]},
+    {"type":"form","at":"head","title":"OUR WEDDING","kicker":"PLANNING","stamp":"APPROVED","stampAt":"kids"}]}}
+ ],
+ "scenes":[
+  {"id":"intro","text":"These three signs love harder than everyone else. And number one... is a secret."},
+  {"id":"r3","text":"Number three... Scorpio."},
+  {"id":"r3story","text":"Scorpio doesn't do small crushes. They remember your coffee order and your favorite song. And when they say I love you? It's all or nothing."},
+  {"id":"r2","text":"Number two... Leo? No, wait. Capricorn."},
+  {"id":"r2story","text":"Capricorn acts cold. But they book the table six months early. The anniversary date is in their planner. And they never forget your birthday."},
+  {"id":"r1","text":"And number one... is classified. Let's see if you can guess."},
+  {"id":"r1clues","text":"A water sign. Mutable. Ruled by Neptune."},
+  {"id":"r1story","text":"They cry at every movie. They make you a playlist on date two. And in their head? They already picked the names of your kids."},
+  {"id":"reveal","text":"So... did you guess? It's... Pisces."},
+  {"id":"outro","text":"Write your sign in the comments. Part two tomorrow."}
+ ]}

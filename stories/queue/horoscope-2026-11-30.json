@@ -1,0 +1,21 @@
+{"format":"horoscope","date":"MONDAY · NOV 30","part":1,"sky":"🌙 MOON → VIRGO","voice":"af_heart","speed":1.05,
+ "caption":"Your Monday horoscope 🔮 Part 2 tomorrow, follow so you don't miss your sign!",
+ "hashtags":["#horoscope","#astrology","#zodiacsigns","#dailyhoroscope","#moon","#virgo"],
+ "signs":[
+  {"sign":"aries","tag":"THE REPLY IS COMING","beat":{"type":"chat","title":"Unknown 💬","items":[{"at":"message","text":"hey, sorry. been busy","me":false},{"at":"cool","text":"typing…","me":true}]}},
+  {"sign":"taurus","tag":"YOU EARNED IT","beat":{"type":"emoji","hero":"🛍️","items":[{"at":"cart","text":"cart: checked out"}]}},
+  {"sign":"gemini","tag":"SURPRISE INVITE","beat":{"type":"phone","title":"8:15","sub":"MONDAY · PM","items":[{"at":"invitation","text":"💌 You're invited"}]}},
+  {"sign":"cancer","tag":"LET IT GO","beat":{"type":"list","title":"CANCER'S WORRIES","items":[{"at":"clears","text":"head: cleared"},{"at":"worry","text":"old worry: deleted"}]}},
+  {"sign":"leo","tag":"COZY NIGHT IN","beat":{"type":"person","mood":"happy","glow":true,"bubble":{"at":"cozy","text":"pajamas. finally."}}},
+  {"sign":"virgo","tag":"TRUST YOUR GUT","beat":{"type":"spotlight","mood":"smug","bubble":{"at":"sharp","text":"I knew it. 😌"}}}
+ ],
+ "scenes":[
+  {"id":"intro","text":"Your horoscope for Monday. The Moon moves into Virgo today. Find your sign."},
+  {"id":"s1","text":"Aries. A message you've been waiting for finally lands. Don't play it cool."},
+  {"id":"s2","text":"Taurus. Treat yourself today. That thing in your cart? You earned it."},
+  {"id":"s3","text":"Gemini. A surprise invitation shows up tonight. Say yes before you overthink."},
+  {"id":"s4","text":"Cancer. The last quarter Moon clears your head. Let go of one old worry today."},
+  {"id":"s5","text":"Leo. The Moon leaves your sign this afternoon. Take a breath. Tonight is for cozy plans."},
+  {"id":"s6","text":"Virgo. The Moon arrives in your sign today. Your intuition is sharp."},
+  {"id":"outro","text":"Your sign isn't here? Part two is tomorrow. Follow so you don't miss it."}
+ ]}

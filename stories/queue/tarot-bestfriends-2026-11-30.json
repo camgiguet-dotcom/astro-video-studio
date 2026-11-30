@@ -1,0 +1,16 @@
+{"format":"tarot","title":["THE 3 DUOS","BEST FRIENDS","FOR LIFE"],"voice":"af_heart","speed":1.05,
+ "caption":"Did you guess the number one duo before the end? 🫶",
+ "hashtags":["#astrology","#zodiacsigns","#bestfriends","#tarot","#friendship","#compatibility"],
+ "picks":[
+  {"rank":3,"signs":["aries","libra"],"items":[{"at":"party","text":"🎉 party planned"},{"at":"outfit","text":"👗 outfit approved"}]},
+  {"rank":2,"signs":["taurus","capricorn"],"items":[{"at":"outside","text":"🚪 already outside"}],"stamp":{"at":"food","text":"RIDE OR DIE"}},
+  {"rank":1,"signs":["pisces","virgo"],"clues":["WATER","EARTH"],"items":[{"at":"tissues","text":"🧻 + 📋 = friendship"}],"stamp":{"at":"time","text":"FOREVER"}}
+ ],
+ "scenes":[
+  {"id":"intro","text":"The three zodiac duos who are truly inseparable. Guess number one before the end."},
+  {"id":"p3","text":"Number three. Aries and Libra. One plans the party. The other picks the outfit. Together, nobody leaves early."},
+  {"id":"p2","text":"Number two. Taurus and Capricorn. They don't talk every day. But when one needs help, the other is already outside with food."},
+  {"id":"p1","text":"And number one. A water sign and an earth sign. One cries, the other brings tissues and a plan. Every single time."},
+  {"id":"reveal","text":"Did you guess? It's Pisces and Virgo."},
+  {"id":"outro","text":"Tag your best friend and write your signs in the comments."}
+ ]}

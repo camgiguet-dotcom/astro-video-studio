@@ -1,0 +1,21 @@
+{"format":"about","sign":"aries","number":"01","voice":"af_heart","speed":1.05,
+ "caption":"Everything about Aries ♈ Tag the Aries in your life 👇",
+ "hashtags":["#aries","#astrology","#zodiacsigns","#ariesseason","#horoscope","#zodiac"],
+ "traits":["FEARLESS","IMPATIENT","ALWAYS FIRST"],
+ "beats":{
+  "b1":{"type":"list","title":"ARIES' PATIENCE","items":[{"at":"five","text":"5 minutes = forever"},{"at":"leaving","text":"left. next place."}]},
+  "b2":{"type":"person","mood":"smug","bubble":{"at":"bet","text":"watch me. 😎"}},
+  "b3":{"beats":[{"type":"person","mood":"angry","bubble":{"at":"mad","text":"ARE YOU SERIOUS?!"}},{"type":"person","at":"forget","mood":"happy","bubble":{"at":"dinner","text":"so, dinner? 🍕"}}]}
+ },
+ "rankings":[{"place":1,"label":"MOST BRAVE","at":"brave"},{"place":2,"label":"MOST COMPETITIVE","at":"competitive"},{"place":3,"label":"MOST HONEST","at":"honest"}],
+ "match":{"best":["leo","sagittarius"],"worst":"cancer"},
+ "scenes":[
+  {"id":"intro","text":"Everything about Aries. Born between March twenty-one and April nineteen? This is you."},
+  {"id":"id","text":"A fire sign, ruled by Mars. Fearless. Impatient. Always the first to go."},
+  {"id":"b1","text":"An Aries hates waiting. The food takes five minutes? They're already leaving."},
+  {"id":"b2","text":"A friend says, I bet you can't. Aries is already doing it."},
+  {"id":"b3","text":"Aries gets mad fast. Loud for ten minutes. Then they forget why, and ask what's for dinner."},
+  {"id":"rank","text":"In our rankings: number one most brave, number two most competitive, number three most honest."},
+  {"id":"match","text":"Best match: Leo and Sagittarius. Worst match? Cancer."},
+  {"id":"outro","text":"Tag your Aries in the comments."}
+ ]}
