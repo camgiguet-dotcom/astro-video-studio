@@ -15,7 +15,8 @@ for f in sys.argv[1:]:
     # mots déclencheurs présents dans le texte de leur scène
     text = {x['id']: x['text'].lower() for x in s['scenes']}
     def has(sid, w):
-        return not w or any(tok.startswith(w.lower()) for tok in re.findall(r"[a-z0-9']+", text.get(sid, '')))
+        toks = re.findall(r"\w+", text.get(sid, '').replace("'", ' ').replace('’', ' '))
+        return not w or any(tok.startswith(w.lower()) for tok in toks)
     def scan(obj, sid):
         if isinstance(obj, dict):
             for k in ('at', 'stampAt', 'starAt', 'envelopeAt', 'circleAt'):

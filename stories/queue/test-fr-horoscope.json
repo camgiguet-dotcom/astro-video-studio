@@ -1,0 +1,21 @@
+{"format":"horoscope","lang":"fr","date":"LUNDI · 30 NOV","part":1,"sky":"🌙 LUNE → VIERGE","voice":"fr","speed":1.0,
+ "caption":"Ton horoscope du lundi 🔮 La partie 2 demain, abonne-toi pour ne pas rater ton signe !",
+ "hashtags":["#horoscope","#astrologie","#horoscopedujour","#signesastrologiques","#lune","#vierge"],
+ "signs":[
+  {"sign":"aries","tag":"QUELQU'UN T'ATTEND","beat":{"type":"chat","title":"??? 💬","items":[{"at":"message","text":"tu dors ?","me":false},{"at":"réponds","text":"en train d'écrire…","me":true}]}},
+  {"sign":"taurus","tag":"ARGENT EN VUE","beat":{"type":"emoji","hero":"💸","items":[{"at":"remboursement","text":"remboursement : ok"}]}},
+  {"sign":"gemini","tag":"DIS OUI DEMAIN","beat":{"type":"calendar","title":"MARDI","sub":"01","circleAt":"demain","items":[{"at":"plan","text":"nouveau plan ✨"}]}},
+  {"sign":"cancer","tag":"UNE AMIE A BESOIN DE TOI","beat":{"type":"person","mood":"sad","bubble":{"at":"appelle","text":"tu peux m'appeler ?"}}},
+  {"sign":"leo","tag":"TOUS LES YEUX SUR TOI","beat":{"type":"spotlight","mood":"smug","bubble":{"at":"remarque","text":"enfin 😌"}}},
+  {"sign":"virgo","tag":"LA LUNE EST À TOI","beat":{"type":"list","title":"TO-DO VIERGE","items":[{"at":"liste","text":"tout réparer"},{"at":"repose","text":"se reposer (enfin)"}]}}
+ ],
+ "scenes":[
+  {"id":"intro","text":"Ton horoscope du lundi. La Lune passe en Vierge aujourd'hui. Trouve ton signe."},
+  {"id":"s1","text":"Bélier. Quelqu'un attend ton message. Réponds avant ce soir."},
+  {"id":"s2","text":"Taureau. L'argent revient. Un remboursement, un cadeau, ou une dette enfin payée."},
+  {"id":"s3","text":"Gémeaux. Dis oui au plan qu'on te propose. Tout commence demain."},
+  {"id":"s4","text":"Cancer. Une amie est plus silencieuse que d'habitude. Appelle-la ce soir."},
+  {"id":"s5","text":"Lion. Aujourd'hui, tout le monde te remarque. Mets la tenue."},
+  {"id":"s6","text":"Vierge. La Lune est dans ton signe. Fais ta liste, puis repose-toi. Pour une fois."},
+  {"id":"outro","text":"Ton signe n'est pas là ? La partie deux arrive demain. Abonne-toi."}
+ ]}

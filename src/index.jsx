@@ -3,6 +3,8 @@ import { ProfilePic, YoutubeBanner, LogoMark, LogoWide } from './Brand.jsx';
 import { Horoscope, About, Tarot } from './formats.jsx';
 import { Tarot2, Horoscope2 } from './formats2.jsx';
 import { RankingCosmic } from './cosmic.jsx';
+import { TarotCosmic, HoroscopeCosmic } from './cosmic2.jsx';
+import { AboutCosmic } from './cosmic3.jsx';
 import './fonts.js';
 import { Ranking } from './Ranking.jsx';
 import jealousV from '../public/jealous.json';
@@ -48,6 +50,15 @@ const Root = () => (
     defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
   <Composition id="RankingCosmic" component={RankingCosmic} durationInFrames={300} fps={FPS} width={1080} height={1920}
+    defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
+  <Composition id="TarotCosmic" component={TarotCosmic} durationInFrames={300} fps={FPS} width={1080} height={1920}
+    defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
+  <Composition id="HoroscopeCosmic" component={HoroscopeCosmic} durationInFrames={300} fps={FPS} width={1080} height={1920}
+    defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
+  <Composition id="AboutCosmic" component={AboutCosmic} durationInFrames={300} fps={FPS} width={1080} height={1920}
     defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
   <Still id="LogoMark" component={LogoMark} width={1080} height={1080} />

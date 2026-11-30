@@ -7,7 +7,7 @@ const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const box = { border: `6px solid ${INK}`, boxShadow: `12px 12px 0 ${INK}`, boxSizing: 'border-box' };
 
 // moment (en s, absolu) où un mot est prononcé dans la scène
-const at = (words, w, fallback) => (words.find((x) => x.w.toLowerCase().startsWith(w)) || {}).start ?? fallback;
+const at = (words, w, fallback) => { const q = (w || '').toLowerCase(); const hit = words.find((x) => { const t = x.w.toLowerCase(); return t.startsWith(q) || t.split(/['’]/).some((p) => p.startsWith(q)); }); return hit ? hit.start : fallback; };
 
 const Pop = ({ t, when, fps, children, style, from = 0.3 }) => {
   const f = Math.round((t - when) * fps);

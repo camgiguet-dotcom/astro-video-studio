@@ -2,7 +2,7 @@
 // Même JSON d'histoire que le classement ; seule la mise en scène change.
 import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate, Easing } from 'remotion';
-import { SIGNS, ORDER, G, SYMBOL } from './zodiac.js';
+import { SIGNS, ORDER, G, SYMBOL, applyLang, tr } from './zodiac.js';
 import { Beats, at as atWord } from './lineart.jsx';
 import { Prop } from './props.jsx';
 import { BgMusic } from './music.jsx';
@@ -10,7 +10,7 @@ import { captionGroups } from './Ranking.jsx';
 
 export const DISPLAY = '"Cosmic Display", "Studio Condensed", sans-serif';
 export const TEXT = '"Cosmic Text", "Studio Condensed", sans-serif';
-const PINK = '#ff5fd2', CYAN = '#7cf7ff', VIOLET = '#9b7bff', NIGHT = '#0b0820';
+export const PINK = '#ff5fd2', CYAN = '#7cf7ff', VIOLET = '#9b7bff', NIGHT = '#0b0820';
 const GRAD = `linear-gradient(90deg, ${PINK}, ${VIOLET} 50%, ${CYAN})`;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const ease = (t, a, b, from, to, e = Easing.bezier(0.22, 1, 0.36, 1)) => interpolate(t, [a, b], [from, to], { ...clamp, easing: e });
@@ -97,7 +97,7 @@ const CrystalBall = ({ frame, size = 520, revealSign = null, burst = 0, intensit
   );
 };
 
-const Chip = ({ text, s = 1, glow = CYAN, style }) => (
+export const Chip = ({ text, s = 1, glow = CYAN, style }) => (
   <div style={{ ...glass(glow), borderRadius: 999, padding: '12px 28px', fontFamily: TEXT, fontWeight: 800, fontSize: 40, color: '#fff', transform: `scale(${s})`, whiteSpace: 'nowrap', ...style }}>{text}</div>
 );
 
@@ -107,7 +107,7 @@ const Sfx = ({ name, at, fps, volume = 0.5 }) => (
 
 // ---------- sous-titres version cosmic ----------
 const capCache = new WeakMap();
-const CosmicCaptions = ({ v, frame, fps }) => {
+export const CosmicCaptions = ({ v, frame, fps }) => {
   const t = frame / fps;
   if (!capCache.has(v)) capCache.set(v, captionGroups(v.words));
   const groups = capCache.get(v);
@@ -133,6 +133,7 @@ const CosmicCaptions = ({ v, frame, fps }) => {
 // CLASSEMENT — thème Cosmic
 // =====================================================================
 export const RankingCosmic = ({ v, story, voice }) => {
+  applyLang(story.lang);
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -195,14 +196,14 @@ export const RankingCosmic = ({ v, story, voice }) => {
                     <div style={{ height: 40, width: '80%', borderRadius: 20, background: `linear-gradient(90deg, rgba(255,255,255,0.08) ${((frame * 3) % 200) - 100}%, rgba(255,255,255,0.3) ${((frame * 3) % 200) - 50}%, rgba(255,255,255,0.08) ${(frame * 3) % 200}%)` }} />
                   )}
                 </div>
-                {showFake && st - t < 1.2 && <Chip text="PLOT TWIST" glow={PINK} s={sp(t, st - 1.2, fps, 8, 240)} style={{ fontSize: 30, padding: '8px 18px' }} />}
+                {showFake && st - t < 1.2 && <Chip text={tr('twist')} glow={PINK} s={sp(t, st - 1.2, fps, 8, 240)} style={{ fontSize: 30, padding: '8px 18px' }} />}
               </div>
             );
           })}
         </div>
-        {sceneOf(v, 'r2') && t >= sceneOf(v, 'r2').start && t < sceneOf(v, 'r2').end && <div style={{ position: 'absolute', top: 1330, width: '100%', display: 'flex', justifyContent: 'center' }}><Chip text="💬 Comment your sign" s={sp(t, sceneOf(v, 'r2').start + 0.3, fps, 9, 220)} /></div>}
-        {sceneOf(v, 'r1') && t >= sceneOf(v, 'r1').start && t < sceneOf(v, 'r1').end && <div style={{ position: 'absolute', top: 1330, width: '100%', display: 'flex', justifyContent: 'center' }}><Chip text="✦ Follow for more" glow={PINK} s={sp(t, sceneOf(v, 'r1').start + 0.3, fps, 9, 220)} /></div>}
-        {revealAt && t >= revealAt && <div style={{ position: 'absolute', top: 1320, width: '100%', display: 'flex', justifyContent: 'center' }}><Chip text={`✦ REVEALED: ${SIGNS[r1.sign].name}`} glow={SIGNS[r1.sign].color} s={sp(t, revealAt + 0.3, fps, 8, 220)} style={{ fontFamily: DISPLAY, fontSize: 44 }} /></div>}
+        {sceneOf(v, 'r2') && t >= sceneOf(v, 'r2').start && t < sceneOf(v, 'r2').end && <div style={{ position: 'absolute', top: 1330, width: '100%', display: 'flex', justifyContent: 'center' }}><Chip text={tr('comment')} s={sp(t, sceneOf(v, 'r2').start + 0.3, fps, 9, 220)} /></div>}
+        {sceneOf(v, 'r1') && t >= sceneOf(v, 'r1').start && t < sceneOf(v, 'r1').end && <div style={{ position: 'absolute', top: 1330, width: '100%', display: 'flex', justifyContent: 'center' }}><Chip text={tr('follow')} glow={PINK} s={sp(t, sceneOf(v, 'r1').start + 0.3, fps, 9, 220)} /></div>}
+        {revealAt && t >= revealAt && <div style={{ position: 'absolute', top: 1320, width: '100%', display: 'flex', justifyContent: 'center' }}><Chip text={`${tr('revealed')} ${SIGNS[r1.sign].name}`} glow={SIGNS[r1.sign].color} s={sp(t, revealAt + 0.3, fps, 8, 220)} style={{ fontFamily: DISPLAY, fontSize: 44 }} /></div>}
       </>
     );
   } else if (view === 'card') {
@@ -254,7 +255,7 @@ export const RankingCosmic = ({ v, story, voice }) => {
     body = (
       <>
         <div style={{ position: 'absolute', top: 190, width: '100%', textAlign: 'center' }}>
-          <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 70, ...gradText }}>#1 IS A SECRET</div>
+          <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 70, ...gradText }}>{tr('secret')}</div>
         </div>
         <div style={{ position: 'absolute', left: 540 - ballSize / 2, top: ballTop, transition: 'none' }}>
           <CrystalBall frame={frame} size={ballSize} intensity={0.3 + 0.2 * Math.sin(frame / 8)} />
@@ -300,7 +301,7 @@ export const RankingCosmic = ({ v, story, voice }) => {
         )}
       </AbsoluteFill>
       <div style={{ position: 'absolute', top: 110, width: '100%', display: 'flex', justifyContent: 'space-between', padding: '0 70px', boxSizing: 'border-box', fontFamily: TEXT, fontWeight: 700, fontSize: 28, color: 'rgba(255,255,255,0.75)', letterSpacing: 4 }}>
-        <span>✦ THE ZODIAC REPORT</span><span>TOP 3 · Nº {story.number}</span>
+        <span>✦ THE ZODIAC REPORT</span><span>{tr('top')} {story.number}</span>
       </div>
       <CosmicCaptions v={v} frame={frame} fps={fps} />
       {changes.map((c) => { const u = (t - c) / 0.35; return u > 0 && u < 1 ? <AbsoluteFill key={'fl' + c} style={{ background: `radial-gradient(circle, ${PINK}88, transparent 70%)`, opacity: Math.sin(u * Math.PI) * 0.8 }} /> : null; })}

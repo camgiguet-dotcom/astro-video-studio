@@ -54,7 +54,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-chatterbox-turbo-whisper-v1
+          key: hf-chatterbox-turbo-mtl-whisper-v2
 
       - name: Fabrication des vidéos
         env:

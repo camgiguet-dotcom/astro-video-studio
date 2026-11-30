@@ -8,7 +8,13 @@ const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 export const LINE = '#f4ede1';
 const GOLD = '#e8c547';
 
-export const at = (words, w, fallback) => (words.find((x) => x.w.toLowerCase().startsWith((w || '').toLowerCase())) || {}).start ?? fallback;
+// trouve quand un mot est prononcé (gère « l'appelles », « t'es » : on regarde aussi après l'apostrophe)
+export const at = (words, w, fallback) => {
+  const q = (w || '').toLowerCase();
+  if (!q) return fallback;
+  const hit = words.find((x) => { const t = x.w.toLowerCase(); return t.startsWith(q) || t.split(/['’]/).some((p) => p.startsWith(q)); });
+  return hit ? hit.start : fallback;
+};
 
 // trait qui se dessine : progression 0→1 sur `dur` s à partir de `from`
 const draw = (t, from, dur = 0.6) => interpolate(t, [from, from + dur], [0, 1], clamp);

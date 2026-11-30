@@ -52,6 +52,8 @@ for r in releases:
     vids = [a['name'][:-4] for a in assets if a['name'].endswith('.mp4')]
     vids.sort(key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
     for n in vids:
+        if n.startswith(('fr-', 'test-')):  # Instagram = anglais uniquement, jamais les tests
+            continue
         is_h = n.startswith('horoscope')
         if KIND == 'horoscope' and not (is_h and TODAY in n):
             continue

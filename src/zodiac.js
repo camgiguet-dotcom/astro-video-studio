@@ -23,3 +23,35 @@ export const RED = '#e2412e';
 export const FONT = '"Studio Condensed", "Arial Narrow", sans-serif';
 export const MONO = '"Studio Mono", "Courier New", monospace';
 export const SYMBOL = '"Studio Symbols", "Apple Symbols", sans-serif';
+
+// ---------- langues ----------
+const FR = {
+  aries: ['BÉLIER', '21 MARS – 19 AVR', 'FEU', 'MARS', 'CARDINAL'],
+  taurus: ['TAUREAU', '20 AVR – 20 MAI', 'TERRE', 'VÉNUS', 'FIXE'],
+  gemini: ['GÉMEAUX', '21 MAI – 20 JUIN', 'AIR', 'MERCURE', 'MUTABLE'],
+  cancer: ['CANCER', '21 JUIN – 22 JUIL', 'EAU', 'LUNE', 'CARDINAL'],
+  leo: ['LION', '23 JUIL – 22 AOÛT', 'FEU', 'SOLEIL', 'FIXE'],
+  virgo: ['VIERGE', '23 AOÛT – 22 SEPT', 'TERRE', 'MERCURE', 'MUTABLE'],
+  libra: ['BALANCE', '23 SEPT – 22 OCT', 'AIR', 'VÉNUS', 'CARDINAL'],
+  scorpio: ['SCORPION', '23 OCT – 21 NOV', 'EAU', 'PLUTON', 'FIXE'],
+  sagittarius: ['SAGITTAIRE', '22 NOV – 21 DÉC', 'FEU', 'JUPITER', 'MUTABLE'],
+  capricorn: ['CAPRICORNE', '22 DÉC – 19 JANV', 'TERRE', 'SATURNE', 'CARDINAL'],
+  aquarius: ['VERSEAU', '20 JANV – 18 FÉV', 'AIR', 'URANUS', 'FIXE'],
+  pisces: ['POISSONS', '19 FÉV – 20 MARS', 'EAU', 'NEPTUNE', 'MUTABLE'],
+};
+const EN = Object.fromEntries(Object.entries(SIGNS).map(([k, s]) => [k, [s.name, s.dates, s.element, s.planet, s.mode]]));
+const UI = {
+  en: { secret: '#1 IS A SECRET', comment: '💬 Comment your sign', follow: '✦ Follow for more', revealed: '✦ REVEALED:', twist: 'PLOT TWIST', top: 'TOP 3 · Nº', horoscope: 'YOUR HOROSCOPE', notHere1: 'YOUR SIGN', notHere2: "ISN'T HERE?", part2: '➕ PART 2 TOMORROW', part: 'PART', sign: 'SIGN', ruled: 'RULED BY', about: 'EVERYTHING ABOUT', rankings: 'RANKINGS', inThe: 'IN THE', love: '💘 LOVE MATCH', tag: 'TAG YOUR', guess: '🤔 DID YOU GUESS?' },
+  fr: { secret: 'LE N°1 EST SECRET', comment: '💬 Écris ton signe', follow: '✦ Abonne-toi', revealed: '✦ RÉVÉLÉ :', twist: 'RETOURNEMENT', top: 'TOP 3 · N°', horoscope: 'TON HOROSCOPE', notHere1: 'TON SIGNE', notHere2: "N'EST PAS LÀ ?", part2: '➕ PARTIE 2 DEMAIN', part: 'PARTIE', sign: 'SIGNE', ruled: 'GOUVERNÉ PAR', about: 'TOUT SUR LE', rankings: 'CLASSEMENTS', inThe: 'DANS LES', love: '💘 COMPATIBILITÉ', tag: 'TAGUE TON', guess: '🤔 TU AS DEVINÉ ?' },
+};
+let LANG = 'en';
+export const applyLang = (lang = 'en') => {
+  if (lang === LANG) return;
+  LANG = lang;
+  const src = lang === 'fr' ? FR : EN;
+  for (const k of Object.keys(SIGNS)) {
+    const [name, dates, element, planet, mode] = src[k];
+    Object.assign(SIGNS[k], { name, dates, element, planet, mode });
+  }
+};
+export const tr = (key) => (UI[LANG] || UI.en)[key] || UI.en[key];

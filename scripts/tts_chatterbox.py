@@ -1,36 +1,45 @@
-"""Voix off anglaise très naturelle (Chatterbox Turbo, open source, local) + mots horodatés (faster-whisper).
+"""Voix off très naturelle : anglais (Chatterbox Turbo) ou français (Chatterbox multilingue) + mots horodatés (faster-whisper).
 
 Usage: .venv-cb/bin/python scripts/tts_chatterbox.py stories/x.json <nom_sortie> [voices/ref.wav | default]
 -> public/<nom>.wav + public/<nom>.json (même format que tts_kokoro.py : words / scenes / duration)
 """
 import json, sys
 import numpy as np, torch, soundfile as sf
-from chatterbox.tts_turbo import ChatterboxTurboTTS
 from faster_whisper import WhisperModel
 
-GAP = 0.18
+GAP = 0.06
 story = json.load(open(sys.argv[1]))
 out = sys.argv[2]
 ref = sys.argv[3] if len(sys.argv) > 3 else story.get('voice_ref', 'default')
 ref = None if ref == 'default' else ref
+LANG = story.get('lang', 'en')
 
 dev = 'mps' if torch.backends.mps.is_available() else 'cpu'
-tts = ChatterboxTurboTTS.from_pretrained(device=dev)
+if LANG == 'en':
+    from chatterbox.tts_turbo import ChatterboxTurboTTS
+    tts = ChatterboxTurboTTS.from_pretrained(device=dev)
+    say = lambda text, first: tts.generate(text, **({'audio_prompt_path': ref} if (ref and first) else {}))
+    asr = WhisperModel('base.en', device='cpu', compute_type='int8')
+else:
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    tts = ChatterboxMultilingualTTS.from_pretrained(device=dev)
+    if not ref or 'af_' in ref:
+        ref = f'voices/{LANG}_ref.wav'
+    say = lambda text, first: tts.generate(text, language_id=LANG, audio_prompt_path=ref, exaggeration=0.6, cfg_weight=0.35)
+    asr = WhisperModel('base', device='cpu', compute_type='int8')
 SR = tts.sr
-asr = WhisperModel('base.en', device='cpu', compute_type='int8')
 
 chunks, words, scenes = [], [], []
 t = 0.0
 for i, sc in enumerate(story['scenes']):
-    kw = {'audio_prompt_path': ref} if (ref and i == 0) else {}
-    a = tts.generate(sc['text'], **kw).squeeze(0).numpy().astype(np.float32)
+    a = say(sc['text'], i == 0).squeeze(0).numpy().astype(np.float32)
     # coupe le silence de fin superflu
     nz = np.nonzero(np.abs(a) > 0.01)[0]
-    if len(nz):
-        a = a[: min(len(a), nz[-1] + int(0.08 * SR))]
+    if len(nz):  # coupe les silences au début et à la fin de chaque scène
+        a = a[max(0, nz[0] - int(0.03 * SR)): min(len(a), nz[-1] + int(0.06 * SR))]
     tmp = f'/tmp/_cb_{out}_{i}.wav'
     sf.write(tmp, a, SR)
-    segs, _ = asr.transcribe(tmp, word_timestamps=True, language='en', initial_prompt=sc['text'])
+    segs, _ = asr.transcribe(tmp, word_timestamps=True, language=LANG, initial_prompt=sc['text'])
     for s in segs:
         for w in s.words:
             raw = w.word.strip()

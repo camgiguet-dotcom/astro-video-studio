@@ -12,7 +12,16 @@ PY = os.environ.get('TTS_PY') or ('.venv-cb/bin/python' if ENGINE == 'chatterbox
 SIGNS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo', 'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
 
 
-COMPOSITION = {'ranking': 'Ranking', 'horoscope': 'Horoscope2', 'about': 'About', 'tarot': 'Tarot2'}
+FR_NAMES = {'aries': 'bélier', 'taurus': 'taureau', 'gemini': 'gémeaux', 'cancer': 'cancer', 'leo': 'lion', 'virgo': 'vierge',
+            'libra': 'balance', 'scorpio': 'scorpion', 'sagittarius': 'sagittaire', 'capricorn': 'capricorne', 'aquarius': 'verseau', 'pisces': 'poissons'}
+
+
+def said(story, key):
+    """nom du signe tel qu'il doit être prononcé dans la langue de l'histoire"""
+    return FR_NAMES[key] if story.get('lang') == 'fr' else key
+
+
+COMPOSITION = {'ranking': 'RankingCosmic', 'horoscope': 'HoroscopeCosmic', 'about': 'AboutCosmic', 'tarot': 'TarotCosmic'}
 
 
 def check_other(story, name):
@@ -31,8 +40,8 @@ def check_other(story, name):
         need('intro', 'outro', *[f's{i}' for i in range(1, len(story['signs']) + 1)])
         for i, it in enumerate(story['signs'], 1):
             sign_ok(it['sign'])
-            if it['sign'].lower() not in text.get(f's{i}', '').lower():
-                errs.append(f's{i}: doit prononcer « {it["sign"]} »')
+            if said(story, it['sign']) not in text.get(f's{i}', '').lower():
+                errs.append(f's{i}: doit prononcer « {said(story, it["sign"])} »')
     elif fmt == 'about':
         need('intro', 'id', 'b1', 'b2', 'b3', 'rank', 'match', 'outro')
         sign_ok(story['sign'])
@@ -73,11 +82,11 @@ def check(story, name):
         def txt_of(sid):
             return next((s['text'] for s in story['scenes'] if s['id'] == sid), '')
         real_sid = 'reveal' if (story.get('mystery') and r['rank'] == 1) else f"r{r['rank']}"
-        if r['sign'].lower() not in txt_of(real_sid).lower():
-            errs.append(f"{real_sid}: le texte doit prononcer « {r['sign']} »")
-        if r.get('fake') and r['fake'].lower() not in txt_of(f"r{r['rank']}").lower():
-            errs.append(f"r{r['rank']}: le texte doit prononcer « {r['fake']} »")
-        if story.get('mystery') and r['rank'] == 1 and r['sign'].lower() in (txt_of('r1') + txt_of('r1clues') + txt_of('r1story')).lower():
+        if said(story, r['sign']) not in txt_of(real_sid).lower():
+            errs.append(f"{real_sid}: le texte doit prononcer « {said(story, r['sign'])} »")
+        if r.get('fake') and said(story, r['fake']) not in txt_of(f"r{r['rank']}").lower():
+            errs.append(f"r{r['rank']}: le texte doit prononcer « {said(story, r['fake'])} »")
+        if story.get('mystery') and r['rank'] == 1 and said(story, r['sign']) in (txt_of('r1') + txt_of('r1clues') + txt_of('r1story')).lower():
             errs.append('mystère : le signe n°1 ne doit pas être prononcé avant la révélation')
     if len(story.get('title', [])) != 3:
         errs.append('title doit avoir 3 lignes')
@@ -103,6 +112,18 @@ for f in files:
         run([PY, 'scripts/tts_chatterbox.py', f, name, story.get('voice_ref', 'voices/af_heart.wav')])
     else:
         run([PY, 'scripts/tts_kokoro.py', f, name])
+    # accélération de la voix sans changer sa hauteur (rythme TikTok)
+    tempo = float(story.get('tempo', os.environ.get('TEMPO', 1.18)))
+    if abs(tempo - 1) > 0.01:
+        run(['npx', 'remotion', 'ffmpeg', '-loglevel', 'error', '-y', '-i', f'public/{name}.wav', '-filter:a', f'atempo={tempo}', f'public/{name}.fast.wav'])
+        os.replace(f'public/{name}.fast.wav', f'public/{name}.wav')
+        vj = json.load(open(f'public/{name}.json'))
+        for w in vj['words']:
+            w['start'] = round(w['start'] / tempo, 3); w['end'] = round(w['end'] / tempo, 3)
+        for sc in vj['scenes']:
+            sc['start'] = round(sc['start'] / tempo, 3); sc['end'] = round(sc['end'] / tempo, 3)
+        vj['duration'] = round((vj['duration'] - 0.8) / tempo + 0.6, 3)
+        json.dump(vj, open(f'public/{name}.json', 'w'), indent=1)
     v = json.load(open(f'public/{name}.json'))
     json.dump({'v': v, 'story': story, 'voice': f'{name}.wav'}, open(f'out/props/{name}.json', 'w'))
     run(['npx', 'remotion', 'render', 'src/index.jsx', COMPOSITION.get(story.get('format', 'ranking'), 'Ranking'), f'out/videos/{name}.mp4', f'--props=out/props/{name}.json', '--concurrency=' + os.environ.get('CONCURRENCY', '4')])
