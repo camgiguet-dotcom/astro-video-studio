@@ -2,6 +2,7 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { SIGNS, ORDER, G, INK, PAPER, YELLOW, RED, FONT, MONO, SYMBOL } from './zodiac.js';
+import { CosmicBg, CrystalBall, Constellation, DISPLAY, TEXT, PINK, CYAN, VIOLET } from './cosmic.jsx';
 
 const Dots = () => (
   <AbsoluteFill style={{ backgroundImage: 'radial-gradient(rgba(0,0,0,0.06) 2px, transparent 2.4px)', backgroundSize: '30px 30px' }} />
@@ -112,3 +113,36 @@ export const LogoWide = () => (
     </div>
   </AbsoluteFill>
 );
+
+// ---------- bannière YouTube, DA Cosmic (zone sûre centrale 1546x423) ----------
+export const YoutubeBannerCosmic = () => {
+  const frame = 120;
+  const glassS = { background: 'linear-gradient(160deg, rgba(255,255,255,0.14), rgba(255,255,255,0.04))', border: '2px solid rgba(255,255,255,0.28)', borderRadius: 30, boxShadow: `0 0 50px ${VIOLET}55`, boxSizing: 'border-box' };
+  const grad = { background: `linear-gradient(90deg, ${PINK}, ${VIOLET} 50%, ${CYAN})`, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' };
+  return (
+    <AbsoluteFill>
+      <div style={{ transform: 'scale(2.37)', transformOrigin: 'top left', width: 1080, height: 608, position: 'absolute' }}><CosmicBg frame={frame} /></div>
+      <div style={{ position: 'absolute', left: 507, top: 508, width: 1546, height: 423, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+          {[['1', 'scorpio'], ['2', 'leo'], ['3', 'pisces']].map(([n, k]) => (
+            <div key={n} style={{ ...glassS, width: 430, height: 110, display: 'flex', alignItems: 'center', gap: 18, padding: '0 24px' }}>
+              <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 46, width: 70, ...grad }}>#{n}</div>
+              <div style={{ position: 'relative', width: 80, height: 80 }}>
+                <div style={{ position: 'absolute', left: -10, top: -10 }}><Constellation sign={k} u={1} size={100} color={SIGNS[k].color} /></div>
+                <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SYMBOL, fontSize: 60, color: '#fff', textShadow: `0 0 18px ${SIGNS[k].color}` }}>{G(SIGNS[k].glyph)}</div>
+              </div>
+              <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 40, color: '#fff' }}>{SIGNS[k].name}</div>
+            </div>
+          ))}
+        </div>
+        <div style={{ textAlign: 'center', flex: 1 }}>
+          <div style={{ fontFamily: TEXT, fontWeight: 700, fontSize: 30, color: CYAN, letterSpacing: 8 }}>✦ DAILY ZODIAC RANKINGS ✦</div>
+          <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 108, color: '#fff', lineHeight: 1.05, marginTop: 10 }}>THE <span style={{ ...grad, filter: `drop-shadow(0 0 20px ${PINK}88)` }}>ZODIAC</span></div>
+          <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 108, color: '#fff', lineHeight: 1.05 }}>REPORT</div>
+          <div style={{ fontFamily: TEXT, fontWeight: 700, fontSize: 38, color: 'rgba(255,255,255,0.85)', marginTop: 18 }}>Is your sign on the list? 👀</div>
+        </div>
+        <div style={{ transform: 'scale(0.62)', transformOrigin: 'center', width: 330, display: 'flex', justifyContent: 'center' }}><CrystalBall frame={frame} size={500} intensity={0.6} /></div>
+      </div>
+    </AbsoluteFill>
+  );
+};

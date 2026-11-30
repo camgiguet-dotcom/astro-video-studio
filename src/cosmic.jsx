@@ -49,7 +49,7 @@ export const CosmicBg = ({ frame, tint = VIOLET }) => (
 );
 
 // ---------- constellation d'un signe (étoiles + traits qui se dessinent) ----------
-const Constellation = ({ sign, u, size = 300, color = CYAN }) => {
+export const Constellation = ({ sign, u, size = 300, color = CYAN }) => {
   const r = rnd(hash(sign) + 7);
   const pts = Array.from({ length: 6 }, () => [20 + r() * (size - 40), 20 + r() * (size - 40)]);
   const d = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0]} ${p[1]}`).join(' ');
@@ -81,7 +81,7 @@ const Ring = ({ level, u, size = 260, label }) => {
 };
 
 // ---------- boule de cristal ----------
-const CrystalBall = ({ frame, size = 520, revealSign = null, burst = 0, intensity = 0 }) => {
+export const CrystalBall = ({ frame, size = 520, revealSign = null, burst = 0, intensity = 0 }) => {
   const s = revealSign ? SIGNS[revealSign] : null;
   return (
     <div style={{ position: 'relative', width: size, height: size * 1.18 }}>

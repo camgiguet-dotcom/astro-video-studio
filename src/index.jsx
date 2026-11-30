@@ -1,5 +1,5 @@
 import { registerRoot, Composition, Still, staticFile } from 'remotion';
-import { ProfilePic, YoutubeBanner, LogoMark, LogoWide } from './Brand.jsx';
+import { ProfilePic, YoutubeBanner, LogoMark, LogoWide, YoutubeBannerCosmic } from './Brand.jsx';
 import { Horoscope, About, Tarot } from './formats.jsx';
 import { Tarot2, Horoscope2 } from './formats2.jsx';
 import { RankingCosmic } from './cosmic.jsx';
@@ -64,6 +64,7 @@ const Root = () => (
   <Still id="LogoMark" component={LogoMark} width={1080} height={1080} />
   <Still id="LogoWide" component={LogoWide} width={2000} height={620} />
   <Still id="ProfilePic" component={ProfilePic} width={1080} height={1080} />
+  <Still id="YoutubeBannerCosmic" component={YoutubeBannerCosmic} width={2560} height={1440} />
   <Still id="YoutubeBanner" component={YoutubeBanner} width={2560} height={1440} />
   </>
 );
