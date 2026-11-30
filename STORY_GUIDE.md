@@ -120,6 +120,8 @@ Varier les types : au moins 4 types différents par vidéo. Textes de bulles/not
 
 ## Règles d'écriture
 
+- SOUS-TITRES TRÈS CLAIRS : phrases courtes, mots simples, pas de suites de chiffres ni d'abréviations bizarres, ponctuation normale ; écrire les nombres en toutes lettres seulement s'ils sont courts. Les sous-titres s'affichent par groupes de 3 mots, toujours au premier plan.
+
 - Hook dans les 2 premières secondes.
 - Situations concrètes du quotidien (textos, ex, 3 h du matin, groupe d'amis, resto, boulot, argent), jamais des généralités.
 - Phrases courtes, anglais parlé, humour taquin, jamais méchant.

@@ -387,11 +387,13 @@ export const Captions = ({ v, frame, fps, dark }) => {
   const g0 = Math.floor(k / 3) * 3;
   const group = sceneWords.slice(g0, g0 + 3);
   const pop = spring({ frame: frame - Math.round(group[0].start * fps), fps, config: { damping: 13, stiffness: 240 } });
+  const chars = group.reduce((n, w) => n + w.w.length, 0);
+  const fs = chars > 24 ? 56 : chars > 18 ? 64 : 74; // jamais plus large que l'écran
   return (
-    <div style={{ position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', transform: `scale(${0.85 + pop * 0.15})` }}>
+    <div style={{ position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', transform: `scale(${0.85 + pop * 0.15})`, zIndex: 1000 }}>
       <div style={{ display: 'flex', gap: 14, background: '#fff', border: `5px solid ${INK}`, borderRadius: 20, padding: '14px 22px', boxShadow: `8px 8px 0 ${INK}` }}>
         {group.map((w, i) => (
-          <span key={i} style={{ fontFamily: FONT, fontWeight: 800, fontSize: 74, color: INK, padding: '0 10px', borderRadius: 10, background: w === cur ? YELLOW : 'transparent' }}>{w.w}</span>
+          <span key={i} style={{ fontFamily: FONT, fontWeight: 800, fontSize: fs, color: INK, whiteSpace: 'nowrap', padding: '0 10px', borderRadius: 10, background: w === cur ? YELLOW : 'transparent' }}>{w.w}</span>
         ))}
       </div>
     </div>
@@ -492,7 +494,6 @@ export const Ranking = ({ v, story, voice }) => {
       </AbsoluteFill>
       <Header v={v} story={story} color={dark ? LINE : cardRank && view === 'card' ? SIGNS[cardRank.sign].ink : RED} />
       {notifAt && <Notification at={notifAt} fps={fps} frame={frame} title="CHANGE OF MIND" sub={`${SIGNS[fakeR.fake].name} → ${SIGNS[fakeR.sign].name}`} />}
-      <Captions v={v} frame={frame} fps={fps} />
       {revealAt && <Confetti t={t} at={revealAt} fps={fps} />}
       {revealAt && t >= revealAt && t < revealAt + 0.12 && <AbsoluteFill style={{ background: '#fff', opacity: 0.8 }} />}
       {viewStarts.map((c) => {
@@ -501,6 +502,7 @@ export const Ranking = ({ v, story, voice }) => {
         return <div key={'wipe' + c} style={{ position: 'absolute', top: -200, left: 0, width: 1500, height: 2400, background: YELLOW, borderLeft: `14px solid ${INK}`, transform: `translateX(${1200 - u * 2900}px) rotate(8deg)` }} />;
       })}
 
+      <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
       <BgMusic v={v} story={story} />
       {[0, 1.2, 2.4].filter((x) => x < firstStop - 0.6).map((x) => <Sfx key={x} name="spin" at={x} fps={fps} volume={0.35} />)}

@@ -162,7 +162,6 @@ export const Horoscope = ({ v, story, voice }) => {
     <AbsoluteFill style={{ background: PAPER }}>
       <AbsoluteFill style={{ transform: camera(t, starts, frame) }}>{body}</AbsoluteFill>
       <Kicker left="THE ZODIAC REPORT" right={`HOROSCOPE · ${story.date}`} color={cur.id === 'outro' ? LINE : idx >= 0 ? SIGNS[story.signs[idx].sign].ink : '#fff'} />
-      
       <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
       <BgMusic v={v} story={story} />
@@ -287,12 +286,12 @@ export const About = ({ v, story, voice }) => {
     <AbsoluteFill style={{ background: PAPER }}>
       <AbsoluteFill style={{ transform: camera(t, starts, frame) }}>{body}</AbsoluteFill>
       <Kicker left="THE ZODIAC REPORT" right={`SERIES · ${story.number || String(s.n).padStart(2, '0')}/12`} color={['rank', 'match'].includes(cur.id) ? RED : s.ink} />
-      <Captions v={v} frame={frame} fps={fps} />
       {starts.map((c) => {
         const u = ((t - c) * fps + 7) / 14;
         if (u <= 0 || u >= 1) return null;
         return <div key={'wipe' + c} style={{ position: 'absolute', top: -200, left: 0, width: 1500, height: 2400, background: YELLOW, borderLeft: `14px solid ${INK}`, transform: `translateX(${1200 - u * 2900}px) rotate(8deg)` }} />;
       })}
+      <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
       <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.15} fps={fps} volume={0.5} />)}
@@ -416,8 +415,8 @@ export const Tarot = ({ v, story, voice }) => {
       <AbsoluteFill style={{ transform: camera(t, [...starts, ...flips], frame) }}>{body}</AbsoluteFill>
       <Kicker left="THE ZODIAC REPORT" right="TAROT OF THE SIGNS" color="#e8c547" />
       {sceneOf(v, 'p2') && <Cta text="💬 COMMENT YOUR SIGN" from={sceneOf(v, 'p2').end - 1.6} to={sceneOf(v, 'p2').end} t={t} fps={fps} />}
-      <Captions v={v} frame={frame} fps={fps} />
       {revealAt && <Confetti t={t} at={revealAt} fps={fps} />}
+      <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
       <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.15} fps={fps} volume={0.45} />)}

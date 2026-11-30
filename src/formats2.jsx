@@ -228,9 +228,9 @@ export const Tarot2 = ({ v, story, voice }) => {
         {body}
       </AbsoluteFill>
       <div style={{ position: 'absolute', top: 120, width: '100%', display: 'flex', justifyContent: 'space-between', padding: '0 70px', boxSizing: 'border-box', fontFamily: MONO, fontSize: 26, color: GOLD, letterSpacing: 3 }}><span>THE ZODIAC REPORT</span><span>TAROT OF THE SIGNS</span></div>
-      <Captions v={v} frame={frame} fps={fps} />
       {t >= revealAt && t < revealAt + 0.1 && <AbsoluteFill style={{ background: '#fff', opacity: 0.85 }} />}
       <Confetti t={t} at={revealAt} fps={fps} />
+      <Captions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
       <BgMusic v={v} story={story} />
       {starts.map((x) => <Sfx key={'w' + x} name="whoosh" at={x - 0.15} fps={fps} volume={0.45} />)}
