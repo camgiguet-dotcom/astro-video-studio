@@ -44,6 +44,16 @@ if not channel:
 print('Chaîne TikTok Buffer :', channel['name'])
 if '--check' in sys.argv:
     sys.exit(0)
+if '--status' in sys.argv:  # état réel des derniers posts TikTok (envoyé, erreur, lien)
+    org = next(o['id'] for o in orgs)
+    q = '''query($org: OrganizationId!, $ch: ChannelId!) { posts(input: { organizationId: $org, filter: { channelIds: [$ch] } }, first: 20) {
+        edges { node { id status dueAt sentAt externalLink error { message } } } } }'''
+    try:
+        for e in gql(q, {'org': org, 'ch': channel['id']})['posts']['edges']:
+            print(json.dumps(e['node'], ensure_ascii=False))
+    except SystemExit as err:
+        print('Requête posts refusée :', err)
+    sys.exit(0)
 
 os.makedirs('posted', exist_ok=True)
 done = set(open(POSTED).read().split()) if os.path.exists(POSTED) else set()
