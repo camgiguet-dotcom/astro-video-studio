@@ -6,7 +6,7 @@ const FONT = '"Cosmic Display", "Studio Condensed", sans-serif';
 const stroke = (w) => ({ WebkitTextStroke: `${w}px #000`, paintOrder: 'stroke fill' });
 const LINES = [
   { id: 'l1', at: 1.6, text: "WHILE THEY'RE OUT PARTYING, BY THE WAY", who: 'blondie' },
-  { id: 'l2', at: 5.3, text: 'DID YOU HEAR THAT?', who: 'fishy' },
+  { id: 'l2', at: 5.2, text: 'WAIT... DID YOU HEAR THAT?', who: 'fishy' },
   { id: 'l3', at: 8.3, text: 'STAY BEHIND ME.', who: 'blondie' },
   { id: 'l4', at: 15.35, text: 'AAAAAAH!', who: 'fishy' },
   { id: 'l5', at: 17.0, text: "BRO. IT'S A CAT.", who: 'blondie' },
