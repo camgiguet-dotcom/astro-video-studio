@@ -1,5 +1,15 @@
 # Guide des histoires — The Zodiac Report
 
+## ⚡ PRIORITÉ N°1 : ÉNERGIE MAXIMALE (exigé le 2026-11-30, après des tests TikTok où les gens décrochaient à 0:02)
+Les vidéos doivent être une DINGUERIE de dynamisme : ultra rapides, jamais lisses, jamais « propres et sages ». Stop-scroll absolu.
+- **Accroche de fou furieux dans la 1re phrase (< 1,5 s)** : choc, provocation, mystère ou blague. Exemples d'énergie : « Scorpio, delete your ex's number. Now. », « This sign is lying to you right now. », « Number one will make you scream. », « If you're a Leo, I'm sorry. ». JAMAIS « Your horoscope for… », « Everything about… » ou une intro descriptive en premier : ces phrases viennent APRÈS l'accroche.
+- **Ça pop de partout** : beaucoup de beats, qui changent toutes les ~1,6-2 s ; chaque phrase déclenche quelque chose (bulle, tampon, emoji, notification, carte). Remplir `items`, `bubble`, `stamp` au maximum, avec des textes courts et punchy en MAJUSCULES (« RED FLAG 🚩 », « CAUGHT 💀 », « NOT AGAIN 😭 », « 10/10 DELULU »).
+- **Humour pas lisse** : taquin, absurde, un peu insolent, vibe meme/brainrot (« delulu », « ick », « red flag », « main character », « no thoughts », « caught in 4K »), jamais méchant ni vulgaire.
+- **Relances toutes les 5-6 s** pour retenir : « wait for number one », « no, it gets worse », « the last one is personal ».
+- **Plus court** : 25-35 s maximum. Couper tout ce qui ne fait pas rire, peur ou réagir.
+- **Fin qui fait commenter** : question piège, défi ou débat (« Tag the Scorpio who did this. », « Wrong? Prove it in the comments. »).
+- Avant de valider un script, se demander : « est-ce qu'un ado de 15 ans arrêterait de scroller à la 1re seconde ? » Si non, réécrire l'accroche.
+
 ## PLANNING QUOTIDIEN (validé) : 4 vidéos par jour
 
 Tarot et horoscope : versions animées v2 validées le 2026-11-29 (rendues par Tarot2 / Horoscope2, mêmes JSON).
@@ -49,7 +59,7 @@ Autres exemples : `stories/ranking-jealous.json` (001), `stories/done/ranking-00
    Mélanger : ~3 traits flatteurs pour 2 traits taquins (jealous, stubborn, petty, dramatic...).
 3. **Plusieurs mini-scènes par signe** (`beats`), jamais une seule image fixe.
 4. Faux signe au n°2 (« No, wait »), appels à l'action au milieu (affichés automatiquement).
-5. Durée visée 40-55 s.
+5. Durée visée 25-35 s (voir PRIORITÉ N°1).
 
 ## Choix des signes (OBLIGATOIRE)
 
@@ -123,7 +133,7 @@ Timing : le mot `at` d'un beat doit être prononcé APRÈS celui du beat précé
 ## RYTHME (validé 2026-11-30 : « c'était lent à mort »)
 - Le moteur accélère déjà légèrement la voix (+12 %) et laisse 0,12 s entre les scènes. À l'écriture : phrases de 3 à 8 mots, JAMAIS de « ... » (ça crée des blancs), pas d'intro molle.
 - HOOK CHOC dans la toute première phrase (< 2 s) : promesse forte, curiosité ou provocation (« Never lie to these 3 signs. », « Ces 3 signes ne te lâcheront jamais. »).
-- Chaque rNstory : 2 phrases courtes max + 2-3 beats qui changent vite. Viser 30-40 s au total.
+- Chaque rNstory : 2 phrases courtes max + 2-3 beats qui changent vite. Viser 25-35 s au total.
 - Lignes de rang : « Number three. Leo. » / « Numéro trois. Le Lion. » (pas de points de suspension).
 
 ## THÈME VISUEL
