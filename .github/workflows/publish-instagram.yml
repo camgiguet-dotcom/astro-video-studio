@@ -1,10 +1,10 @@
 # Publie 1 vidéo sur Instagram à chaque créneau (4 par jour), dans l'ordre des Releases.
-# Créneaux UTC 13h, 17h, 21h, 1h = 8h, 12h, 16h, 20h heure de New York (public anglophone).
+# 12h UTC = 7h New York : l'horoscope du jour. 17h, 21h, 1h UTC = 12h, 16h, 20h New York : les autres vidéos.
 name: publish-instagram
 
 on:
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '0 12 * * *'
     - cron: '0 17 * * *'
     - cron: '0 21 * * *'
     - cron: '0 1 * * *'
@@ -14,6 +14,11 @@ on:
         description: 'Vérifier la clé seulement (ne publie rien)'
         type: boolean
         default: false
+      kind:
+        description: 'horoscope (celui du jour) ou other'
+        type: choice
+        options: [other, horoscope]
+        default: other
 
 permissions:
   contents: write
@@ -34,7 +39,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/publish_instagram.py ${{ inputs.check && '--check' || '' }}
+        run: python3 scripts/publish_instagram.py ${{ inputs.check && '--check' || '' }} --kind ${{ github.event.schedule == '0 12 * * *' && 'horoscope' || inputs.kind || 'other' }}
       - name: Noter la vidéo comme publiée
         if: ${{ !inputs.check }}
         run: |

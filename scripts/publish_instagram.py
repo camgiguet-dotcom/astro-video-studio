@@ -15,6 +15,9 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio'
 START = os.environ.get('START_TAG', 'videos-20261130')  # rien d'antérieur n'est publié
 POSTED = 'posted/instagram.txt'
 ORDER = ['horoscope', 'ranking', 'about', 'tarot']
+# --kind horoscope : seulement l'horoscope DU JOUR (jamais un ancien) ; --kind other : tout sauf les horoscopes
+KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
+TODAY = time.strftime('%Y-%m-%d', time.gmtime())
 
 
 def call(method, url, params=None, data=None, headers=None):
@@ -49,6 +52,11 @@ for r in releases:
     vids = [a['name'][:-4] for a in assets if a['name'].endswith('.mp4')]
     vids.sort(key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
     for n in vids:
+        is_h = n.startswith('horoscope')
+        if KIND == 'horoscope' and not (is_h and TODAY in n):
+            continue
+        if KIND != 'horoscope' and is_h:
+            continue
         if n not in done:
             todo = (r['tagName'], n)
             break
