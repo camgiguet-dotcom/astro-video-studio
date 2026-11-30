@@ -228,7 +228,7 @@ export const AboutCosmic = ({ v, story, voice }) => {
       {starts.map((c) => {
         const u = ((t - c) * fps + 7) / 14;
         if (u <= 0 || u >= 1) return null;
-        return <div key={'wipe' + c} style={{ position: 'absolute', top: -200, left: 0, width: 1500, height: 2400, background: YELLOW, borderLeft: `14px solid ${INK}`, transform: `translateX(${1200 - u * 2900}px) rotate(8deg)` }} />;
+        return <div key={'wipe' + c} style={{ position: 'absolute', inset: 0, background: `radial-gradient(circle, ${PINK}99, transparent 70%)`, opacity: Math.sin(u * Math.PI) * 0.9 }} />;
       })}
       <CosmicCaptions v={v} frame={frame} fps={fps} />
       <Audio src={staticFile(voice)} />
