@@ -6,6 +6,11 @@ const FONTS = [
   ['Studio Condensed', 'barlow-condensed-latin-800-normal.woff2', '800'],
   ['Studio Mono', 'courier-prime-latin-400-normal.woff2', '400'],
   ['Studio Symbols', 'noto-sans-symbols-symbols-400-normal.woff2', '400'],
+  ['Cosmic Display', 'unbounded-latin-700-normal.woff2', '700'],
+  ['Cosmic Display', 'unbounded-latin-900-normal.woff2', '900'],
+  ['Cosmic Text', 'dm-sans-latin-500-normal.woff2', '500'],
+  ['Cosmic Text', 'dm-sans-latin-700-normal.woff2', '700'],
+  ['Cosmic Text', 'dm-sans-latin-800-normal.woff2', '800'],
 ];
 if (typeof window !== 'undefined' && typeof FontFace !== 'undefined') {
   const h = delayRender('fonts');

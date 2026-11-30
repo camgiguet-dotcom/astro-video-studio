@@ -379,7 +379,7 @@ const CardView = ({ v, story, r, frame, fps }) => {
 // ---------- captions ----------
 // Sous-titres : groupes de 3 mots max, jamais à cheval sur deux phrases (coupure aux pauses),
 // mots recollés (« twenty » + « -one »), toujours au-dessus de tout, sans gros sautillement.
-const captionGroups = (words) => {
+export const captionGroups = (words) => {
   const merged = [];
   for (const w of words) {
     const prev = merged[merged.length - 1];
