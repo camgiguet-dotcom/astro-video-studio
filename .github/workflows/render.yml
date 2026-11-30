@@ -63,7 +63,6 @@ jobs:
         env:
           TTS_ENGINE: chatterbox
           TTS_PY: python
-          CONCURRENCY: '2'
         run: python scripts/render_queue.py
 
       - name: Publication des vidéos (Release)
