@@ -113,7 +113,7 @@ for f in files:
     else:
         run([PY, 'scripts/tts_kokoro.py', f, name])
     # accélération de la voix sans changer sa hauteur (rythme TikTok)
-    tempo = float(story.get('tempo', os.environ.get('TEMPO', 1.18)))
+    tempo = float(story.get('tempo', os.environ.get('TEMPO', 1.12)))
     if abs(tempo - 1) > 0.01:
         run(['npx', 'remotion', 'ffmpeg', '-loglevel', 'error', '-y', '-i', f'public/{name}.wav', '-filter:a', f'atempo={tempo}', f'public/{name}.fast.wav'])
         os.replace(f'public/{name}.fast.wav', f'public/{name}.wav')

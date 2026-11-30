@@ -7,7 +7,7 @@ import json, sys
 import numpy as np, torch, soundfile as sf
 from faster_whisper import WhisperModel
 
-GAP = 0.06
+GAP = 0.12
 story = json.load(open(sys.argv[1]))
 out = sys.argv[2]
 ref = sys.argv[3] if len(sys.argv) > 3 else story.get('voice_ref', 'default')

@@ -120,7 +120,7 @@ Varier les types : au moins 4 types différents par vidéo. Textes de bulles/not
 
 
 ## RYTHME (validé 2026-11-30 : « c'était lent à mort »)
-- Le moteur accélère déjà la voix de 18 %. À l'écriture : phrases de 3 à 8 mots, JAMAIS de « ... » (ça crée des blancs), pas d'intro molle.
+- Le moteur accélère déjà légèrement la voix (+12 %) et laisse 0,12 s entre les scènes. À l'écriture : phrases de 3 à 8 mots, JAMAIS de « ... » (ça crée des blancs), pas d'intro molle.
 - HOOK CHOC dans la toute première phrase (< 2 s) : promesse forte, curiosité ou provocation (« Never lie to these 3 signs. », « Ces 3 signes ne te lâcheront jamais. »).
 - Chaque rNstory : 2 phrases courtes max + 2-3 beats qui changent vite. Viser 30-40 s au total.
 - Lignes de rang : « Number three. Leo. » / « Numéro trois. Le Lion. » (pas de points de suspension).
@@ -128,14 +128,8 @@ Varier les types : au moins 4 types différents par vidéo. Textes de bulles/not
 ## THÈME VISUEL
 Tout est rendu dans le thème « Cosmic » (ciel de nuit, verre, néons, constellations, boule de cristal) : rien à faire côté JSON.
 
-## VERSION FRANÇAISE (TikTok) : 2 vidéos par jour
-- Mêmes formats et même JSON + `"lang": "fr"` ; fichiers préfixés `fr-` : `stories/queue/fr-horoscope-<YYYY-MM-DD>.json` et `stories/queue/fr-ranking-<NNN>-<slug>.json` (numérotation FR séparée, voir stories/done/fr-ranking-*).
-- Exemples de référence : `stories/examples/fr-ranking-001-fideles.json`, `stories/examples/fr-horoscope-2026-11-30.json`.
-- ADAPTER, ne pas traduire : tutoiement, humour/second degré français, références de la vie en France (groupe WhatsApp de la famille, resto du dimanche, boulot, métro, vacances). Accroches qui marchent en France (« Les 3 signes les plus… », « Écris ton signe en commentaire »).
-- Noms des signes à PRONONCER en français : Bélier, Taureau, Gémeaux, Cancer, Lion, Vierge, Balance, Scorpion, Sagittaire, Capricorne, Verseau, Poissons (le JSON garde les clés anglaises : "sign": "leo").
-- Indices du n°1 en français, mots exacts : feu/terre/air/eau ; cardinal/fixe/mutable ; Mars, Vénus, Mercure, Lune, Soleil, Pluton, Jupiter, Saturne, Uranus, Neptune.
-- `title`, `trait`, `tag`, bulles, notes : en français. `date` horoscope ex. « MARDI · 1 DÉC », `sky` ex. « 🌙 LUNE → BALANCE ».
-- Le classement FR peut avoir d'autres signes/traits que l'anglais du jour (nouveau tirage pick_signs.py).
+## LANGUE
+Tout en ANGLAIS uniquement (la version française a été abandonnée le 2026-11-30 : ne jamais écrire de fichier fr-*).
 
 ## Sous-titres (clairs, sans bug)
 

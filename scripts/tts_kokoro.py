@@ -10,7 +10,7 @@ import soundfile as sf
 from kokoro import KPipeline
 
 SR = 24000
-GAP = 0.06  # silence entre deux scènes (s)
+GAP = 0.12  # silence entre deux scènes (s)
 
 story = json.load(open(sys.argv[1]))
 out = sys.argv[2]
