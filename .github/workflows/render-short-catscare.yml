@@ -54,4 +54,5 @@ jobs:
       - name: Publier la vidéo (Release de test)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "short-catscare-$(date -u +%Y%m%d-%H%M)" out/its-just-the-cat.mp4 --title "Short test : It's just the cat" --notes "Prototype 3D style Roblox (non publié sur les réseaux)."
+        run: |
+          gh release create "short-catscare-$(date -u +%Y%m%d-%H%M)" out/its-just-the-cat.mp4 --title "Short test - It's just the cat" --notes "Prototype 3D style Roblox, non publié sur les réseaux."
