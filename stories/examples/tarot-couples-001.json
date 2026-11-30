@@ -1,16 +1,102 @@
-{"format":"tarot","title":["THE 3 COUPLES","ALWAYS","END UP TOGETHER"],"voice":"af_heart","speed":1.05,
- "caption":"Did you guess the number one couple before the end? 💞",
- "hashtags":["#astrology","#zodiaccouples","#zodiacsigns","#tarot","#love","#compatibility"],
- "picks":[
-  {"rank":3,"signs":["gemini","libra"],"items":[{"at":"hours","text":"📞 4 hours"},{"at":"still","text":"still talking…"}]},
-  {"rank":2,"signs":["leo","sagittarius"],"items":[{"at":"adventure","text":"✈️ last minute trip"}],"stamp":{"at":"shine","text":"POWER COUPLE"}},
-  {"rank":1,"signs":["taurus","cancer"],"clues":["EARTH","WATER"],"items":[{"at":"sofa","text":"🛋️ + 🍝 = love"}],"stamp":{"at":"years","text":"40 YEARS"}}
+{
+ "format": "tarot",
+ "title": [
+  "THE 3 COUPLES",
+  "ALWAYS",
+  "END UP TOGETHER"
  ],
- "scenes":[
-  {"id":"intro","text":"The three zodiac couples that always end up together. Guess number one before the end."},
-  {"id":"p3","text":"Number three. Gemini and Libra. They talk for hours. And the next day? Still talking."},
-  {"id":"p2","text":"Number two. Leo and Sagittarius. Every weekend is an adventure. Together, they shine."},
-  {"id":"p1","text":"And number one. An earth sign and a water sign. A sofa, pasta, and forty years together."},
-  {"id":"reveal","text":"Did you guess? It's Taurus and Cancer."},
-  {"id":"outro","text":"Write your sign and your partner's sign in the comments."}
- ]}
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Did you guess the number one couple before the end? 💞",
+ "hashtags": [
+  "#astrology",
+  "#zodiaccouples",
+  "#zodiacsigns",
+  "#tarot",
+  "#love",
+  "#compatibility"
+ ],
+ "picks": [
+  {
+   "rank": 3,
+   "signs": [
+    "gemini",
+    "libra"
+   ],
+   "items": [
+    {
+     "at": "hours",
+     "text": "📞 4 hours"
+    },
+    {
+     "at": "still",
+     "text": "still talking…"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "signs": [
+    "leo",
+    "sagittarius"
+   ],
+   "items": [
+    {
+     "at": "adventure",
+     "text": "✈️ last minute trip"
+    }
+   ],
+   "stamp": {
+    "at": "shine",
+    "text": "POWER COUPLE"
+   }
+  },
+  {
+   "rank": 1,
+   "signs": [
+    "taurus",
+    "cancer"
+   ],
+   "clues": [
+    "EARTH",
+    "WATER"
+   ],
+   "items": [
+    {
+     "at": "sofa",
+     "text": "🛋️ + 🍝 = love"
+    }
+   ],
+   "stamp": {
+    "at": "years",
+    "text": "40 YEARS"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "text": "The three zodiac couples that always end up together. Guess number one before the end."
+  },
+  {
+   "id": "p3",
+   "text": "Number three. Gemini and Libra. They talk for hours. And the next day? Still talking."
+  },
+  {
+   "id": "p2",
+   "text": "Number two. Leo and Sagittarius. Every weekend is an adventure. Together, they shine."
+  },
+  {
+   "id": "p1",
+   "text": "And number one. An earth sign and a water sign. A sofa, pasta, and forty years together."
+  },
+  {
+   "id": "reveal",
+   "text": "Did you guess? It's Taurus and Cancer."
+  },
+  {
+   "id": "outro",
+   "text": "Write your sign and your partner's sign in the comments."
+  }
+ ]
+}

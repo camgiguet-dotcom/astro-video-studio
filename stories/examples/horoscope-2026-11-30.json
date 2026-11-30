@@ -1,21 +1,145 @@
-{"format":"horoscope","date":"MONDAY · NOV 30","part":1,"sky":"🌙 MOON → VIRGO","voice":"af_heart","speed":1.05,
- "caption":"Your Monday horoscope 🔮 Part 2 tomorrow — follow so you don't miss your sign!",
- "hashtags":["#horoscope","#astrology","#zodiacsigns","#dailyhoroscope","#moon","#virgo"],
- "signs":[
-  {"sign":"aries","tag":"SOMEONE IS WAITING","beat":{"type":"chat","title":"??? 💬","items":[{"at":"message","text":"u up?","me":false},{"at":"answer","text":"typing…","me":true}]}},
-  {"sign":"taurus","tag":"MONEY INCOMING","beat":{"type":"emoji","hero":"💸","items":[{"at":"refund","text":"refund: approved"}]}},
-  {"sign":"gemini","tag":"SAY YES TOMORROW","beat":{"type":"calendar","title":"TUESDAY","sub":"01","circleAt":"tomorrow","items":[{"at":"plan","text":"new plan ✨"}]}},
-  {"sign":"cancer","tag":"A FRIEND NEEDS YOU","beat":{"type":"person","mood":"sad","bubble":{"at":"call","text":"can you call me?"}}},
-  {"sign":"leo","tag":"ALL EYES ON YOU","beat":{"type":"spotlight","mood":"smug","bubble":{"at":"notice","text":"finally 😌"}}},
-  {"sign":"virgo","tag":"THE MOON IS YOURS","beat":{"type":"list","title":"VIRGO TO-DO","items":[{"at":"list","text":"fix everything"},{"at":"rest","text":"rest (for once)"}]}}
+{
+ "format": "horoscope",
+ "date": "MONDAY · NOV 30",
+ "part": 1,
+ "sky": "🌙 MOON → VIRGO",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Your Monday horoscope 🔮 Part 2 tomorrow — follow so you don't miss your sign!",
+ "hashtags": [
+  "#horoscope",
+  "#astrology",
+  "#zodiacsigns",
+  "#dailyhoroscope",
+  "#moon",
+  "#virgo"
  ],
- "scenes":[
-  {"id":"intro","text":"Your horoscope for Monday. The Moon moves into Virgo today. Find your sign."},
-  {"id":"s1","text":"Aries. Someone is waiting for your message. Don't make them wait for an answer too long."},
-  {"id":"s2","text":"Taurus. Money is coming back to you. A refund, a gift, or a debt finally paid."},
-  {"id":"s3","text":"Gemini. Say yes to the plan someone offers. Tomorrow, it starts."},
-  {"id":"s4","text":"Cancer. A friend is quieter than usual. Call them tonight."},
-  {"id":"s5","text":"Leo. Today, people notice you. Wear the outfit."},
-  {"id":"s6","text":"Virgo. The Moon is in your sign. Make your list, then rest for once."},
-  {"id":"outro","text":"Your sign isn't here? Part two is tomorrow. Follow so you don't miss it."}
- ]}
+ "signs": [
+  {
+   "sign": "aries",
+   "tag": "SOMEONE IS WAITING",
+   "beat": {
+    "type": "chat",
+    "title": "??? 💬",
+    "items": [
+     {
+      "at": "message",
+      "text": "u up?",
+      "me": false
+     },
+     {
+      "at": "answer",
+      "text": "typing…",
+      "me": true
+     }
+    ]
+   }
+  },
+  {
+   "sign": "taurus",
+   "tag": "MONEY INCOMING",
+   "beat": {
+    "type": "emoji",
+    "hero": "💸",
+    "items": [
+     {
+      "at": "refund",
+      "text": "refund: approved"
+     }
+    ]
+   }
+  },
+  {
+   "sign": "gemini",
+   "tag": "SAY YES TOMORROW",
+   "beat": {
+    "type": "calendar",
+    "title": "TUESDAY",
+    "sub": "01",
+    "circleAt": "tomorrow",
+    "items": [
+     {
+      "at": "plan",
+      "text": "new plan ✨"
+     }
+    ]
+   }
+  },
+  {
+   "sign": "cancer",
+   "tag": "A FRIEND NEEDS YOU",
+   "beat": {
+    "type": "person",
+    "mood": "sad",
+    "bubble": {
+     "at": "call",
+     "text": "can you call me?"
+    }
+   }
+  },
+  {
+   "sign": "leo",
+   "tag": "ALL EYES ON YOU",
+   "beat": {
+    "type": "spotlight",
+    "mood": "smug",
+    "bubble": {
+     "at": "notice",
+     "text": "finally 😌"
+    }
+   }
+  },
+  {
+   "sign": "virgo",
+   "tag": "THE MOON IS YOURS",
+   "beat": {
+    "type": "list",
+    "title": "VIRGO TO-DO",
+    "items": [
+     {
+      "at": "list",
+      "text": "fix everything"
+     },
+     {
+      "at": "rest",
+      "text": "rest (for once)"
+     }
+    ]
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "text": "Your horoscope for Monday. The Moon moves into Virgo today. Find your sign."
+  },
+  {
+   "id": "s1",
+   "text": "Aries. Someone is waiting for your message. Don't make them wait for an answer too long."
+  },
+  {
+   "id": "s2",
+   "text": "Taurus. Money is coming back to you. A refund, a gift, or a debt finally paid."
+  },
+  {
+   "id": "s3",
+   "text": "Gemini. Say yes to the plan someone offers. Tomorrow, it starts."
+  },
+  {
+   "id": "s4",
+   "text": "Cancer. A friend is quieter than usual. Call them tonight."
+  },
+  {
+   "id": "s5",
+   "text": "Leo. Today, people notice you. Wear the outfit."
+  },
+  {
+   "id": "s6",
+   "text": "Virgo. The Moon is in your sign. Make your list, then rest for once."
+  },
+  {
+   "id": "outro",
+   "text": "Your sign isn't here? Part two is tomorrow. Follow so you don't miss it."
+  }
+ ]
+}

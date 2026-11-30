@@ -1,28 +1,169 @@
-{"format":"ranking","series":"OFFICIAL RANKING","number":"004","mystery":true,
- "title":["THE 3","MOST LOYAL","SIGNS"],"trait":"LOYALTY LEVEL","voice":"af_heart","speed":1.05,
- "caption":"Number one is a secret… did you guess it before the end? 🔒",
- "hashtags":["#astrology","#zodiacsigns","#loyal","#scorpio","#leo","#taurus","#zodiac","#horoscope"],
- "ranks":[
-  {"rank":3,"sign":"leo","level":3,"prop":{"beats":[
-    {"type":"spotlight","mood":"smug","bubble":{"at":"spotlight","text":"my bestie 💛"}},
-    {"type":"crowd","at":"talks","n":4,"star":4,"starAt":"defend","starMood":"angry","bubble":{"at":"defend","text":"say it again."}}]}},
-  {"rank":2,"sign":"scorpio","fake":"cancer","level":4,"prop":{"beats":[
-    {"type":"chat","title":"Scorpio ♏","items":[{"at":"secret","text":"your secret? safe 🔒","me":false},{"at":"forever","text":"forever.","me":false}]},
-    {"type":"door","at":"betray","envelopeAt":"gone","items":[{"at":"gone","text":"blocked. everywhere."}]}]}},
-  {"rank":1,"sign":"taurus","level":5,"prop":{"beats":[
-    {"type":"person","mood":"happy","glow":true,"bubble":{"at":"same","text":"same order since 2014"}},
-    {"type":"form","at":"replace","title":"NEW BEST FRIEND","kicker":"APPLICATION","stamp":"DENIED","stampAt":"never"},
-    {"type":"crowd","at":"everyone","n":4,"star":2,"starAt":"still","starMood":"happy"}]}}
+{
+ "format": "ranking",
+ "series": "OFFICIAL RANKING",
+ "number": "004",
+ "mystery": true,
+ "title": [
+  "THE 3",
+  "MOST LOYAL",
+  "SIGNS"
  ],
- "scenes":[
-  {"id":"intro","text":"The three signs who will never betray you. And number one... is a secret."},
-  {"id":"r3","text":"Number three... Leo."},
-  {"id":"r3story","text":"Leo loves the spotlight. But the second someone talks bad about you? They defend you like it's their own name."},
-  {"id":"r2","text":"Number two... Cancer? No, wait. Scorpio."},
-  {"id":"r2story","text":"Scorpio keeps your secret forever. Literally forever. But betray them once, and you're gone. Everywhere."},
-  {"id":"r1","text":"And number one... is classified. Let's see if you can guess."},
-  {"id":"r1clues","text":"An earth sign. Fixed. Ruled by Venus."},
-  {"id":"r1story","text":"Same friends, same restaurant, same order for ten years. Try to replace them? Never. And when everyone else is gone, they're still there."},
-  {"id":"reveal","text":"So... did you guess? It's... Taurus."},
-  {"id":"outro","text":"Write your sign in the comments. Part two tomorrow."}
- ]}
+ "trait": "LOYALTY LEVEL",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Number one is a secret… did you guess it before the end? 🔒",
+ "hashtags": [
+  "#astrology",
+  "#zodiacsigns",
+  "#loyal",
+  "#scorpio",
+  "#leo",
+  "#taurus",
+  "#zodiac",
+  "#horoscope"
+ ],
+ "ranks": [
+  {
+   "rank": 3,
+   "sign": "leo",
+   "level": 3,
+   "prop": {
+    "beats": [
+     {
+      "type": "spotlight",
+      "mood": "smug",
+      "bubble": {
+       "at": "spotlight",
+       "text": "my bestie 💛"
+      }
+     },
+     {
+      "type": "crowd",
+      "at": "talks",
+      "n": 4,
+      "star": 4,
+      "starAt": "defend",
+      "starMood": "angry",
+      "bubble": {
+       "at": "defend",
+       "text": "say it again."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "sign": "scorpio",
+   "fake": "cancer",
+   "level": 4,
+   "prop": {
+    "beats": [
+     {
+      "type": "chat",
+      "title": "Scorpio ♏",
+      "items": [
+       {
+        "at": "secret",
+        "text": "your secret? safe 🔒",
+        "me": false
+       },
+       {
+        "at": "forever",
+        "text": "forever.",
+        "me": false
+       }
+      ]
+     },
+     {
+      "type": "door",
+      "at": "betray",
+      "envelopeAt": "gone",
+      "items": [
+       {
+        "at": "gone",
+        "text": "blocked. everywhere."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rank": 1,
+   "sign": "taurus",
+   "level": 5,
+   "prop": {
+    "beats": [
+     {
+      "type": "person",
+      "mood": "happy",
+      "glow": true,
+      "bubble": {
+       "at": "same",
+       "text": "same order since 2014"
+      }
+     },
+     {
+      "type": "form",
+      "at": "replace",
+      "title": "NEW BEST FRIEND",
+      "kicker": "APPLICATION",
+      "stamp": "DENIED",
+      "stampAt": "never"
+     },
+     {
+      "type": "crowd",
+      "at": "everyone",
+      "n": 4,
+      "star": 2,
+      "starAt": "still",
+      "starMood": "happy"
+     }
+    ]
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "text": "The three signs who will never betray you. And number one. is a secret."
+  },
+  {
+   "id": "r3",
+   "text": "Number three. Leo."
+  },
+  {
+   "id": "r3story",
+   "text": "Leo loves the spotlight. But the second someone talks bad about you? They defend you like it's their own name."
+  },
+  {
+   "id": "r2",
+   "text": "Number two. Cancer? No, wait. Scorpio."
+  },
+  {
+   "id": "r2story",
+   "text": "Scorpio keeps your secret forever. Literally forever. But betray them once, and you're gone. Everywhere."
+  },
+  {
+   "id": "r1",
+   "text": "And number one. is classified. Let's see if you can guess."
+  },
+  {
+   "id": "r1clues",
+   "text": "An earth sign. Fixed. Ruled by Venus."
+  },
+  {
+   "id": "r1story",
+   "text": "Same friends, same restaurant, same order for ten years. Try to replace them? Never. And when everyone else is gone, they're still there."
+  },
+  {
+   "id": "reveal",
+   "text": "So. did you guess? It's. Taurus."
+  },
+  {
+   "id": "outro",
+   "text": "Write your sign in the comments. Part two tomorrow."
+  }
+ ]
+}

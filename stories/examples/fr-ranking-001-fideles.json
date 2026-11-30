@@ -1,28 +1,177 @@
-{"format":"ranking","lang":"fr","series":"TOP 3","number":"001","mystery":true,
- "title":["LES 3 SIGNES","LES PLUS FIDÈLES","EN AMITIÉ"],"trait":"FIDÉLITÉ","voice":"fr","speed":1.0,
- "caption":"Le n°1 est un secret… tu l'avais trouvé avant la fin ? 🔮",
- "hashtags":["#astrologie","#signesastrologiques","#horoscope","#amitié","#astro","#zodiaque"],
- "ranks":[
-  {"rank":3,"sign":"virgo","level":3,"prop":{"beats":[
-    {"type":"list","title":"TON ANNIV","items":[{"at":"cadeau","text":"cadeau : réservé"},{"at":"gâteau","text":"gâteau : commandé"}]},
-    {"type":"person","at":"oublie","mood":"angry","bubble":{"at":"oublie","text":"tu as oublié ?!"}}]}},
-  {"rank":2,"sign":"capricorn","fake":"gemini","level":4,"prop":{"beats":[
-    {"type":"phone","title":"3:12","sub":"DIMANCHE · NUIT","items":[{"at":"appelles","text":"📞 Capricorne arrive"}]},
-    {"type":"door","at":"débarque","envelopeAt":"débarque","items":[{"at":"pyjama","text":"même en pyjama"}]}]}},
-  {"rank":1,"sign":"cancer","level":5,"prop":{"beats":[
-    {"type":"crowd","n":4,"star":2,"starAt":"défend","starMood":"angry","bubble":{"at":"défend","text":"répète pour voir"}},
-    {"type":"chat","at":"message","title":"Meilleure amie 💛","items":[{"at":"message","text":"t'as mangé ?","me":false},{"at":"rentrée","text":"t'es bien rentrée ?","me":false}]},
-    {"type":"form","at":"remplacer","title":"NOUVELLE BFF","kicker":"CANDIDATURE","stamp":"REFUSÉ","stampAt":"jamais"}]}}
+{
+ "format": "ranking",
+ "lang": "fr",
+ "series": "TOP 3",
+ "number": "001",
+ "mystery": true,
+ "title": [
+  "LES 3 SIGNES",
+  "LES PLUS FIDÈLES",
+  "EN AMITIÉ"
  ],
- "scenes":[
-  {"id":"intro","text":"Ces 3 signes ne te lâcheront jamais. Et le numéro un est un secret."},
-  {"id":"r3","text":"Numéro trois. La Vierge."},
-  {"id":"r3story","text":"Elle a réservé ton cadeau et commandé ton gâteau. Mais si tu oublies le sien, c'est fini."},
-  {"id":"r2","text":"Numéro deux. Gémeaux ? Non, attends. Capricorne."},
-  {"id":"r2story","text":"Tu l'appelles à trois heures du mat ? Il débarque. Même en pyjama."},
-  {"id":"r1","text":"Et le numéro un est classé secret. Devine."},
-  {"id":"r1clues","text":"Un signe d'eau. Cardinal. Gouverné par la Lune."},
-  {"id":"r1story","text":"Quelqu'un te critique ? Il te défend. Il t'envoie un message pour savoir si t'es bien rentrée. Et te remplacer ? Jamais."},
-  {"id":"reveal","text":"Alors, tu as deviné ? C'est le Cancer."},
-  {"id":"outro","text":"Écris ton signe en commentaire. La suite demain."}
- ]}
+ "trait": "FIDÉLITÉ",
+ "voice": "fr",
+ "speed": 1.0,
+ "caption": "Le n°1 est un secret… tu l'avais trouvé avant la fin ? 🔮",
+ "hashtags": [
+  "#astrologie",
+  "#signesastrologiques",
+  "#horoscope",
+  "#amitié",
+  "#astro",
+  "#zodiaque"
+ ],
+ "ranks": [
+  {
+   "rank": 3,
+   "sign": "virgo",
+   "level": 3,
+   "prop": {
+    "beats": [
+     {
+      "type": "list",
+      "title": "TON ANNIV",
+      "items": [
+       {
+        "at": "cadeau",
+        "text": "cadeau : réservé"
+       },
+       {
+        "at": "gâteau",
+        "text": "gâteau : commandé"
+       }
+      ]
+     },
+     {
+      "type": "person",
+      "at": "oublie",
+      "mood": "angry",
+      "bubble": {
+       "at": "oublie",
+       "text": "tu as oublié ?!"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "sign": "capricorn",
+   "fake": "gemini",
+   "level": 4,
+   "prop": {
+    "beats": [
+     {
+      "type": "phone",
+      "title": "3:12",
+      "sub": "DIMANCHE · NUIT",
+      "items": [
+       {
+        "at": "appelles",
+        "text": "📞 Capricorne arrive"
+       }
+      ]
+     },
+     {
+      "type": "door",
+      "at": "débarque",
+      "envelopeAt": "débarque",
+      "items": [
+       {
+        "at": "pyjama",
+        "text": "même en pyjama"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rank": 1,
+   "sign": "cancer",
+   "level": 5,
+   "prop": {
+    "beats": [
+     {
+      "type": "crowd",
+      "n": 4,
+      "star": 2,
+      "starAt": "défend",
+      "starMood": "angry",
+      "bubble": {
+       "at": "défend",
+       "text": "répète pour voir"
+      }
+     },
+     {
+      "type": "chat",
+      "at": "message",
+      "title": "Meilleure amie 💛",
+      "items": [
+       {
+        "at": "message",
+        "text": "t'as mangé ?",
+        "me": false
+       },
+       {
+        "at": "rentrée",
+        "text": "t'es bien rentrée ?",
+        "me": false
+       }
+      ]
+     },
+     {
+      "type": "form",
+      "at": "remplacer",
+      "title": "NOUVELLE BFF",
+      "kicker": "CANDIDATURE",
+      "stamp": "REFUSÉ",
+      "stampAt": "jamais"
+     }
+    ]
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "text": "Ces 3 signes ne te lâcheront jamais. Et le numéro un est un secret."
+  },
+  {
+   "id": "r3",
+   "text": "Numéro trois. La Vierge."
+  },
+  {
+   "id": "r3story",
+   "text": "Elle a réservé ton cadeau et commandé ton gâteau. Mais si tu oublies le sien, c'est fini."
+  },
+  {
+   "id": "r2",
+   "text": "Numéro deux. Gémeaux ? Non, attends. Capricorne."
+  },
+  {
+   "id": "r2story",
+   "text": "Tu l'appelles à trois heures du mat ? Il débarque. Même en pyjama."
+  },
+  {
+   "id": "r1",
+   "text": "Et le numéro un est classé secret. Devine."
+  },
+  {
+   "id": "r1clues",
+   "text": "Un signe d'eau. Cardinal. Gouverné par la Lune."
+  },
+  {
+   "id": "r1story",
+   "text": "Quelqu'un te critique ? Il te défend. Il t'envoie un message pour savoir si t'es bien rentrée. Et te remplacer ? Jamais."
+  },
+  {
+   "id": "reveal",
+   "text": "Alors, tu as deviné ? C'est le Cancer."
+  },
+  {
+   "id": "outro",
+   "text": "Écris ton signe en commentaire. La suite demain."
+  }
+ ]
+}
