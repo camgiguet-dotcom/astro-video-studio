@@ -3,9 +3,7 @@ import { ProfilePic, YoutubeBanner, LogoMark, LogoWide, YoutubeBannerCosmic } fr
 import { Horoscope, About, Tarot } from './formats.jsx';
 import { Tarot2, Horoscope2 } from './formats2.jsx';
 import { RankingCosmic } from './cosmic.jsx';
-import { KidsPov } from './KidsPov.jsx';
 import { CatScare } from './CatScare.jsx';
-import kidsYoungest from '../public/kids-youngest.json';
 import { TarotCosmic, HoroscopeCosmic } from './cosmic2.jsx';
 import { AboutCosmic } from './cosmic3.jsx';
 import './fonts.js';
@@ -64,8 +62,6 @@ const Root = () => (
   <Composition id="AboutCosmic" component={AboutCosmic} durationInFrames={300} fps={FPS} width={1080} height={1920}
     defaultProps={{ v: jealousV, story: jealousStory, voice: 'jealous.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
-  <Composition id="KidsYoungest" component={KidsPov} durationInFrames={Math.ceil((kidsYoungest.duration + 2.6) * FPS)} fps={FPS} width={1080} height={1920}
-    defaultProps={{ v: kidsYoungest, title: ["WHY IT'S HORRIBLE", 'TO BE THE', 'YOUNGEST'], voice: 'kids-youngest.wav', frames: 472, sets: ['living', 'closet', 'car', 'photo', 'living'] }} />
   <Composition id="CatScare" component={CatScare} durationInFrames={600} fps={FPS} width={1080} height={1920} defaultProps={{ frames: 480 }} />
   <Still id="LogoMark" component={LogoMark} width={1080} height={1080} />
   <Still id="LogoWide" component={LogoWide} width={2000} height={620} />
