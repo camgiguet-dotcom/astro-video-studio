@@ -1,0 +1,51 @@
+# Publie 1 Short sur YouTube à chaque créneau (4 par jour), dans l'ordre des Releases.
+# 12h UTC = 7h New York : l'horoscope du jour. 17h, 21h, 1h UTC = 12h, 16h, 20h New York : les autres vidéos.
+name: publish-youtube
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+    - cron: '0 17 * * *'
+    - cron: '0 21 * * *'
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      check:
+        description: 'Vérifier la clé seulement (ne publie rien)'
+        type: boolean
+        default: false
+      kind:
+        description: 'horoscope (celui du jour) ou other'
+        type: choice
+        options: [other, horoscope]
+        default: other
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-youtube
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publier
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/publish_youtube.py ${{ inputs.check && '--check' || '' }} --kind ${{ github.event.schedule == '0 12 * * *' && 'horoscope' || inputs.kind || 'other' }}
+      - name: Noter la vidéo comme publiée
+        if: ${{ !inputs.check }}
+        run: |
+          git config user.name "publish-bot"
+          git config user.email "publish-bot@users.noreply.github.com"
+          git add posted
+          git diff --cached --quiet || (git commit -m "Publié sur YouTube [skip ci]" && git pull --rebase origin main && git push)

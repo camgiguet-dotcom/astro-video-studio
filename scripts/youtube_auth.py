@@ -36,6 +36,8 @@ url = 'https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode({
     'access_type': 'offline', 'prompt': 'consent select_account'})
 threading.Thread(target=srv.handle_request, daemon=True).start()
 print('Ouverture de la page Google… choisis la chaîne « The Zodiac Report » puis clique sur Autoriser.')
+open('/tmp/yt_auth_url.txt', 'w').write(url)
+print('Lien :', url)
 webbrowser.open(url)
 while 'code' not in got and 'error' not in got:
     threading.Event().wait(0.5)

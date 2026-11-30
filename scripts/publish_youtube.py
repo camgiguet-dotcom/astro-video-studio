@@ -1,0 +1,101 @@
+"""Publie la prochaine vidéo pas encore postée sur YouTube (Short), via l'API officielle (gratuite).
+
+Secrets : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN ; GH_TOKEN pour lire les Releases.
+  python3 scripts/publish_youtube.py --kind horoscope|other     -> publie 1 vidéo
+  python3 scripts/publish_youtube.py --check                    -> vérifie juste l'accès
+Liste des vidéos déjà publiées : posted/youtube.txt.
+Tant que Google n'a pas audité le projet, YouTube force les vidéos en « privé » (à passer en public à la main).
+"""
+import json, os, subprocess, sys, time, urllib.parse, urllib.request
+
+REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
+START = os.environ.get('START_TAG', 'videos-20261130')
+POSTED = 'posted/youtube.txt'
+ORDER = ['horoscope', 'ranking', 'about', 'tarot']
+KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
+TODAY = time.strftime('%Y-%m-%d', time.gmtime())
+
+
+def http(method, url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            return r.status, dict(r.headers), r.read()
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f'Erreur YouTube {e.code} : {e.read().decode()[:600]}')
+
+
+def gh(*args):
+    return subprocess.run(['gh', *args, '--repo', REPO], check=True, capture_output=True, text=True).stdout
+
+
+# jeton d'accès à partir de la clé longue durée
+_, _, body = http('POST', 'https://oauth2.googleapis.com/token', urllib.parse.urlencode({
+    'client_id': os.environ['YT_CLIENT_ID'], 'client_secret': os.environ['YT_CLIENT_SECRET'],
+    'refresh_token': os.environ['YT_REFRESH_TOKEN'], 'grant_type': 'refresh_token'}).encode())
+AUTH = {'Authorization': 'Bearer ' + json.loads(body)['access_token']}
+
+if '--check' in sys.argv:
+    _, _, b = http('GET', 'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true', headers=AUTH)
+    it = json.loads(b)['items'][0]
+    print('Accès OK →', it['snippet']['title'], it['statistics'])
+    sys.exit(0)
+
+os.makedirs('posted', exist_ok=True)
+done = set(open(POSTED).read().split()) if os.path.exists(POSTED) else set()
+releases = json.loads(gh('release', 'list', '--limit', '60', '--json', 'tagName,createdAt'))
+releases = sorted([r for r in releases if r['tagName'] >= START], key=lambda r: r['createdAt'])
+todo = None
+for r in releases:
+    assets = json.loads(gh('release', 'view', r['tagName'], '--json', 'assets'))['assets']
+    vids = sorted([a['name'][:-4] for a in assets if a['name'].endswith('.mp4')],
+                  key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
+    for n in vids:
+        if n.startswith(('fr-', 'test-')):
+            continue
+        is_h = n.startswith('horoscope')
+        if (KIND == 'horoscope') != is_h or (is_h and TODAY not in n):
+            continue
+        if n not in done:
+            todo = (r['tagName'], n)
+            break
+    if todo:
+        break
+if not todo:
+    print('Rien à publier sur YouTube pour ce créneau.')
+    sys.exit(0)
+
+tag, name = todo
+os.makedirs('dl', exist_ok=True)
+gh('release', 'download', tag, '--pattern', f'{name}.*', '--dir', 'dl', '--clobber')
+caption = open(f'dl/{name}.txt').read().strip() if os.path.exists(f'dl/{name}.txt') else ''
+
+# titre lisible à partir de l'histoire
+story = {}
+for p in (f'stories/done/{name}.json', f'stories/queue/{name}.json'):
+    if os.path.exists(p):
+        story = json.load(open(p)); break
+fmt = story.get('format', name.split('-')[0])
+if fmt == 'horoscope':
+    title = f"Your horoscope for {story.get('date', TODAY).title().replace(' · ', ', ')} 🔮"
+elif fmt == 'about':
+    title = f"Everything about {story.get('sign', '').title()} ♈♉♊"[:60]
+else:
+    title = ' '.join(story.get('title', [])).capitalize() or caption.split('\n')[0]
+title = (title[:90] + ' #shorts').strip()
+desc = caption + '\n\nNew zodiac Shorts every day. Comment your sign! ✨'
+tags = [t.lstrip('#') for t in caption.split() if t.startswith('#')][:15] + ['astrology', 'zodiac', 'horoscope', 'shorts']
+
+meta = json.dumps({'snippet': {'title': title, 'description': desc, 'tags': tags, 'categoryId': '24'},
+                   'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}}).encode()
+size = os.path.getsize(f'dl/{name}.mp4')
+status, headers, _ = http('POST', 'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
+                          data=meta, headers={**AUTH, 'Content-Type': 'application/json; charset=UTF-8',
+                                              'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(size)})
+loc = headers.get('Location') or headers.get('location')
+with open(f'dl/{name}.mp4', 'rb') as f:
+    _, _, b = http('PUT', loc, data=f.read(), headers={**AUTH, 'Content-Type': 'video/mp4'})
+vid = json.loads(b)
+print(f"Publié sur YouTube ✓ « {title} » → https://youtube.com/shorts/{vid.get('id')} (statut : {vid.get('status', {}).get('privacyStatus')})")
+with open(POSTED, 'a') as f:
+    f.write(name + '\n')
