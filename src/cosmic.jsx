@@ -209,7 +209,8 @@ export const RankingCosmic = ({ v, story, voice }) => {
   } else if (view === 'card') {
     const sc = sceneOf(v, `r${cardR.rank}story`);
     const s = SIGNS[cardR.sign];
-    const split = sc.start + (sc.end - sc.start) * 0.42;
+    const nb = cardR.prop?.beats ? cardR.prop.beats.length : 1;
+    const split = Math.max(sc.start + 1.2, Math.min(sc.start + (sc.end - sc.start) * 0.42, sc.end - nb * 1.6));
     const inn = sp(t, sc.start, fps, 14, 150);
     const toBeats = ease(t, split - 0.1, split + 0.4, 0, 1);
     const words = wordsOf(v, sc.id);

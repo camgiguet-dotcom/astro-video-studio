@@ -197,8 +197,24 @@ const CardsScene = ({ p, t, from, fps, frame, words }) => {
 export const LINE_SCENES = { person: PersonScene, spotlight: SpotlightScene, crowd: CrowdScene, door: DoorScene, form: FormScene, cards: CardsScene };
 
 // Enchaîne plusieurs mini-scènes : chacune démarre au mot `at` (ou à intervalle régulier).
+// Moments de début de chaque mini-scène : calés sur les mots, mais chaque scène dure au moins MIN_BEAT s
+// (sinon une scène peut n'apparaître qu'une fraction de seconde).
+export const MIN_BEAT = 1.6;
+export const beatTimes = (beats, words, start, end) => {
+  const n = beats.length;
+  const minB = Math.min(MIN_BEAT, (end - start) / n);
+  const raw = beats.map((b, i) => (i === 0 ? start : at(words, b.at, start + ((end - start) * i) / n)));
+  const out = [start];
+  for (let i = 1; i < n; i++) {
+    const lo = out[i - 1] + minB;            // la scène précédente a eu son temps
+    const hi = end - minB * (n - i);          // il reste du temps pour celles d'après
+    out.push(Math.min(Math.max(raw[i], lo), Math.max(lo, hi)));
+  }
+  return out;
+};
+
 export const Beats = ({ beats, t, fps, frame, words, start, end, Fallback }) => {
-  const times = beats.map((b, i) => (i === 0 ? start : at(words, b.at, start + ((end - start) * i) / beats.length)));
+  const times = beatTimes(beats, words, start, end);
   let k = 0;
   times.forEach((x, i) => { if (t >= x) k = i; });
   const b = beats[k];
@@ -212,4 +228,3 @@ export const Beats = ({ beats, t, fps, frame, words, start, end, Fallback }) => 
   );
 };
 
-export const beatTimes = (beats, words, start, end) => beats.map((b, i) => (i === 0 ? start : at(words, b.at, start + ((end - start) * i) / beats.length)));

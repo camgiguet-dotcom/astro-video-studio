@@ -124,6 +124,7 @@ for f in files:
             sc['start'] = round(sc['start'] / tempo, 3); sc['end'] = round(sc['end'] / tempo, 3)
         vj['duration'] = round((vj['duration'] - 0.8) / tempo + 0.6, 3)
         json.dump(vj, open(f'public/{name}.json', 'w'), indent=1)
+    subprocess.run(['python3', 'scripts/check_timing.py', f'public/{name}.json', f])
     v = json.load(open(f'public/{name}.json'))
     json.dump({'v': v, 'story': story, 'voice': f'{name}.wav'}, open(f'out/props/{name}.json', 'w'))
     run(['npx', 'remotion', 'render', 'src/index.jsx', COMPOSITION.get(story.get('format', 'ranking'), 'Ranking'), f'out/videos/{name}.mp4', f'--props=out/props/{name}.json', '--concurrency=' + os.environ.get('CONCURRENCY', str(os.cpu_count() or 2))])

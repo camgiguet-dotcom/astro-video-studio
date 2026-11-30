@@ -116,7 +116,8 @@ Objets du quotidien :
 - `{"type":"calendar","title":"MARCH","sub":"14","circleAt":"date","items":[{"at":"time","text":"8:42 PM"}]}`
 - `{"type":"emoji","hero":"👻","items":[{"at":"gone","text":"Last seen: 2019"}]}`
 
-Varier les types : au moins 4 types différents par vidéo. Textes de bulles/notes ≤ 22 caractères.
+Varier les types : au moins 4 types différents par vidéo.
+Timing : le mot `at` d'un beat doit être prononcé APRÈS celui du beat précédent et laisser ~2 s à chaque scène (mettre le mot déclencheur du 2e beat dans la 2e phrase). Le moteur impose de toute façon 1,6 s minimum par scène (scripts/check_timing.py le vérifie). Textes de bulles/notes ≤ 22 caractères.
 
 
 ## RYTHME (validé 2026-11-30 : « c'était lent à mort »)
