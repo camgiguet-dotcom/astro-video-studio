@@ -6,11 +6,15 @@ on:
       run_id:
         description: "ID du rendu Blender (render-short-catscare) dont on reprend les images"
         required: true
+  workflow_run:  # se lance tout seul dès que le rendu 3D est fini (Mac éteint ou pas)
+    workflows: [render-short-catscare]
+    types: [completed]
 permissions:
   contents: write
   actions: read
 jobs:
   montage:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -29,7 +33,7 @@ jobs:
         with:
           path: public/catscare
           merge-multiple: true
-          run-id: ${{ inputs.run_id }}
+          run-id: ${{ inputs.run_id || github.event.workflow_run.id }}
           github-token: ${{ github.token }}
       - uses: actions/setup-node@v4
         with:
