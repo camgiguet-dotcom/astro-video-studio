@@ -377,21 +377,43 @@ const CardView = ({ v, story, r, frame, fps }) => {
 };
 
 // ---------- captions ----------
-export const Captions = ({ v, frame, fps, dark }) => {
+// Sous-titres : groupes de 3 mots max, jamais à cheval sur deux phrases (coupure aux pauses),
+// mots recollés (« twenty » + « -one »), toujours au-dessus de tout, sans gros sautillement.
+const captionGroups = (words) => {
+  const merged = [];
+  for (const w of words) {
+    const prev = merged[merged.length - 1];
+    if (prev && prev.scene === w.scene && /^[-'’]/.test(w.w)) {
+      merged[merged.length - 1] = { ...prev, w: prev.w + w.w, end: w.end };
+    } else merged.push({ ...w });
+  }
+  const groups = [];
+  let g = [];
+  merged.forEach((w, i) => {
+    const prev = merged[i - 1];
+    const brk = g.length >= 3 || (prev && (prev.scene !== w.scene || prev.p || w.start - prev.end >= 0.22));
+    if (brk && g.length) { groups.push(g); g = []; }
+    g.push(w);
+  });
+  if (g.length) groups.push(g);
+  return groups;
+};
+const groupCache = new WeakMap();
+
+export const Captions = ({ v, frame, fps }) => {
   const t = frame / fps;
-  const idx = v.words.findIndex((w, i) => t >= w.start - 0.03 && t < (v.words[i + 1]?.start ?? w.end + 0.5) - 0.03);
-  if (idx < 0) return null;
-  const cur = v.words[idx];
-  const sceneWords = v.words.filter((w) => w.scene === cur.scene);
-  const k = sceneWords.indexOf(cur);
-  const g0 = Math.floor(k / 3) * 3;
-  const group = sceneWords.slice(g0, g0 + 3);
-  const pop = spring({ frame: frame - Math.round(group[0].start * fps), fps, config: { damping: 13, stiffness: 240 } });
+  if (!groupCache.has(v)) groupCache.set(v, captionGroups(v.words));
+  const groups = groupCache.get(v);
+  const gi = groups.findIndex((g, i) => t >= g[0].start - 0.05 && t < (groups[i + 1] ? groups[i + 1][0].start - 0.05 : g[g.length - 1].end + 0.6));
+  if (gi < 0) return null;
+  const group = groups[gi];
+  const cur = [...group].reverse().find((w) => t >= w.start - 0.03) || group[0];
+  const pop = spring({ frame: frame - Math.round((group[0].start - 0.05) * fps), fps, config: { damping: 16, stiffness: 260 } });
   const chars = group.reduce((n, w) => n + w.w.length, 0);
-  const fs = chars > 24 ? 56 : chars > 18 ? 64 : 74; // jamais plus large que l'écran
+  const fs = chars > 24 ? 58 : chars > 18 ? 66 : 74;
   return (
-    <div style={{ position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', transform: `scale(${0.85 + pop * 0.15})`, zIndex: 1000 }}>
-      <div style={{ display: 'flex', gap: 14, background: '#fff', border: `5px solid ${INK}`, borderRadius: 20, padding: '14px 22px', boxShadow: `8px 8px 0 ${INK}` }}>
+    <div style={{ position: 'absolute', top: 1430, width: '100%', display: 'flex', justifyContent: 'center', transform: `translateY(${(1 - pop) * 14}px)`, opacity: Math.min(1, pop * 2), zIndex: 1000 }}>
+      <div style={{ display: 'flex', gap: 12, background: '#fff', border: `6px solid ${INK}`, borderRadius: 22, padding: '14px 22px', boxShadow: `8px 8px 0 ${INK}` }}>
         {group.map((w, i) => (
           <span key={i} style={{ fontFamily: FONT, fontWeight: 800, fontSize: fs, color: INK, whiteSpace: 'nowrap', padding: '0 10px', borderRadius: 10, background: w === cur ? YELLOW : 'transparent' }}>{w.w}</span>
         ))}

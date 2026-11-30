@@ -118,6 +118,11 @@ Objets du quotidien :
 
 Varier les types : au moins 4 types différents par vidéo. Textes de bulles/notes ≤ 22 caractères.
 
+## Sous-titres (clairs, sans bug)
+
+- Ils sont générés automatiquement (3 mots max, coupés à chaque ponctuation). Pour qu'ils soient nets : phrases courtes avec une ponctuation claire (points, virgules), pas de tirets ni de parenthèses dans le texte parlé, nombres écrits en chiffres simples ou en mots sans trait d'union (« twenty one »).
+- Rien d'important à l'écran dans la bande des sous-titres (bas de l'écran) : le moteur s'en charge, ne pas mettre de texte très long dans les étiquettes.
+
 ## Règles d'écriture
 
 - SOUS-TITRES TRÈS CLAIRS : phrases courtes, mots simples, pas de suites de chiffres ni d'abréviations bizarres, ponctuation normale ; écrire les nombres en toutes lettres seulement s'ils sont courts. Les sous-titres s'affichent par groupes de 3 mots, toujours au premier plan.

@@ -151,7 +151,7 @@ export const Tarot2 = ({ v, story, voice }) => {
           const st = dealStart + idx * 0.12;
           const u = target ? ease(t, st, st + 0.55, 0, 1) : 0;
           const fanA = (i - 3) * 9 + Math.sin(frame / 10 + i) * 2;
-          const x0 = 540 + (i - 3) * 60, y0 = 1560;
+          const x0 = 540 + (i - 3) * 60, y0 = 1730;
           const pk = target ? rows[target.row] : null;
           const revealed = pk && pk.signs[target.col] && t >= flipAt(pk, pk.signs[target.col]) + 0.5;
           const x1 = 330 + target?.col * 240, y1 = 690 + (target?.row ?? 0) * 260;

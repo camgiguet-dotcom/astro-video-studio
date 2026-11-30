@@ -33,9 +33,11 @@ for i, sc in enumerate(story['scenes']):
     segs, _ = asr.transcribe(tmp, word_timestamps=True, language='en', initial_prompt=sc['text'])
     for s in segs:
         for w in s.words:
-            txt = w.word.strip().strip('.,!?…"\'')
+            raw = w.word.strip()
+            txt = raw.strip('.,!?…"\'')
             if txt:
-                words.append({'w': txt, 'start': round(t + w.start, 3), 'end': round(t + w.end, 3), 'scene': sc['id']})
+                words.append({'w': txt, 'start': round(t + w.start, 3), 'end': round(t + w.end, 3), 'scene': sc['id'],
+                              'p': bool(raw) and raw.rstrip('"\'')[-1:] in '.!?…,'})
     start = t
     chunks += [a, np.zeros(int(GAP * SR), dtype=np.float32)]
     t += len(a) / SR + GAP

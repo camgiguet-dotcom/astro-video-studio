@@ -197,11 +197,11 @@ export const About = ({ v, story, voice }) => {
       <AbsoluteFill>
         <Paper frame={frame} color={s.color} />
         <div style={{ position: 'absolute', top: 260, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 120, color: s.ink, lineHeight: 0.95, transform: `scale(${p})` }}>EVERYTHING<br />ABOUT</div>
-        <div style={{ position: 'absolute', top: 560, left: 190, width: 700, height: 700, borderRadius: 60, background: '#fff', border: `10px solid ${INK}`, boxShadow: `18px 18px 0 ${INK}`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `rotate(${Math.sin(frame / 10) * 3}deg) scale(${pop(t, 0.4, fps)})` }}>
+        <div style={{ position: 'absolute', top: 500, left: 215, width: 650, height: 650, borderRadius: 60, background: '#fff', border: `10px solid ${INK}`, boxShadow: `18px 18px 0 ${INK}`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `rotate(${Math.sin(frame / 10) * 3}deg) scale(${pop(t, 0.4, fps)})` }}>
           <div style={{ fontFamily: SYMBOL, fontSize: 380, color: INK, lineHeight: 1 }}>{G(s.glyph)}</div>
           <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 120, color: INK }}>{s.name}</div>
         </div>
-        <Tag text={s.dates} t={t} when={0.9} fps={fps} top={1320} />
+        <Tag text={s.dates} t={t} when={0.9} fps={fps} top={1215} />
       </AbsoluteFill>
     );
   } else if (cur.id === 'id') {

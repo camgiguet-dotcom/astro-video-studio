@@ -24,7 +24,11 @@ for sc in story['scenes']:
     for res in pipe(sc['text'], voice=voice, speed=story.get('speed', 1.0)):
         audio = res.audio.numpy() if hasattr(res.audio, 'numpy') else np.asarray(res.audio)
         for tok in (res.tokens or []):
-            if tok.start_ts is None or not any(c.isalnum() for c in tok.text):
+            if not any(c.isalnum() for c in tok.text):
+                if words and words[-1]['scene'] == sc['id'] and any(c in tok.text for c in '.!?…,'):
+                    words[-1]['p'] = True
+                continue
+            if tok.start_ts is None:
                 continue
             words.append({'w': tok.text, 'start': round(t + tok.start_ts, 3),
                           'end': round(t + (tok.end_ts or tok.start_ts + 0.2), 3), 'scene': sc['id']})
