@@ -1,0 +1,106 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "ranking",
+ "title": "The 3 signs who will never text you first",
+ "caption": "The 3 signs who will never text you first 📵 Is yours on the list?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "These three signs will never text you first.",
+   "accent": [
+    "never",
+    "first"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "rank": 3,
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Number three, Capricorn. Too busy building an empire to chase anyone.",
+   "accent": [
+    "capricorn",
+    "empire"
+   ],
+   "beats": [
+    "busy",
+    "chase"
+   ],
+   "say": [
+    "NO TIME"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "rank": 2,
+   "sign": "aquarius",
+   "prop": "phone",
+   "text": "Number two, Aquarius. They read your message and reply in their head.",
+   "accent": [
+    "aquarius",
+    "head"
+   ],
+   "beats": [
+    "read",
+    "head"
+   ],
+   "say": [
+    "you up?",
+    "replied in my head",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "vignette",
+   "rank": 1,
+   "reveal": true,
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "And number one, Scorpio. They want you to prove you care first.",
+   "accent": [
+    "scorpio",
+    "prove"
+   ],
+   "beats": [
+    "want",
+    "prove"
+   ],
+   "say": [
+    "PROVE IT"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Is your sign on the list? Comment below.",
+   "accent": [
+    "list",
+    "comment"
+   ],
+   "bubble": "GUILTY. NUMBER ONE."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for the signs who always text first.",
+   "accent": [
+    "follow",
+    "always"
+   ]
+  }
+ ]
+}

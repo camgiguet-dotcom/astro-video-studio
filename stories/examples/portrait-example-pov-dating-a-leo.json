@@ -1,0 +1,118 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "leo",
+ "title": "POV: you're dating a Leo",
+ "caption": "POV: you're dating a Leo ♌ Tag your Leo",
+ "hashtags": [
+  "#leo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Leo.",
+   "accent": [
+    "leo"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "Every photo you take, they need to see it first.",
+   "accent": [
+    "photo",
+    "first"
+   ],
+   "beats": [
+    "photo",
+    "first"
+   ],
+   "say": [
+    "send me the pics",
+    "delete that one",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They hype you up louder than anyone in the room.",
+   "accent": [
+    "louder"
+   ],
+   "beats": [
+    "hype",
+    "louder"
+   ],
+   "say": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "When they're hurt, they turn it into a joke.",
+   "accent": [
+    "hurt",
+    "joke"
+   ],
+   "beats": [
+    "hurt",
+    "joke"
+   ],
+   "say": [
+    "LOL I'M FINE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "But forget their birthday once, and you'll hear about it forever.",
+   "accent": [
+    "birthday",
+    "forever"
+   ],
+   "beats": [
+    "birthday",
+    "forever"
+   ],
+   "say": [
+    "THINGS YOU FORGOT"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Leos, comment if this is you.",
+   "accent": [
+    "leos",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a Leo.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}
