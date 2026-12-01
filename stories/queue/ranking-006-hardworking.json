@@ -1,0 +1,39 @@
+{
+ "format": "ranking",
+ "series": "OFFICIAL RANKING",
+ "number": "006",
+ "mystery": true,
+ "title": ["THE 3", "HARDEST WORKING", "SIGNS"],
+ "trait": "WORK ETHIC LEVEL",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Number one is a secret… did you guess it before the end? 🔒",
+ "hashtags": ["#astrology", "#zodiacsigns", "#hardworking", "#taurus", "#virgo", "#capricorn", "#zodiac", "#horoscope"],
+ "ranks": [
+  {"rank": 3, "sign": "taurus", "level": 3, "prop": {"beats": [
+   {"type": "person", "mood": "happy", "glow": true, "bubble": {"at": "payday", "text": "payday 💸"}},
+   {"type": "emoji", "at": "snack", "hero": "🍕", "items": [{"at": "mandatory", "text": "break: mandatory"}]}
+  ]}},
+  {"rank": 2, "sign": "virgo", "fake": "scorpio", "level": 4, "prop": {"beats": [
+   {"type": "list", "title": "VIRGO'S WEEK", "items": [{"at": "color", "text": "color coded ✔"}, {"at": "week", "text": "planned till 2027"}]},
+   {"type": "form", "at": "fixes", "title": "YOUR SPREADSHEET", "kicker": "REVIEW", "stamp": "FIXED", "stampAt": "uninvited"}
+  ]}},
+  {"rank": 1, "sign": "capricorn", "level": 5, "prop": {"beats": [
+   {"type": "phone", "title": "6:00", "sub": "MONDAY · AM", "items": [{"at": "emails", "text": "📧 12 new emails"}]},
+   {"type": "person", "at": "sleep", "mood": "neutral", "bubble": {"at": "maybe", "text": "sleep? later."}},
+   {"type": "crowd", "at": "building", "n": 4, "star": 3, "starAt": "empire", "starMood": "happy"}
+  ]}}
+ ],
+ "scenes": [
+  {"id": "intro", "text": "These three signs will outwork you. And number one. is a secret."},
+  {"id": "r3", "text": "Number three. Taurus."},
+  {"id": "r3story", "text": "Taurus works for comfort. Payday hits, and the grind starts. Then a snack break. Mandatory."},
+  {"id": "r2", "text": "Number two. Scorpio? No, wait. Virgo."},
+  {"id": "r2story", "text": "Virgo color codes the whole week. Then fixes your spreadsheet. Uninvited."},
+  {"id": "r1", "text": "And number one. is classified. Can you guess?"},
+  {"id": "r1clues", "text": "An earth sign. Cardinal. Ruled by Saturn."},
+  {"id": "r1story", "text": "Emails at six a.m. Sleep? Maybe in ten years. They're building an empire."},
+  {"id": "reveal", "text": "So. did you guess? It's. Capricorn."},
+  {"id": "outro", "text": "Did we get it wrong? Tell us in the comments."}
+ ]
+}

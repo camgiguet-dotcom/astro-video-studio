@@ -1,0 +1,34 @@
+{
+ "format": "about",
+ "sign": "taurus",
+ "number": "02",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Everything about Taurus ♉ Tag the Taurus in your life 👇",
+ "hashtags": ["#taurus", "#astrology", "#zodiacsigns", "#taurusseason", "#horoscope", "#zodiac"],
+ "traits": ["STUBBORN", "LOVES LUXURY", "LOYAL FOREVER"],
+ "beats": {
+  "b1": {"type": "list", "title": "TAURUS ORDERS", "items": [{"at": "meal", "text": "the usual 🍝"}, {"at": "time", "text": "again. and again."}]},
+  "b2": {"type": "form", "title": "CHANGE MY MIND", "kicker": "REQUEST", "stamp": "DENIED", "stampAt": "denied"},
+  "b3": {"beats": [
+   {"type": "emoji", "hero": "🛋️", "items": [{"at": "snacks", "text": "do not disturb"}]},
+   {"type": "person", "at": "calls", "mood": "angry", "bubble": {"at": "absolutely", "text": "absolutely not."}}
+  ]}
+ },
+ "rankings": [
+  {"place": 1, "label": "BEST AT SAVING", "at": "saving"},
+  {"place": 2, "label": "MOST STUBBORN", "at": "stubborn"},
+  {"place": 3, "label": "BEST COOK", "at": "cook"}
+ ],
+ "match": {"best": ["virgo", "capricorn"], "worst": "aquarius"},
+ "scenes": [
+  {"id": "intro", "text": "Taurus, we need to talk. Everything about Taurus. Born between April twenty and May twenty? This is you."},
+  {"id": "id", "text": "An earth sign, ruled by Venus. Stubborn as a bull. Loves luxury. Loyal forever."},
+  {"id": "b1", "text": "A Taurus orders the same meal. Every single time."},
+  {"id": "b2", "text": "Try to change a Taurus's mind? Request denied."},
+  {"id": "b3", "text": "Sunday plan: couch, blanket, snacks. Someone calls? Absolutely not."},
+  {"id": "rank", "text": "In our rankings: number one best at saving money, number two most stubborn, number three best cook."},
+  {"id": "match", "text": "Best match: Virgo and Capricorn. Worst match? Aquarius."},
+  {"id": "outro", "text": "Tag your Taurus in the comments."}
+ ]
+}

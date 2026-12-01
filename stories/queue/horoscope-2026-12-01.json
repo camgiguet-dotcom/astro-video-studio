@@ -1,0 +1,28 @@
+{
+ "format": "horoscope",
+ "date": "TUESDAY · DEC 1",
+ "part": 2,
+ "sky": "🌗 LAST QUARTER MOON",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Your Tuesday horoscope 🔮 Libra to Pisces. Part 1 comes tomorrow, follow so you don't miss your sign!",
+ "hashtags": ["#horoscope", "#astrology", "#zodiacsigns", "#dailyhoroscope", "#moon", "#libra", "#pisces"],
+ "signs": [
+  {"sign": "libra", "tag": "SEND THE TEXT", "beat": {"type": "chat", "title": "Libra ♎", "items": [{"at": "text", "text": "sent ✓", "me": true}, {"at": "tonight", "text": "read 👀", "me": false}]}},
+  {"sign": "scorpio", "tag": "THE EX IS BACK", "beat": {"type": "phone", "title": "NEW MESSAGE", "sub": "FROM: YOUR EX", "items": [{"at": "pop", "text": "👻 hey stranger"}, {"at": "block", "text": "blocked 🚫"}]}},
+  {"sign": "sagittarius", "tag": "YOUR SEASON", "beat": {"type": "spotlight", "mood": "smug", "bubble": {"at": "season", "text": "my season ☀️"}}},
+  {"sign": "capricorn", "tag": "ASK FOR THE RAISE", "beat": {"type": "list", "title": "CAPRICORN GOALS", "items": [{"at": "work", "text": "work: noticed"}, {"at": "raise", "text": "raise: asked 💰"}]}},
+  {"sign": "aquarius", "tag": "WEIRD IDEA = MONEY", "beat": {"type": "emoji", "hero": "💡", "items": [{"at": "idea", "text": "new idea: genius"}]}},
+  {"sign": "pisces", "tag": "TRUST YOUR DREAM", "beat": {"type": "calendar", "title": "DECEMBER", "sub": "02", "circleAt": "tomorrow", "items": [{"at": "dream", "text": "dream: decoded"}]}}
+ ],
+ "scenes": [
+  {"id": "intro", "text": "Six signs get a wake up call today. The Moon is in its last quarter. Find your sign."},
+  {"id": "s1", "text": "Libra. Stop overthinking that text. Just send it, tonight."},
+  {"id": "s2", "text": "Scorpio. Your ex may pop up today. Do not reply. Block, then breathe."},
+  {"id": "s3", "text": "Sagittarius. The Sun is in your sign. It's your season. Say yes to the trip."},
+  {"id": "s4", "text": "Capricorn. Your boss notices your work. Ask for the raise."},
+  {"id": "s5", "text": "Aquarius. A weird idea hits you. Write down that idea. It's money."},
+  {"id": "s6", "text": "Pisces. Your dream last night meant something. Trust it. Tomorrow you'll see."},
+  {"id": "outro", "text": "Your sign isn't here? Part one is tomorrow. Follow so you don't miss it."}
+ ]
+}

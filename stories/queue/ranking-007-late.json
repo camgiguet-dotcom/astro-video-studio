@@ -1,0 +1,39 @@
+{
+ "format": "ranking",
+ "series": "OFFICIAL RANKING",
+ "number": "007",
+ "mystery": true,
+ "title": ["THE 3 SIGNS", "ALWAYS LATE", "FOR EVERYTHING"],
+ "trait": "LATENESS LEVEL",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "caption": "Number one is a secret… and they're probably late reading this 😭 Did you guess?",
+ "hashtags": ["#astrology", "#zodiacsigns", "#late", "#gemini", "#libra", "#sagittarius", "#zodiac", "#horoscope"],
+ "ranks": [
+  {"rank": 3, "sign": "gemini", "level": 3, "prop": {"beats": [
+   {"type": "chat", "title": "Gemini ♊", "items": [{"at": "five", "text": "omw 😇", "me": false}, {"at": "hour", "text": "still home 💀", "me": false}]},
+   {"type": "person", "at": "choosing", "mood": "neutral", "bubble": {"at": "hoodie", "text": "which one??"}}
+  ]}},
+  {"rank": 2, "sign": "libra", "fake": "pisces", "level": 4, "prop": {"beats": [
+   {"type": "list", "title": "LIBRA'S MENU", "items": [{"at": "restaurant", "text": "pasta or pizza?"}, {"at": "starving", "text": "ask me again"}]},
+   {"type": "form", "at": "decision", "title": "TABLE FOR TWO", "kicker": "DECISION", "stamp": "PENDING", "stampAt": "pending"}
+  ]}},
+  {"rank": 1, "sign": "sagittarius", "level": 5, "prop": {"beats": [
+   {"type": "person", "mood": "happy", "bubble": {"at": "leaves", "text": "be right there!"}},
+   {"type": "emoji", "at": "random", "hero": "✈️", "items": [{"at": "adventure", "text": "detour: tacos 🌮"}]},
+   {"type": "calendar", "at": "arrives", "title": "DINNER", "sub": "8:00", "circleAt": "three", "items": [{"at": "later", "text": "arrived: 11 PM"}]}
+  ]}}
+ ],
+ "scenes": [
+  {"id": "intro", "text": "These three signs are already late. And number one. is a secret."},
+  {"id": "r3", "text": "Number three. Gemini."},
+  {"id": "r3story", "text": "Gemini says five minutes. Which means one hour. Still choosing a hoodie."},
+  {"id": "r2", "text": "Number two. Pisces? No, wait. Libra."},
+  {"id": "r2story", "text": "Libra can't pick a restaurant. Everyone is starving. Decision status? Pending."},
+  {"id": "r1", "text": "And number one. is classified. Can you guess?"},
+  {"id": "r1clues", "text": "A fire sign. Mutable. Ruled by Jupiter."},
+  {"id": "r1story", "text": "Leaves late. Finds a random adventure. Arrives three hours later. With souvenirs."},
+  {"id": "reveal", "text": "So. did you guess? It's. Sagittarius."},
+  {"id": "outro", "text": "Tag the friend who is always late."}
+ ]
+}
