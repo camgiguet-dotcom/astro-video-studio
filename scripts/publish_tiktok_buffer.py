@@ -95,7 +95,7 @@ for tag, name in todo:
               {'input': {'channelId': channel['id'], 'text': txt.strip()[:2100], 'schedulingType': 'automatic', 'mode': 'customScheduled',
                          'dueAt': due.strftime('%Y-%m-%dT%H:%M:%S.000Z'),
                          'assets': [{'video': {'url': url, 'metadata': {'thumbnailOffset': 1500}}}],
-                         'metadata': {'tiktok': {'isAiGenerated': True}}}})['createPost']
+                         'metadata': {'tiktok': {'isAiGenerated': False}}}})['createPost']
     if res.get('message'):
         raise SystemExit(f'Buffer a refusé {name} : {res["message"]}')
     print(f'Programmé sur TikTok ✓ {name} pour {due:%Y-%m-%d %H:%M} UTC')
