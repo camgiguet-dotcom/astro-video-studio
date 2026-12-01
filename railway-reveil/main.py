@@ -1,7 +1,7 @@
 """Réveil Railway : déclenche les publications Instagram + YouTube à l'heure pile.
 
 GitHub lance ses créneaux programmés avec des heures de retard (compte gratuit) ; Railway, lui, est à l'heure.
-Cron Railway (UTC) : 7 1,12,17,21 * * *  → 12h07 UTC = horoscope du jour, les autres créneaux = les autres vidéos.
+Cron Railway (UTC) : 7 1,12,14,16,18,21 * * *  (6 vidéos/jour) → 12h07 UTC = horoscope du jour, les autres créneaux = les autres vidéos.
 Variable Railway : GH_TOKEN (jeton GitHub « fine-grained », dépôt astro-video-studio, droit Actions : Read and write).
   python3 main.py          -> déclenche selon l'heure
   python3 main.py --check  -> vérifie juste le jeton (ne publie rien)

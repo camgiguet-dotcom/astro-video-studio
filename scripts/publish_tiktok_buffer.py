@@ -13,7 +13,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio'
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/tiktok.txt'
 ORDER = ['horoscope', 'portrait', 'each-sign', 'mystery', 'top3', 'pov', 'flags', 'month', 'ranking', 'about', 'tarot']
-SLOTS = {'horoscope': [12], 'other': [17, 21, 25]}  # 25 = 1h le lendemain
+SLOTS = {'horoscope': [12], 'other': [14, 16, 18, 21, 25]}  # 25 = 1h le lendemain (6 vidéos/jour)
 
 
 def gql(query, variables=None):
