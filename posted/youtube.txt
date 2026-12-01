@@ -7,3 +7,4 @@ ranking-006-hardworking
 ranking-007-late
 about-taurus
 portrait-scorpio-attention
+top3-never-text-first
