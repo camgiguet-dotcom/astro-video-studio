@@ -3,11 +3,7 @@
 name: publish-youtube
 
 on:
-  schedule:
-    - cron: '7 12 * * *'
-    - cron: '7 17 * * *'
-    - cron: '7 21 * * *'
-    - cron: '7 1 * * *'
+  # Créneaux déclenchés à l'heure pile par Railway (railway-reveil/), plus par le cron GitHub (trop en retard).
   workflow_dispatch:
     inputs:
       check:
