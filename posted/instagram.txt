@@ -6,3 +6,4 @@ horoscope-2026-12-01
 ranking-006-hardworking
 ranking-007-late
 about-taurus
+portrait-scorpio-attention
