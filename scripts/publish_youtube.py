@@ -11,7 +11,7 @@ import json, os, subprocess, sys, time, urllib.parse, urllib.request
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
-ORDER = ['horoscope', 'portrait', 'each-sign', 'mystery', 'top3', 'pov', 'flags', 'month', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'portrait', 'mystery', 'top3', 'pov', 'flags', 'month', 'each-sign', 'ranking', 'about', 'tarot']
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
 
