@@ -1,0 +1,160 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "horoscope",
+ "date": "WED · DEC 2",
+ "sky": "MOON → LIBRA",
+ "moon_phase": 0.79,
+ "title": "Your horoscope for Wednesday, December 2",
+ "caption": "Your Wednesday horoscope 🔮 Part 2 tomorrow, follow so you don't miss your sign!",
+ "hashtags": [
+  "#horoscope",
+  "#astrology",
+  "#zodiacsigns",
+  "#dailyhoroscope"
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "scene": "sky",
+   "text": "Your horoscope for Wednesday. The Moon slips into Libra tonight.",
+   "accent": [
+    "libra"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s1",
+   "sign": "aries",
+   "prop": "phone",
+   "tag": "A REPLY IS COMING",
+   "text": "Aries, someone finally answers the message you sent.",
+   "accent": [
+    "aries",
+    "answers"
+   ],
+   "beats": [
+    "someone",
+    "answers"
+   ],
+   "say": [
+    "it's been a while",
+    "finally",
+    "MESSAGES"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s2",
+   "sign": "taurus",
+   "prop": "work",
+   "tag": "RECOGNITION",
+   "text": "Taurus, your hard work gets noticed by the right person.",
+   "accent": [
+    "taurus",
+    "noticed"
+   ],
+   "beats": [
+    "work",
+    "noticed"
+   ],
+   "say": [
+    "NOTICED"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s3",
+   "sign": "gemini",
+   "prop": "night",
+   "tag": "LET IT GO",
+   "text": "Gemini, stop rereading that text at midnight.",
+   "accent": [
+    "gemini",
+    "stop"
+   ],
+   "beats": [
+    "rereading",
+    "midnight"
+   ],
+   "say": [
+    "read it again?"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s4",
+   "sign": "cancer",
+   "prop": "heart",
+   "tag": "SOFT DAY",
+   "text": "Cancer, someone shows you more love than you expect.",
+   "accent": [
+    "cancer",
+    "love"
+   ],
+   "beats": [
+    "shows",
+    "love"
+   ],
+   "say": [
+    "LOVE"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s5",
+   "sign": "leo",
+   "prop": "balance",
+   "tag": "MEET HALFWAY",
+   "text": "Leo, a small compromise saves a big friendship.",
+   "accent": [
+    "leo",
+    "compromise"
+   ],
+   "beats": [
+    "compromise",
+    "friendship"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s6",
+   "sign": "virgo",
+   "prop": "list",
+   "tag": "REST TODAY",
+   "text": "Virgo, cross one thing off your list, then rest.",
+   "accent": [
+    "virgo",
+    "rest"
+   ],
+   "beats": [
+    "cross",
+    "rest"
+   ],
+   "say": [
+    "TODAY'S LIST"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Libra to Pisces, you're tomorrow. Comment your sign.",
+   "accent": [
+    "tomorrow",
+    "comment"
+   ],
+   "bubble": "PART 2 TOMORROW"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow so you don't miss it.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ],
+ "allow_short": true
+}

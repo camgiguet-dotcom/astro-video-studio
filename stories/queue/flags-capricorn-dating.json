@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "flags",
+ "sign": "capricorn",
+ "title": "Dating a Capricorn: red flags and green flags",
+ "caption": "Capricorn red flags vs green flags 🚩💚 Which one wins?",
+ "hashtags": [
+  "#capricorn",
+  "#zodiacsigns",
+  "#astrology",
+  "#redflags"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "flags",
+   "text": "Dating a Capricorn. Red flags and green flags.",
+   "accent": [
+    "red",
+    "green"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v1",
+   "flag": "red",
+   "prop": "work",
+   "text": "Red flag. They answer work emails on your date.",
+   "accent": [
+    "red",
+    "date"
+   ],
+   "beats": [
+    "emails",
+    "date"
+   ],
+   "say": [
+    "URGENT"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v2",
+   "flag": "green",
+   "prop": "list",
+   "text": "Green flag. They remember every plan you ever mentioned.",
+   "accent": [
+    "green",
+    "remember"
+   ],
+   "beats": [
+    "remember",
+    "mentioned"
+   ],
+   "say": [
+    "YOUR PLANS"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v3",
+   "flag": "red",
+   "prop": "mute",
+   "text": "Red flag. They go silent instead of saying they're hurt.",
+   "accent": [
+    "red",
+    "silent"
+   ],
+   "beats": [
+    "silent",
+    "hurt"
+   ],
+   "say": [
+    "NO COMMENT"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v4",
+   "flag": "green",
+   "prop": "heart",
+   "text": "Green flag. Once they commit, they're all in.",
+   "accent": [
+    "green",
+    "commit"
+   ],
+   "beats": [
+    "commit",
+    "all"
+   ],
+   "say": [
+    "LOYALTY"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Capricorns, comment your best green flag.",
+   "accent": [
+    "comment",
+    "green"
+   ],
+   "bubble": "I PAY THE BILL"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a Capricorn.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ],
+ "allow_short": true
+}

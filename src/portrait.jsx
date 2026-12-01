@@ -12,6 +12,8 @@ const FLOOR = 1240;          // ligne des pieds
 const CAP_Y = 1405;          // centre du mot géant
 const PINK = '#ff4fc8', PINK2 = '#ff9de6', VIOLET = '#b77dff', LAV = '#9d8ad8', RED = '#ff3d6e', GREEN = '#4dffa6';
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
+// bruitages baissés le 2026-12-01 (Camille : ils couvraient la voix) ; ×0,6 en plus pendant les 2,5 premières secondes
+const SFX_GAIN = 0.6;
 const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
 
@@ -898,10 +900,10 @@ export const Portrait = ({ v, story, voice }) => {
       <Caption v={v} story={story} t={t} />
       <Audio src={staticFile(voice)} />
       {v.scenes.map((s, i) => i > 0 && (
-        <Sequence key={'w' + i} from={Math.round(s.start * fps)} durationInFrames={fps} layout="none"><Audio src={staticFile('sfx/p_whoosh.wav')} volume={0.18} /></Sequence>
+        <Sequence key={'w' + i} from={Math.round(s.start * fps)} durationInFrames={fps} layout="none"><Audio src={staticFile('sfx/p_whoosh.wav')} volume={0.18 * SFX_GAIN} /></Sequence>
       ))}
       {v.scenes.flatMap((s, i) => sfxFor({ ...story.scenes[i], ...s }, v).map((e, j) => (
-        <Sequence key={`s${i}-${j}`} from={Math.max(0, Math.round(e.time * fps))} durationInFrames={fps * 3} layout="none"><Audio src={staticFile(`sfx/p_${e.name}.wav`)} volume={e.vol} /></Sequence>
+        <Sequence key={`s${i}-${j}`} from={Math.max(0, Math.round(e.time * fps))} durationInFrames={fps * 3} layout="none"><Audio src={staticFile(`sfx/p_${e.name}.wav`)} volume={e.vol * SFX_GAIN * (e.time < 2.5 ? 0.6 : 1)} /></Sequence>
       )))}
     </AbsoluteFill>
   );

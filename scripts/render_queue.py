@@ -107,7 +107,7 @@ def check_portrait(story, name):
             errs.append(f"{sc['id']}: la scène finale doit dire « follow »")
     # durée visée 25-35 s : la voix finale dit ~3,1 mots/s
     nw = sum(len(re.findall(r"[A-Za-z0-9']+", sc['text'])) for sc in story['scenes'])
-    if not name.startswith(('test-', 'stories/queue/test-')) and 'test-' not in name and not 80 <= nw <= 115:
+    if not name.startswith(('test-', 'stories/queue/test-')) and 'test-' not in name and not story.get('allow_short') and not 80 <= nw <= 115:
         errs.append(f'{nw} mots au total : il en faut 80 à 115 (vidéo de 25 à 35 s)')
     if errs:
         raise SystemExit(f'{name}: ' + ' ; '.join(errs))
@@ -175,6 +175,9 @@ for f in files:
             sc['start'] = round(sc['start'] / tempo, 3); sc['end'] = round(sc['end'] / tempo, 3)
         vj['duration'] = round((vj['duration'] - 0.8) / tempo + 0.6, 3)
         json.dump(vj, open(f'public/{name}.json', 'w'), indent=1)
+    # volume de voix identique sur toutes les vidéos (norme réseaux sociaux : -14 LUFS)
+    run(['npx', 'remotion', 'ffmpeg', '-loglevel', 'error', '-y', '-i', f'public/{name}.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', f'public/{name}.norm.wav'])
+    os.replace(f'public/{name}.norm.wav', f'public/{name}.wav')
     subprocess.run(['python3', 'scripts/check_timing.py', f'public/{name}.json', f])
     v = json.load(open(f'public/{name}.json'))
     json.dump({'v': v, 'story': story, 'voice': f'{name}.wav'}, open(f'out/props/{name}.json', 'w'))

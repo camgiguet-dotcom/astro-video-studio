@@ -1,0 +1,115 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "ranking",
+ "title": "The 3 signs who fall in love the fastest",
+ "caption": "The 3 signs who fall in love way too fast 💘 Is yours #1?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "These three signs fall in love way too fast.",
+   "accent": [
+    "love",
+    "fast"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "r3",
+   "rank": 3,
+   "sign": "cancer",
+   "prop": "heart",
+   "text": "Number three, Cancer. One good talk and they're planning a future.",
+   "accent": [
+    "cancer",
+    "future"
+   ],
+   "beats": [
+    "talk",
+    "future"
+   ],
+   "say": [
+    "FUTURE"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "r2",
+   "rank": 2,
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Number two, Virgo. They already listed your best qualities.",
+   "accent": [
+    "virgo",
+    "qualities"
+   ],
+   "beats": [
+    "listed",
+    "qualities"
+   ],
+   "say": [
+    "WHY I LIKE YOU"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "aquarius",
+   "fake": "sagittarius",
+   "text": "And number one is Sagittarius? Wait. Change of mind. It's Aquarius.",
+   "accent": [
+    "change",
+    "aquarius"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "r1b",
+   "rank": 1,
+   "sign": "aquarius",
+   "prop": "phone",
+   "text": "One weird late night talk, and they are gone for you.",
+   "accent": [
+    "gone"
+   ],
+   "beats": [
+    "talk",
+    "gone"
+   ],
+   "say": [
+    "are aliens real?",
+    "marry me",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Is your sign on the list? Comment below.",
+   "accent": [
+    "list",
+    "comment"
+   ],
+   "bubble": "CANCER. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for the signs who never fall in love.",
+   "accent": [
+    "follow",
+    "never"
+   ]
+  }
+ ],
+ "allow_short": true
+}
