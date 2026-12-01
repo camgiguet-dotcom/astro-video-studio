@@ -1,0 +1,411 @@
+{
+ "words": [
+  {
+   "w": "Scorpios",
+   "start": 0.009,
+   "end": 0.559,
+   "scene": "s1"
+  },
+  {
+   "w": "don't",
+   "start": 0.559,
+   "end": 0.759,
+   "scene": "s1"
+  },
+  {
+   "w": "trust",
+   "start": 0.759,
+   "end": 1.047,
+   "scene": "s1"
+  },
+  {
+   "w": "you",
+   "start": 1.047,
+   "end": 1.159,
+   "scene": "s1"
+  },
+  {
+   "w": "yet",
+   "start": 1.159,
+   "end": 1.584,
+   "scene": "s1",
+   "p": true
+  },
+  {
+   "w": "They're",
+   "start": 1.684,
+   "end": 1.834,
+   "scene": "s1"
+  },
+  {
+   "w": "studying",
+   "start": 1.834,
+   "end": 2.309,
+   "scene": "s1"
+  },
+  {
+   "w": "you",
+   "start": 2.309,
+   "end": 2.734,
+   "scene": "s1",
+   "p": true
+  },
+  {
+   "w": "They",
+   "start": 2.787,
+   "end": 2.895,
+   "scene": "s2"
+  },
+  {
+   "w": "read",
+   "start": 2.895,
+   "end": 3.058,
+   "scene": "s2"
+  },
+  {
+   "w": "the",
+   "start": 3.058,
+   "end": 3.158,
+   "scene": "s2"
+  },
+  {
+   "w": "whole",
+   "start": 3.158,
+   "end": 3.42,
+   "scene": "s2"
+  },
+  {
+   "w": "room",
+   "start": 3.42,
+   "end": 3.745,
+   "scene": "s2"
+  },
+  {
+   "w": "before",
+   "start": 3.745,
+   "end": 4.033,
+   "scene": "s2"
+  },
+  {
+   "w": "you",
+   "start": 4.033,
+   "end": 4.12,
+   "scene": "s2"
+  },
+  {
+   "w": "even",
+   "start": 4.12,
+   "end": 4.42,
+   "scene": "s2"
+  },
+  {
+   "w": "say",
+   "start": 4.42,
+   "end": 4.645,
+   "scene": "s2"
+  },
+  {
+   "w": "hello",
+   "start": 4.645,
+   "end": 5.27,
+   "scene": "s2",
+   "p": true
+  },
+  {
+   "w": "They",
+   "start": 5.255,
+   "end": 5.381,
+   "scene": "s3"
+  },
+  {
+   "w": "smile",
+   "start": 5.381,
+   "end": 5.894,
+   "scene": "s3",
+   "p": true
+  },
+  {
+   "w": "they",
+   "start": 5.969,
+   "end": 6.119,
+   "scene": "s3"
+  },
+  {
+   "w": "nod",
+   "start": 6.119,
+   "end": 6.669,
+   "scene": "s3",
+   "p": true
+  },
+  {
+   "w": "and",
+   "start": 6.769,
+   "end": 6.881,
+   "scene": "s3"
+  },
+  {
+   "w": "they",
+   "start": 6.881,
+   "end": 7.019,
+   "scene": "s3"
+  },
+  {
+   "w": "remember",
+   "start": 7.019,
+   "end": 7.506,
+   "scene": "s3"
+  },
+  {
+   "w": "every",
+   "start": 7.506,
+   "end": 7.856,
+   "scene": "s3"
+  },
+  {
+   "w": "single",
+   "start": 7.856,
+   "end": 8.244,
+   "scene": "s3"
+  },
+  {
+   "w": "word",
+   "start": 8.244,
+   "end": 8.794,
+   "scene": "s3",
+   "p": true
+  },
+  {
+   "w": "People",
+   "start": 8.822,
+   "end": 9.119,
+   "scene": "s4"
+  },
+  {
+   "w": "call",
+   "start": 9.119,
+   "end": 9.331,
+   "scene": "s4"
+  },
+  {
+   "w": "them",
+   "start": 9.331,
+   "end": 9.494,
+   "scene": "s4"
+  },
+  {
+   "w": "jealous",
+   "start": 9.494,
+   "end": 9.994,
+   "scene": "s4",
+   "p": true
+  },
+  {
+   "w": "intense",
+   "start": 10.069,
+   "end": 10.569,
+   "scene": "s4",
+   "p": true
+  },
+  {
+   "w": "cold",
+   "start": 10.644,
+   "end": 11.294,
+   "scene": "s4",
+   "p": true
+  },
+  {
+   "w": "They're",
+   "start": 11.338,
+   "end": 11.443,
+   "scene": "s5"
+  },
+  {
+   "w": "not",
+   "start": 11.443,
+   "end": 12.018,
+   "scene": "s5",
+   "p": true
+  },
+  {
+   "w": "They",
+   "start": 12.128,
+   "end": 12.242,
+   "scene": "s6"
+  },
+  {
+   "w": "just",
+   "start": 12.242,
+   "end": 12.417,
+   "scene": "s6"
+  },
+  {
+   "w": "feel",
+   "start": 12.417,
+   "end": 12.642,
+   "scene": "s6"
+  },
+  {
+   "w": "everything",
+   "start": 12.642,
+   "end": 13.104,
+   "scene": "s6"
+  },
+  {
+   "w": "ten",
+   "start": 13.104,
+   "end": 13.367,
+   "scene": "s6"
+  },
+  {
+   "w": "times",
+   "start": 13.367,
+   "end": 13.692,
+   "scene": "s6"
+  },
+  {
+   "w": "louder",
+   "start": 13.692,
+   "end": 14.267,
+   "scene": "s6",
+   "p": true
+  },
+  {
+   "w": "Scorpio",
+   "start": 14.321,
+   "end": 14.921,
+   "scene": "s7",
+   "p": true
+  },
+  {
+   "w": "comment",
+   "start": 14.996,
+   "end": 15.309,
+   "scene": "s7"
+  },
+  {
+   "w": "your",
+   "start": 15.309,
+   "end": 15.421,
+   "scene": "s7"
+  },
+  {
+   "w": "birthday",
+   "start": 15.421,
+   "end": 16.146,
+   "scene": "s7",
+   "p": true
+  },
+  {
+   "w": "And",
+   "start": 16.205,
+   "end": 16.322,
+   "scene": "s8"
+  },
+  {
+   "w": "if",
+   "start": 16.322,
+   "end": 16.472,
+   "scene": "s8"
+  },
+  {
+   "w": "this",
+   "start": 16.472,
+   "end": 16.672,
+   "scene": "s8"
+  },
+  {
+   "w": "was",
+   "start": 16.672,
+   "end": 16.872,
+   "scene": "s8"
+  },
+  {
+   "w": "you",
+   "start": 16.872,
+   "end": 17.022,
+   "scene": "s8",
+   "p": true
+  },
+  {
+   "w": "follow",
+   "start": 17.072,
+   "end": 17.547,
+   "scene": "s8",
+   "p": true
+  },
+  {
+   "w": "You're",
+   "start": 17.672,
+   "end": 17.809,
+   "scene": "s8"
+  },
+  {
+   "w": "not",
+   "start": 17.809,
+   "end": 17.96,
+   "scene": "s8"
+  },
+  {
+   "w": "the",
+   "start": 17.96,
+   "end": 18.072,
+   "scene": "s8"
+  },
+  {
+   "w": "only",
+   "start": 18.072,
+   "end": 18.372,
+   "scene": "s8"
+  },
+  {
+   "w": "one",
+   "start": 18.372,
+   "end": 18.872,
+   "scene": "s8",
+   "p": true
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0.0,
+   "end": 2.787
+  },
+  {
+   "id": "s2",
+   "start": 2.787,
+   "end": 5.255
+  },
+  {
+   "id": "s3",
+   "start": 5.255,
+   "end": 8.822
+  },
+  {
+   "id": "s4",
+   "start": 8.822,
+   "end": 11.338
+  },
+  {
+   "id": "s5",
+   "start": 11.338,
+   "end": 12.128
+  },
+  {
+   "id": "s6",
+   "start": 12.128,
+   "end": 14.29
+  },
+  {
+   "id": "s7",
+   "start": 14.29,
+   "end": 16.205
+  },
+  {
+   "id": "s8",
+   "start": 16.205,
+   "end": 18.882
+  }
+ ],
+ "duration": 19.682
+}

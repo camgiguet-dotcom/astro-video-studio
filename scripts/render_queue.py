@@ -21,7 +21,7 @@ def said(story, key):
     return FR_NAMES[key] if story.get('lang') == 'fr' else key
 
 
-COMPOSITION = {'ranking': 'RankingCosmic', 'horoscope': 'HoroscopeCosmic', 'about': 'AboutCosmic', 'tarot': 'TarotCosmic'}
+COMPOSITION = {'portrait': 'Portrait', 'ranking': 'RankingCosmic', 'horoscope': 'HoroscopeCosmic', 'about': 'AboutCosmic', 'tarot': 'TarotCosmic'}
 
 
 def check_other(story, name):
@@ -64,7 +64,39 @@ def check_other(story, name):
         raise SystemExit(f'{name}: ' + ' ; '.join(errs))
 
 
+PORTRAIT_SCENES = {'vignette', 'intro12', 'podium', 'pov', 'scan', 'crowdscan', 'memory', 'labels', 'flash', 'loud', 'wheel', 'finale'}
+PORTRAIT_PROPS = {'fire', 'mute', 'night', 'rain', 'fine', 'list', 'balance', 'eye', 'trip', 'work', 'block', 'playlist', 'phone', 'heart', 'door'}
+
+
+def check_portrait(story, name):
+    errs = []
+    if story.get('variant', 'portrait') not in ('portrait', 'each-sign', 'ranking', 'pov'):
+        errs.append('variant inconnu')
+    if story.get('sign') and story['sign'] not in SIGNS:
+        errs.append(f"signe inconnu: {story['sign']}")
+    for sc in story['scenes']:
+        txt = re.sub(r"[^a-z0-9' ]", ' ', sc['text'].lower()).split()
+        if sc.get('scene') not in PORTRAIT_SCENES:
+            errs.append(f"{sc['id']}: scène inconnue {sc.get('scene')}")
+        if sc.get('scene') == 'vignette':
+            if sc.get('prop') not in PORTRAIT_PROPS:
+                errs.append(f"{sc['id']}: prop inconnu {sc.get('prop')}")
+            if not (sc.get('sign') or story.get('sign')) or (sc.get('sign') or story.get('sign')) not in SIGNS:
+                errs.append(f"{sc['id']}: signe manquant ou inconnu")
+        for w in sc.get('beats', []) + sc.get('accent', []) + sc.get('labels', []):
+            if re.sub(r"[^a-z0-9']", '', w.lower()) not in txt:
+                errs.append(f"{sc['id']}: le mot « {w} » n'est pas dans le texte")
+        if sc.get('scene') == 'wheel' and 'comment' not in txt:
+            errs.append(f"{sc['id']}: la scène wheel doit dire « comment »")
+        if sc.get('scene') == 'finale' and 'follow' not in txt:
+            errs.append(f"{sc['id']}: la scène finale doit dire « follow »")
+    if errs:
+        raise SystemExit(f'{name}: ' + ' ; '.join(errs))
+
+
 def check(story, name):
+    if story.get('format') == 'portrait':
+        return check_portrait(story, name)
     if story.get('format', 'ranking') != 'ranking':
         return check_other(story, name)
     errs = []

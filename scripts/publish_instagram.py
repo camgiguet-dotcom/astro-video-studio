@@ -14,7 +14,7 @@ IG = os.environ.get('IG_USER_ID', '17841461971774064')
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')  # rien d'antérieur n'est publié
 POSTED = 'posted/instagram.txt'
-ORDER = ['horoscope', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'portrait', 'each-sign', 'top3', 'pov', 'ranking', 'about', 'tarot']
 # --kind horoscope : seulement l'horoscope DU JOUR (jamais un ancien) ; --kind other : tout sauf les horoscopes
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
@@ -46,24 +46,25 @@ done = set(open(POSTED).read().split()) if os.path.exists(POSTED) else set()
 # vidéos disponibles : Releases, de la plus ancienne à la plus récente, dans l'ordre horoscope > classement > about > tarot
 releases = json.loads(gh('release', 'list', '--limit', '60', '--json', 'tagName,createdAt'))
 releases = sorted([r for r in releases if r['tagName'] >= START], key=lambda r: r['createdAt'])
-todo = None
-for r in releases:
-    assets = json.loads(gh('release', 'view', r['tagName'], '--json', 'assets'))['assets']
-    vids = [a['name'][:-4] for a in assets if a['name'].endswith('.mp4')]
-    vids.sort(key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
-    for n in vids:
-        if n.startswith(('fr-', 'test-')):  # Instagram = anglais uniquement, jamais les tests
-            continue
-        is_h = n.startswith('horoscope')
-        if KIND == 'horoscope' and not (is_h and TODAY in n):
-            continue
-        if KIND != 'horoscope' and is_h:
-            continue
-        if n not in done:
-            todo = (r['tagName'], n)
-            break
-    if todo:
-        break
+def pick(kind):
+    for r in releases:
+        assets = json.loads(gh('release', 'view', r['tagName'], '--json', 'assets'))['assets']
+        vids = [a['name'][:-4] for a in assets if a['name'].endswith('.mp4')]
+        vids.sort(key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
+        for n in vids:
+            if n.startswith(('fr-', 'test-')):  # Instagram = anglais uniquement, jamais les tests
+                continue
+            is_h = n.startswith('horoscope')
+            if kind == 'horoscope' and not (is_h and TODAY in n):
+                continue
+            if kind != 'horoscope' and is_h:
+                continue
+            if n not in done:
+                return (r['tagName'], n)
+    return None
+
+
+todo = pick(KIND) or (pick('other') if KIND == 'horoscope' else None)  # pas d'horoscope du jour : une autre vidéo
 if not todo:
     print('Rien à publier : toutes les vidéos sont déjà en ligne.')
     sys.exit(0)

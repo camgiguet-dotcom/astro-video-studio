@@ -13,6 +13,7 @@ out = sys.argv[2]
 ref = sys.argv[3] if len(sys.argv) > 3 else story.get('voice_ref', 'default')
 ref = None if ref == 'default' else ref
 LANG = story.get('lang', 'en')
+GAP = story.get('gap', GAP)
 
 dev = 'mps' if torch.backends.mps.is_available() else 'cpu'
 if LANG == 'en':

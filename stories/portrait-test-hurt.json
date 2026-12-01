@@ -1,0 +1,27 @@
+{
+  "format": "portrait",
+  "variant": "each-sign",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "tight": true,
+  "gap": 0.2,
+  "title": "What each sign does when you hurt them",
+  "caption": "Which one are you? 👀 #zodiacsigns #astrology #psychologytiktok #zodiac",
+  "scenes": [
+    { "id": "h", "scene": "intro12", "text": "Here's what each sign does when you hurt them.", "accent": ["hurt"] },
+    { "id": "s1", "scene": "vignette", "sign": "aries", "prop": "fire", "text": "Aries yells for five minutes, then forgets.", "accent": ["aries", "forgets"], "beats": ["yells", "forgets"] },
+    { "id": "s2", "scene": "vignette", "sign": "taurus", "prop": "mute", "text": "Taurus goes quiet and never brings it up again.", "accent": ["taurus", "never"], "beats": ["quiet", "never"] },
+    { "id": "s3", "scene": "vignette", "sign": "gemini", "prop": "night", "text": "Gemini makes a joke, then overthinks it at three a.m.", "accent": ["gemini", "overthinks"], "beats": ["joke", "overthinks"] },
+    { "id": "s4", "scene": "vignette", "sign": "cancer", "prop": "rain", "text": "Cancer cries alone, and still checks if you ate.", "accent": ["cancer", "ate"], "beats": ["cries", "checks"] },
+    { "id": "s5", "scene": "vignette", "sign": "leo", "prop": "fine", "text": "Leo says it didn't hurt. It did.", "accent": ["leo", "did"], "beats": ["says", "did"] },
+    { "id": "s6", "scene": "vignette", "sign": "virgo", "prop": "list", "text": "Virgo makes a list of everything you did wrong.", "accent": ["virgo", "list"], "beats": ["list", "wrong"] },
+    { "id": "s7", "scene": "vignette", "sign": "libra", "prop": "balance", "text": "Libra forgives you, just to keep the peace.", "accent": ["libra", "peace"], "beats": ["forgives", "peace"] },
+    { "id": "s8", "scene": "vignette", "sign": "scorpio", "prop": "eye", "text": "Scorpio says nothing. Scorpio remembers.", "accent": ["scorpio", "remembers"], "beats": ["nothing", "remembers"] },
+    { "id": "s9", "scene": "vignette", "sign": "sagittarius", "prop": "trip", "text": "Sagittarius books a flight and disappears.", "accent": ["sagittarius", "disappears"], "beats": ["flight", "disappears"] },
+    { "id": "s10", "scene": "vignette", "sign": "capricorn", "prop": "work", "text": "Capricorn works twice as hard, just to prove a point.", "accent": ["capricorn", "prove"], "beats": ["works", "prove"] },
+    { "id": "s11", "scene": "vignette", "sign": "aquarius", "prop": "block", "text": "Aquarius blocks you, with no explanation.", "accent": ["aquarius", "blocks"], "beats": ["blocks", "explanation"] },
+    { "id": "s12", "scene": "vignette", "sign": "pisces", "prop": "playlist", "text": "Pisces makes a sad playlist about you.", "accent": ["pisces", "playlist"], "beats": ["sad", "playlist"] },
+    { "id": "c", "scene": "wheel", "text": "Which one are you? Comment your sign.", "accent": ["you", "sign"], "bubble": "SCORPIO, 100%" },
+    { "id": "f", "scene": "finale", "text": "And follow for part two.", "accent": ["follow", "two"] }
+  ]
+}

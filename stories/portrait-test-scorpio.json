@@ -1,0 +1,101 @@
+{
+  "format": "portrait",
+  "sign": "scorpio",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "title": "Scorpios aren't cold. They're paying attention.",
+  "caption": "Scorpios 🦂 #scorpio #psychologytiktok #zodiacsigns #astrology",
+  "scenes": [
+    {
+      "id": "s1",
+      "scene": "scan",
+      "text": "Scorpios don't trust you yet. They're studying you.",
+      "accent": [
+        "scorpios",
+        "studying"
+      ],
+      "hud": [
+        "PROFILE",
+        "???"
+      ]
+    },
+    {
+      "id": "s2",
+      "scene": "crowdscan",
+      "text": "They read the whole room before you even say hello.",
+      "accent": [
+        "room"
+      ],
+      "hud": [
+        "SCANNING",
+        "4 PEOPLE"
+      ]
+    },
+    {
+      "id": "s3",
+      "scene": "memory",
+      "text": "They smile, they nod, and they remember every single word.",
+      "accent": [
+        "every"
+      ],
+      "hud": [
+        "WORDS SAVED",
+        ""
+      ]
+    },
+    {
+      "id": "s4",
+      "scene": "labels",
+      "text": "People call them jealous, intense, cold.",
+      "accent": [
+        "jealous",
+        "intense",
+        "cold"
+      ],
+      "labels": [
+        "jealous",
+        "intense",
+        "cold"
+      ]
+    },
+    {
+      "id": "s5",
+      "scene": "flash",
+      "text": "They're not.",
+      "accent": [
+        "not"
+      ]
+    },
+    {
+      "id": "s6",
+      "scene": "loud",
+      "text": "They just feel everything ten times louder.",
+      "accent": [
+        "louder"
+      ],
+      "hud": [
+        "FEELINGS",
+        "x10"
+      ]
+    },
+    {
+      "id": "s7",
+      "scene": "wheel",
+      "text": "Scorpio, comment your birthday.",
+      "accent": [
+        "birthday"
+      ]
+    },
+    {
+      "id": "s8",
+      "scene": "finale",
+      "text": "And if this was you, follow. You're not the only one.",
+      "accent": [
+        "follow",
+        "one"
+      ]
+    }
+  ],
+  "tight": true,
+  "gap": 0.2
+}

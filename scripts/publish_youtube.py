@@ -11,7 +11,7 @@ import json, os, subprocess, sys, time, urllib.parse, urllib.request
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
-ORDER = ['horoscope', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'portrait', 'each-sign', 'top3', 'pov', 'ranking', 'about', 'tarot']
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
 
@@ -45,22 +45,23 @@ os.makedirs('posted', exist_ok=True)
 done = set(open(POSTED).read().split()) if os.path.exists(POSTED) else set()
 releases = json.loads(gh('release', 'list', '--limit', '60', '--json', 'tagName,createdAt'))
 releases = sorted([r for r in releases if r['tagName'] >= START], key=lambda r: r['createdAt'])
-todo = None
-for r in releases:
-    assets = json.loads(gh('release', 'view', r['tagName'], '--json', 'assets'))['assets']
-    vids = sorted([a['name'][:-4] for a in assets if a['name'].endswith('.mp4')],
-                  key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
-    for n in vids:
-        if n.startswith(('fr-', 'test-')):
-            continue
-        is_h = n.startswith('horoscope')
-        if (KIND == 'horoscope') != is_h or (is_h and TODAY not in n):
-            continue
-        if n not in done:
-            todo = (r['tagName'], n)
-            break
-    if todo:
-        break
+def pick(kind):
+    for r in releases:
+        assets = json.loads(gh('release', 'view', r['tagName'], '--json', 'assets'))['assets']
+        vids = sorted([a['name'][:-4] for a in assets if a['name'].endswith('.mp4')],
+                      key=lambda n: next((i for i, k in enumerate(ORDER) if n.startswith(k)), 9))
+        for n in vids:
+            if n.startswith(('fr-', 'test-')):
+                continue
+            is_h = n.startswith('horoscope')
+            if (kind == 'horoscope') != is_h or (is_h and TODAY not in n):
+                continue
+            if n not in done:
+                return (r['tagName'], n)
+    return None
+
+
+todo = pick(KIND) or (pick('other') if KIND == 'horoscope' else None)  # pas d'horoscope du jour : une autre vidéo
 if not todo:
     print('Rien à publier sur YouTube pour ce créneau.')
     sys.exit(0)
@@ -81,7 +82,8 @@ if fmt == 'horoscope':
 elif fmt == 'about':
     title = f"Everything about {story.get('sign', '').title()} ♈♉♊"[:60]
 else:
-    title = ' '.join(story.get('title', [])).capitalize() or caption.split('\n')[0]
+    tt = story.get('title', [])
+    title = (tt if isinstance(tt, str) else ' '.join(tt).capitalize()) or caption.split('\n')[0]
 title = (title[:90] + ' #shorts').strip()
 desc = caption + '\n\nNew zodiac Shorts every day. Comment your sign! ✨'
 tags = [t.lstrip('#') for t in caption.split() if t.startswith('#')][:15] + ['astrology', 'zodiac', 'horoscope', 'shorts']

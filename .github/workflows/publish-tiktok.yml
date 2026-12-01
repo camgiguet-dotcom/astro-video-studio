@@ -12,6 +12,10 @@ on:
         type: choice
         options: [normal, check, test, status]
         default: normal
+      slots:
+        description: 'Créneaux forcés (heures UTC, ex. 18.5,20,21,25) — vide = créneaux habituels'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GH_TOKEN: ${{ github.token }}
+          OTHER_SLOTS: ${{ inputs.slots }}
         run: python3 scripts/publish_tiktok_buffer.py ${{ (inputs.mode == 'check' && '--check') || (inputs.mode == 'test' && '--test') || (inputs.mode == 'status' && '--status') || '' }}
       - name: Noter les vidéos programmées
         if: ${{ inputs.mode != 'check' && inputs.mode != 'status' }}

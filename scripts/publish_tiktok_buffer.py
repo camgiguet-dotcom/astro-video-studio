@@ -12,7 +12,7 @@ KEY = os.environ['BUFFER_API_KEY']
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/tiktok.txt'
-ORDER = ['horoscope', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'portrait', 'each-sign', 'top3', 'pov', 'ranking', 'about', 'tarot']
 SLOTS = {'horoscope': [12], 'other': [17, 21, 25]}  # 25 = 1h le lendemain
 
 
@@ -76,7 +76,9 @@ if '--test' in sys.argv:
     todo = [t for t in todo if not t[1].startswith('horoscope')][:1]
 
 base = now.replace(hour=0, minute=0, second=0, microsecond=0)
-free_other = [base + dt.timedelta(hours=h) for h in SLOTS['other'] if base + dt.timedelta(hours=h) > now + dt.timedelta(minutes=10)]
+other_h = [float(x) for x in os.environ['OTHER_SLOTS'].split(',')] if os.environ.get('OTHER_SLOTS') else \
+    (SLOTS['other'] if any(n.startswith('horoscope') for _, n in todo) else [12] + SLOTS['other'])
+free_other = [base + dt.timedelta(hours=h) for h in other_h if base + dt.timedelta(hours=h) > now + dt.timedelta(minutes=10)]
 for tag, name in todo:
     if '--test' in sys.argv:
         due = now + dt.timedelta(minutes=3)
