@@ -2,7 +2,7 @@
 import React from 'react';
 import { Audio, staticFile, useVideoConfig } from 'remotion';
 
-const TRACKS = ['dreamy', 'lofi', 'mystic', 'sparkle'];
+const TRACKS = ['dreamy', 'lofi', 'mystic', 'sparkle', 'cosmic'];
 const BY_FORMAT = { ranking: ['mystic', 'dreamy'], tarot: ['mystic', 'dreamy'], horoscope: ['sparkle', 'dreamy'], about: ['lofi', 'sparkle'] };
 
 const hash = (s) => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);

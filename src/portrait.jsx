@@ -4,6 +4,7 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate } from 'remotion';
 import { SIGNS, ORDER, G, SYMBOL } from './zodiac.js';
+import { BgMusic } from './music.jsx';
 
 const DISPLAY = '"Cosmic Display", "Arial Black", sans-serif';
 const MONO = '"Studio Mono", "Courier New", monospace';
@@ -14,6 +15,7 @@ const PINK = '#ff4fc8', PINK2 = '#ff9de6', VIOLET = '#b77dff', LAV = '#9d8ad8', 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 // bruitages baissés le 2026-12-01 (Camille : ils couvraient la voix) ; ×0,6 en plus pendant les 2,5 premières secondes
 const SFX_GAIN = 0.6;
+const MUSIC_BASE = 0.36, MUSIC_DUCK = 0.26;
 const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
 
@@ -899,6 +901,8 @@ export const Portrait = ({ v, story, voice }) => {
       </AbsoluteFill>
       <Caption v={v} story={story} t={t} />
       <Audio src={staticFile(voice)} />
+      {/* musique « cosmic » très légère (validée par Camille le 2026-12-01 : ~15 dB sous la voix) */}
+      {story.music !== 'none' && <BgMusic v={v} story={{ ...story, music: story.music || 'cosmic' }} base={MUSIC_BASE} duck={MUSIC_DUCK} />}
       {v.scenes.map((s, i) => i > 0 && (
         <Sequence key={'w' + i} from={Math.round(s.start * fps)} durationInFrames={fps} layout="none"><Audio src={staticFile('sfx/p_whoosh.wav')} volume={0.18 * SFX_GAIN} /></Sequence>
       ))}
