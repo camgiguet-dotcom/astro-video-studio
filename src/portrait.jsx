@@ -908,3 +908,32 @@ export const Portrait = ({ v, story, voice }) => {
     </AbsoluteFill>
   );
 };
+
+// ---------- couverture (miniature Instagram / TikTok) ----------
+export const PortraitCover = ({ story }) => {
+  const sKey = ['each-sign', 'horoscope'].includes(story.variant) ? null : story.sign || (story.scenes.find((s) => s.sign) || {}).sign || null;
+  const sign = sKey ? SIGNS[sKey] : null;
+  const acc = new Set(story.scenes.flatMap((s) => s.accent || []).map(norm));
+  const title = String(story.title || '').toUpperCase();
+  const words = title.split(/\s+/).filter(Boolean);
+  const fs = title.length > 48 ? 70 : title.length > 32 ? 80 : 92;
+  const variant = story.variant || 'portrait';
+  const badge = { 'each-sign': 'ALL 12 SIGNS', ranking: 'TOP 3', pov: 'POV', horoscope: story.date || 'HOROSCOPE', flags: 'RED FLAG / GREEN FLAG', month: `${(story.month || '').toUpperCase()} BABIES` }[variant];
+  return (
+    <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
+      <Stage t={3} on={1} />
+      {badge && <div style={{ position: 'absolute', left: 0, right: 0, top: 230, display: 'flex', justifyContent: 'center' }}>
+        <div style={{ fontFamily: MONO, fontSize: 40, letterSpacing: 8, color: '#fff', padding: '14px 34px', borderRadius: 40, border: `3px solid ${PINK}`, background: 'rgba(255,79,200,0.2)', boxShadow: `0 0 30px ${PINK}88` }}>{badge}</div>
+      </div>}
+      <div style={{ position: 'absolute', left: 70, right: 70, top: 1300, textAlign: 'center', fontFamily: DISPLAY, fontWeight: 900, fontSize: fs, lineHeight: 1.12 }}>
+        {words.map((w, i) => {
+          const on = acc.has(norm(w)) || (sign && norm(w).startsWith(norm(sign.name)));
+          return <span key={i} style={on ? { background: `linear-gradient(180deg, ${PINK2}, ${PINK} 55%, #c25bff)`, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', filter: `drop-shadow(0 0 16px ${PINK}aa)` } : { color: '#fff', filter: 'drop-shadow(0 0 14px rgba(200,160,255,0.8))' }}>{w}{' '}</span>;
+        })}
+      </div>
+      {variant === 'flags' && <><Flag x={120} color={RED} t={1} /><Flag x={760} color={GREEN} t={2} /></>}
+      <Stick x={540} y={FLOOR} s={0.85} color="white" glyph={sign && sign.glyph} pose="up" t={0} />
+      {sign && <div style={{ position: 'absolute', left: 0, right: 0, top: 330, textAlign: 'center', fontFamily: SYMBOL, fontSize: 120, color: PINK2, filter: `drop-shadow(0 0 20px ${PINK})` }}>{G(sign.glyph)}</div>}
+    </AbsoluteFill>
+  );
+};

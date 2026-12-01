@@ -71,7 +71,7 @@ jobs:
         run: |
           if ls out/videos/*.mp4 >/dev/null 2>&1; then
             TAG="videos-$(date -u +%Y%m%d-%H%M)"
-            gh release create "$TAG" out/videos/*.mp4 out/videos/*.txt --title "Vidéos $(date -u +%d/%m/%Y)" --notes "Vidéos prêtes à poster. Chaque .txt contient la légende + hashtags."
+            gh release create "$TAG" out/videos/*.mp4 out/videos/*.txt $(ls out/videos/*.jpg 2>/dev/null) --title "Vidéos $(date -u +%d/%m/%Y)" --notes "Vidéos prêtes à poster. Chaque .txt contient la légende + hashtags."
           fi
 
       - name: Marquer les histoires comme faites

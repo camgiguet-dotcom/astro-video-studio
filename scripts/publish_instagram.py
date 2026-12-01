@@ -87,11 +87,14 @@ def try_call(*a, **k):
 
 # 1) + 2) conteneur Reel en envoi direct (3 essais), sinon Instagram va chercher la vidéo sur l'URL publique de la Release
 cid = None
+# miniature : la couverture fabriquée avec la vidéo si elle existe, sinon l'image à 1,5 s (pas l'écran noir du début)
+cover = {'cover_url': f'https://github.com/{REPO}/releases/download/{tag}/{name}.jpg'} if os.path.exists(f'dl/{name}.jpg') else {'thumb_offset': '1500'}
+print('Miniature :', cover)
 with open(video, 'rb') as f:
     data = f.read()
 for attempt in range(3):
     c = call('POST', f'{API}/{IG}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption,
-                                            'share_to_feed': 'true', 'access_token': TOKEN})
+                                            'share_to_feed': 'true', 'access_token': TOKEN, **cover})
     upload_uri = c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{API.rsplit("/", 1)[1]}/{c["id"]}'
     up = try_call('POST', upload_uri, data=data, headers={'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size)})
     if up is not None:
@@ -103,7 +106,7 @@ if not cid:
     url = f'https://github.com/{REPO}/releases/download/{tag}/{name}.mp4'
     print('Envoi direct refusé 3 fois → Instagram récupère la vidéo depuis', url)
     cid = call('POST', f'{API}/{IG}/media', {'media_type': 'REELS', 'video_url': url, 'caption': caption,
-                                              'share_to_feed': 'true', 'access_token': TOKEN})['id']
+                                              'share_to_feed': 'true', 'access_token': TOKEN, **cover})['id']
 # 3) attente du traitement par Instagram
 for _ in range(60):
     st = call('GET', f'{API}/{cid}', {'fields': 'status_code,status', 'access_token': TOKEN})

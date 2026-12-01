@@ -6,7 +6,7 @@ import { RankingCosmic } from './cosmic.jsx';
 import { CatScare } from './CatScare.jsx';
 import { TarotCosmic, HoroscopeCosmic } from './cosmic2.jsx';
 import { AboutCosmic } from './cosmic3.jsx';
-import { Portrait } from './portrait.jsx';
+import { Portrait, PortraitCover } from './portrait.jsx';
 import portraitV from '../public/portrait-test.json';
 import portraitStory from '../stories/portrait-test-scorpio.json';
 import './fonts.js';
@@ -68,6 +68,7 @@ const Root = () => (
   <Composition id="Portrait" component={Portrait} durationInFrames={300} fps={FPS} width={1080} height={1920}
     defaultProps={{ v: portraitV, story: portraitStory, voice: 'portrait-test.wav' }}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(props.v.duration * FPS) })} />
+  <Still id="PortraitCover" component={PortraitCover} width={1080} height={1920} defaultProps={{ story: portraitStory }} />
   <Composition id="CatScare" component={CatScare} durationInFrames={600} fps={FPS} width={1080} height={1920} defaultProps={{ frames: 480 }} />
   <Still id="LogoMark" component={LogoMark} width={1080} height={1080} />
   <Still id="LogoWide" component={LogoWide} width={2000} height={620} />

@@ -182,6 +182,8 @@ for f in files:
     v = json.load(open(f'public/{name}.json'))
     json.dump({'v': v, 'story': story, 'voice': f'{name}.wav'}, open(f'out/props/{name}.json', 'w'))
     run(['npx', 'remotion', 'render', 'src/index.jsx', COMPOSITION.get(story.get('format', 'ranking'), 'Ranking'), f'out/videos/{name}.mp4', f'--props=out/props/{name}.json', '--concurrency=' + os.environ.get('CONCURRENCY', str(os.cpu_count() or 2))])
+    if story.get('format') == 'portrait':  # couverture (miniature Instagram / TikTok)
+        run(['npx', 'remotion', 'still', 'src/index.jsx', 'PortraitCover', f'out/videos/{name}.jpg', f'--props=out/props/{name}.json', '--image-format=jpeg', '--jpeg-quality=90'])
     with open(f'out/videos/{name}.txt', 'w') as o:
         o.write(story.get('caption', ' '.join(story.get('title', ['The Zodiac Report'])).title()) + '\n\n' + ' '.join(story.get('hashtags', ['#astrology', '#zodiac', '#zodiacsigns', '#horoscope'])) + '\n')
     shutil.move(f, f'stories/done/{os.path.basename(f)}')

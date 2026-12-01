@@ -12,13 +12,13 @@ if [ -z "$TAG" ]; then
   echo "$(date) : pas encore de vidéos pour aujourd'hui"; exit 0
 fi
 mkdir -p "$DIR"
-gh release download "$TAG" --repo $REPO --dir "$DIR" --skip-existing --pattern '*.mp4' --pattern '*.txt'
+gh release download "$TAG" --repo $REPO --dir "$DIR" --skip-existing --pattern '*.mp4' --pattern '*.txt' --pattern '*.jpg'
 # on enlève les versions françaises / tests
 rm -f "$DIR"/fr-* "$DIR"/test-* 2>/dev/null
 # une seule fiche avec toutes les descriptions, dans l'ordre conseillé de publication
 {
   echo "TikTok à la main — $(date +%d/%m/%Y)"
-  echo "Pour chaque vidéo : importer, ajouter un son tendance (volume 5-10 %), cocher « Contenu généré par IA », coller la description."
+  echo "Pour chaque vidéo : importer, choisir le .jpg du même nom comme couverture, ajouter un son tendance (volume 5-10 %), cocher « Contenu généré par IA », coller la description."
   for f in "$DIR"/horoscope-*.txt "$DIR"/portrait-*.txt "$DIR"/each-sign-*.txt "$DIR"/top3-*.txt "$DIR"/pov-*.txt "$DIR"/mystery-*.txt "$DIR"/flags-*.txt "$DIR"/month-*.txt "$DIR"/ranking-*.txt "$DIR"/about-*.txt "$DIR"/tarot-*.txt; do
     [ -f "$f" ] || continue
     echo; echo "=== $(basename "${f%.txt}").mp4 ==="; cat "$f"; echo
