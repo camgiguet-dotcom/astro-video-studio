@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: publish-tiktok
+  group: publish-tiktok-v2
   cancel-in-progress: false
 
 jobs:
