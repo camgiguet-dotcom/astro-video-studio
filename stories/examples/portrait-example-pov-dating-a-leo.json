@@ -96,6 +96,39 @@
    ]
   },
   {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They plan your birthday weeks ahead, then act surprised it worked.",
+   "accent": [
+    "birthday",
+    "surprised"
+   ],
+   "beats": [
+    "plan",
+    "surprised"
+   ],
+   "say": [
+    "SURPRISE!"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "And if anyone disrespects you, the whole room hears about it.",
+   "accent": [
+    "disrespects"
+   ],
+   "beats": [
+    "anyone",
+    "room"
+   ],
+   "say": [
+    "PROTECTED"
+   ]
+  },
+  {
    "id": "c",
    "scene": "wheel",
    "text": "Leos, comment if this is you.",

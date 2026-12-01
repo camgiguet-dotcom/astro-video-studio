@@ -31,7 +31,7 @@
    "sign": "aries",
    "prop": "phone",
    "tag": "A REPLY IS COMING",
-   "text": "Aries, someone finally answers the message you sent.",
+   "text": "Aries, someone finally answers the message you sent. Say what you really mean.",
    "accent": [
     "aries",
     "answers"
@@ -52,7 +52,7 @@
    "sign": "taurus",
    "prop": "work",
    "tag": "RECOGNITION",
-   "text": "Taurus, your hard work gets noticed by the right person.",
+   "text": "Taurus, your hard work gets noticed by the right person. Ask for what you deserve.",
    "accent": [
     "taurus",
     "noticed"
@@ -71,7 +71,7 @@
    "sign": "gemini",
    "prop": "night",
    "tag": "LET IT GO",
-   "text": "Gemini, stop rereading that text at midnight.",
+   "text": "Gemini, stop rereading that text at midnight. The answer is already clear.",
    "accent": [
     "gemini",
     "stop"
@@ -90,7 +90,7 @@
    "sign": "cancer",
    "prop": "heart",
    "tag": "SOFT DAY",
-   "text": "Cancer, someone shows you more love than you expect.",
+   "text": "Cancer, someone shows you more love than you expect. Let it in.",
    "accent": [
     "cancer",
     "love"
@@ -109,7 +109,7 @@
    "sign": "leo",
    "prop": "balance",
    "tag": "MEET HALFWAY",
-   "text": "Leo, a small compromise saves a big friendship.",
+   "text": "Leo, a small compromise saves a big friendship. Pride can wait until tomorrow.",
    "accent": [
     "leo",
     "compromise"
@@ -125,7 +125,7 @@
    "sign": "virgo",
    "prop": "list",
    "tag": "REST TODAY",
-   "text": "Virgo, cross one thing off your list, then rest.",
+   "text": "Virgo, cross one thing off your list, then rest. You earned it.",
    "accent": [
     "virgo",
     "rest"

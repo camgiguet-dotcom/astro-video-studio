@@ -17,7 +17,7 @@
   {
    "id": "h",
    "scene": "podium",
-   "text": "These three signs will never text you first.",
+   "text": "These three signs will never, ever text you first.",
    "accent": [
     "never",
     "first"
@@ -29,7 +29,7 @@
    "rank": 3,
    "sign": "capricorn",
    "prop": "work",
-   "text": "Number three, Capricorn. Too busy building an empire to chase anyone.",
+   "text": "Number three, Capricorn. Too busy building an empire to chase anyone. They will reply in four business days.",
    "accent": [
     "capricorn",
     "empire"
@@ -48,7 +48,7 @@
    "rank": 2,
    "sign": "aquarius",
    "prop": "phone",
-   "text": "Number two, Aquarius. They read your message and reply in their head.",
+   "text": "Number two, Aquarius. They read your message and reply in their head. Then wonder why you stopped talking.",
    "accent": [
     "aquarius",
     "head"
@@ -70,7 +70,7 @@
    "reveal": true,
    "sign": "scorpio",
    "prop": "eye",
-   "text": "And number one, Scorpio. They want you to prove you care first.",
+   "text": "And number one, Scorpio. They want you to prove you care first. Then they reply in seconds.",
    "accent": [
     "scorpio",
     "prove"
@@ -96,7 +96,7 @@
   {
    "id": "f",
    "scene": "finale",
-   "text": "And follow for the signs who always text first.",
+   "text": "And follow for the signs who always text first, every time.",
    "accent": [
     "follow",
     "always"

@@ -97,6 +97,44 @@
    ]
   },
   {
+   "id": "v5",
+   "scene": "vignette",
+   "flag": "red",
+   "prop": "list",
+   "text": "Red flag. They have a five year plan, and you are on page nine.",
+   "accent": [
+    "red",
+    "plan"
+   ],
+   "beats": [
+    "plan",
+    "page"
+   ],
+   "say": [
+    "FIVE YEAR PLAN"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "flag": "green",
+   "prop": "phone",
+   "text": "Green flag. They text good morning every single day, no matter what.",
+   "accent": [
+    "green",
+    "morning"
+   ],
+   "beats": [
+    "morning",
+    "day"
+   ],
+   "say": [
+    "good morning",
+    "have a good day",
+    "MESSAGES"
+   ]
+  },
+  {
    "id": "c",
    "scene": "wheel",
    "text": "Capricorns, comment your best green flag.",

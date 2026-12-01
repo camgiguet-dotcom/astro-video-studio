@@ -43,6 +43,43 @@
    ]
   },
   {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They notice when your texts get shorter, before you even do.",
+   "accent": [
+    "shorter"
+   ],
+   "beats": [
+    "texts",
+    "shorter"
+   ],
+   "say": [
+    "ok.",
+    "you good?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3c",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "And when someone lies once, the door quietly closes forever.",
+   "accent": [
+    "lies",
+    "forever"
+   ],
+   "beats": [
+    "lies",
+    "closes"
+   ],
+   "say": [
+    "TRUST",
+    "CLOSED",
+    "OPEN"
+   ]
+  },
+  {
    "id": "s4",
    "scene": "labels",
    "text": "People call them jealous, intense, cold.",
@@ -68,7 +105,7 @@
   {
    "id": "s6",
    "scene": "loud",
-   "text": "They just feel everything ten times louder.",
+   "text": "They just feel everything ten times louder than you think.",
    "accent": [
     "louder"
    ],

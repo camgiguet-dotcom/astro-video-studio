@@ -62,6 +62,41 @@
    ]
   },
   {
+   "id": "v2b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They reread old messages at night, just to feel something again.",
+   "accent": [
+    "reread"
+   ],
+   "beats": [
+    "reread",
+    "night"
+   ],
+   "say": [
+    "miss you",
+    "from 2021",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2c",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They dream about running away, then make tea and stay home.",
+   "accent": [
+    "running",
+    "stay"
+   ],
+   "beats": [
+    "running",
+    "stay"
+   ],
+   "say": [
+    "ANYWHERE"
+   ]
+  },
+  {
    "id": "v3",
    "scene": "labels",
    "text": "People call them dreamy, dramatic, distant.",
@@ -98,6 +133,22 @@
    ],
    "say": [
     "LOVE"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They remember every kind thing you ever said to them.",
+   "accent": [
+    "remember"
+   ],
+   "beats": [
+    "remember",
+    "said"
+   ],
+   "say": [
+    "KIND THINGS"
    ]
   },
   {

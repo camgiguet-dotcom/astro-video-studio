@@ -10,7 +10,7 @@ Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les r
 - Validation émotionnelle : « People call them X, Y, Z. They're not. They just… » (le signe a l'air de… mais en vrai…).
 - Phrases courtes, 6 à 12 mots, une idée par phrase. Ton intime, 3e personne (« they ») sauf la variante pov (« you »).
 - Toujours un appel à commenter (« comment your birthday » / « comment your sign ») puis « follow ».
-- Durée visée : 18 à 40 s.
+- **Durée OBLIGATOIRE : 25 à 35 s = 80 à 115 mots au total** (la voix finale dit ~3,1 mots/s). Le validateur refuse en dehors. Demande de Camille le 2026-12-01 : 16-19 s, c'est trop court. Si une variante est trop courte, ajouter des vignettes (portrait/pov/flags/month : 5 à 7 vignettes ; top3/mystery : 2 phrases par rang ; horoscope : phrases de 10-12 mots).
 
 ## Champs communs
 ```

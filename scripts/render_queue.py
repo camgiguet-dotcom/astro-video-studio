@@ -105,6 +105,10 @@ def check_portrait(story, name):
             errs.append(f"{sc['id']}: la scène wheel doit dire « comment »")
         if sc.get('scene') == 'finale' and 'follow' not in txt:
             errs.append(f"{sc['id']}: la scène finale doit dire « follow »")
+    # durée visée 25-35 s : la voix finale dit ~3,1 mots/s
+    nw = sum(len(re.findall(r"[A-Za-z0-9']+", sc['text'])) for sc in story['scenes'])
+    if not name.startswith(('test-', 'stories/queue/test-')) and 'test-' not in name and not 80 <= nw <= 115:
+        errs.append(f'{nw} mots au total : il en faut 80 à 115 (vidéo de 25 à 35 s)')
     if errs:
         raise SystemExit(f'{name}: ' + ' ; '.join(errs))
 
