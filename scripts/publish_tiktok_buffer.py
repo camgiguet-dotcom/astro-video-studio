@@ -12,7 +12,7 @@ KEY = os.environ['BUFFER_API_KEY']
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/tiktok.txt'
-ORDER = ['horoscope', 'portrait', 'each-sign', 'top3', 'pov', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'portrait', 'each-sign', 'mystery', 'top3', 'pov', 'flags', 'month', 'ranking', 'about', 'tarot']
 SLOTS = {'horoscope': [12], 'other': [17, 21, 25]}  # 25 = 1h le lendemain
 
 

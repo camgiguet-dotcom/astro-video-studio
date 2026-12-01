@@ -14,7 +14,7 @@ IG = os.environ.get('IG_USER_ID', '17841461971774064')
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')  # rien d'antérieur n'est publié
 POSTED = 'posted/instagram.txt'
-ORDER = ['horoscope', 'portrait', 'each-sign', 'top3', 'pov', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'portrait', 'each-sign', 'mystery', 'top3', 'pov', 'flags', 'month', 'ranking', 'about', 'tarot']
 # --kind horoscope : seulement l'horoscope DU JOUR (jamais un ancien) ; --kind other : tout sauf les horoscopes
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())

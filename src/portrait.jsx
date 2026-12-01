@@ -10,7 +10,7 @@ const MONO = '"Studio Mono", "Courier New", monospace';
 const W = 1080, H = 1920;
 const FLOOR = 1240;          // ligne des pieds
 const CAP_Y = 1405;          // centre du mot géant
-const PINK = '#ff4fc8', PINK2 = '#ff9de6', VIOLET = '#b77dff', LAV = '#9d8ad8';
+const PINK = '#ff4fc8', PINK2 = '#ff9de6', VIOLET = '#b77dff', LAV = '#9d8ad8', RED = '#ff3d6e', GREEN = '#4dffa6';
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
@@ -124,7 +124,8 @@ const FootLabel = ({ x, y = FLOOR + 40, text, op = 1 }) => (
 );
 
 // ---------- mot géant ----------
-const Caption = ({ v, story, t }) => {
+const Caption = ({ v: v0, story, t }) => {
+  const v = { ...v0, words: [...v0.words].sort((a, b) => a.start - b.start) };
   let cur = null;
   for (let i = 0; i < v.words.length; i++) {
     if (v.words[i].start <= t || i === 0) cur = i; else break;
@@ -183,11 +184,11 @@ const ScanScene = ({ sc, v, t, fps, sign }) => {
   return (
     <>
       {[170, 330, 750, 910].map((x, i) => <Stick key={i} x={x} s={0.62} color="dim" pose={i % 2 ? 'idle' : 'open'} t={t} reflect={false} />)}
-      <Stick x={540} s={0.95} color={pink ? 'pink' : 'white'} glyph={sign.glyph} pose="idle" pose2="cross" k={ease((t - at(v, sc, 'studying', 1.8)) / 0.3)} t={t} />
+      <Stick x={540} s={0.95} color={pink ? 'pink' : 'white'} glyph={sign && sign.glyph} pose="idle" pose2="cross" k={ease((t - at(v, sc, 'studying', 1.8)) / 0.3)} t={t} />
       <Brackets cx={540} cy={FLOOR - 330} w={420} h={760} k={kb} />
       {t > sc.start + 0.3 && t < sc.start + 1.7 && <div style={{ position: 'absolute', left: 300, width: 480, top: scanY, height: 4, background: PINK2, boxShadow: `0 0 20px ${PINK}`, opacity: 0.85 }} />}
       <Hud x={70} y={260} label="PROFILE" value={t >= at(v, sc, 'studying', 1.8) ? 'STUDYING YOU' : '? ? ?'} t={t} when={sc.start + 0.35} fps={fps} w={360} accent={pink} />
-      <FootLabel x={540} text={sign.name} />
+      <FootLabel x={540} text={sign ? sign.name : ''} />
     </>
   );
 };
@@ -203,7 +204,7 @@ const CrowdScanScene = ({ sc, v, t, fps, sign }) => {
           {sweep > x && <div style={{ position: 'absolute', left: x - 60, top: FLOOR - 560, width: 120, textAlign: 'center', fontFamily: MONO, fontSize: 24, color: PINK2, letterSpacing: 3, textShadow: `0 0 10px ${PINK}` }}>READ ✓</div>}
         </React.Fragment>
       ))}
-      <Stick x={540} s={0.9} color={t >= at(v, sc, 'room', 1) ? 'pink' : 'white'} glyph={sign.glyph} pose="idle" t={t} />
+      <Stick x={540} s={0.9} color={t >= at(v, sc, 'room', 1) ? 'pink' : 'white'} glyph={sign && sign.glyph} pose="idle" t={t} />
       <div style={{ position: 'absolute', left: sweep - 3, top: FLOOR - 640, width: 6, height: 660, background: `linear-gradient(180deg, rgba(255,79,200,0), ${PINK2}, rgba(255,79,200,0))`, boxShadow: `0 0 30px ${PINK}`, opacity: sweep < 1015 ? 0.9 : 0 }} />
       <Hud x={70} y={260} label="SCANNING" value={`${n} / 4 PEOPLE`} t={t} when={sc.start + 0.15} fps={fps} w={380} />
       <Hud x={70} y={260} label="GREETING" value={t >= at(v, sc, 'hello', 2.2) ? '"HELLO"' : '—'} t={t} when={sc.start + 0.6} fps={fps} w={300} align="right" />
@@ -219,7 +220,7 @@ const MemoryScene = ({ sc, v, t, fps, sign }) => {
   const saved = t >= tEvery + 0.3;
   return (
     <>
-      <Stick x={330} s={0.9} color={t >= tEvery ? 'pink' : 'white'} glyph={sign.glyph} pose={{ ...POSES.idle, tilt: nod }} t={t} />
+      <Stick x={330} s={0.9} color={t >= tEvery ? 'pink' : 'white'} glyph={sign && sign.glyph} pose={{ ...POSES.idle, tilt: nod }} t={t} />
       <div style={{ position: 'absolute', left: 560, top: 560, width: 410, height: 520, borderRadius: 22, border: '2px solid rgba(200,170,255,0.7)', background: 'rgba(90,55,180,0.25)', boxShadow: `0 0 40px ${VIOLET}66`, transform: `scale(${pop(t, sc.start + 0.15, fps)})`, transformOrigin: 'left center' }}>
         <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 5, color: 'rgba(230,210,255,0.85)', padding: '22px 26px 10px' }}>MEMORY.LOG</div>
         {Array.from({ length: lines }).map((_, i) => (
@@ -237,7 +238,7 @@ const LabelsScene = ({ sc, v, t, fps, sign }) => {
   return (
     <>
       {[120, 270, 810, 960].map((x, i) => <Stick key={i} x={x} s={0.66} color="dim" pose={i < 2 ? 'point' : 'pointL'} t={t} reflect={false} />)}
-      <Stick x={540} s={0.9} color="white" glyph={sign.glyph} pose="idle" pose2={{ ...POSES.idle, la: 20, ra: 20, tilt: 10 }} k={ease((t - sc.start) / 1.5)} t={t} />
+      <Stick x={540} s={0.9} color="white" glyph={sign && sign.glyph} pose="idle" pose2={{ ...POSES.idle, la: 20, ra: 20, tilt: 10 }} k={ease((t - sc.start) / 1.5)} t={t} />
       {labs.map((l, i) => <Label key={l} text={l} x={spots[i % 3][0]} y={spots[i % 3][1]} rot={spots[i % 3][2]} t={t} when={at(v, sc, l, 0.5 + i * 0.6)} fps={fps} />)}
     </>
   );
@@ -253,7 +254,7 @@ const FlashScene = ({ sc, v, t, fps, sign }) => {
         return <div key={i} style={{ position: 'absolute', left: 540, top: FLOOR - 420, width: 1400, height: 6 + (i % 3) * 4, background: `linear-gradient(90deg, ${i % 2 ? PINK2 : '#fff'}, rgba(255,255,255,0))`, transform: `rotate(${a}deg)`, transformOrigin: 'left center', opacity: 0.55 * interpolate(t - tn, [0, 0.2, 1.4], [0, 1, 0.25], clamp) }} />;
       })}
       {t >= tn && <Stick x={720} s={0.85} color="pink" pose="up" t={t} y={FLOOR - 30 * Math.max(0, Math.sin(Math.min(1, (t - tn) / 0.4) * Math.PI))} />}
-      <Stick x={t >= tn ? 400 : 540} s={0.92} color="white" glyph={sign.glyph} pose="idle" pose2="up" k={k} t={t} y={FLOOR - 50 * Math.max(0, Math.sin(Math.min(1, (t - tn) / 0.4) * Math.PI))} />
+      <Stick x={t >= tn ? 400 : 540} s={0.92} color="white" glyph={sign && sign.glyph} pose="idle" pose2="up" k={k} t={t} y={FLOOR - 50 * Math.max(0, Math.sin(Math.min(1, (t - tn) / 0.4) * Math.PI))} />
       <AbsoluteFill style={{ background: '#fff', opacity: flash }} />
     </>
   );
@@ -269,7 +270,7 @@ const LoudScene = ({ sc, v, t, fps, sign }) => {
         const r = 60 + ph * 520;
         return <div key={i} style={{ position: 'absolute', left: 540 - r, top: FLOOR - 380 - r, width: r * 2, height: r * 2, borderRadius: '50%', border: `${4 + (t > tl ? 3 : 0)}px solid ${t > tl ? PINK : VIOLET}`, opacity: (1 - ph) * 0.7, boxShadow: `0 0 20px ${t > tl ? PINK : VIOLET}` }} />;
       })}
-      <Stick x={540} s={0.95} color={t >= tl ? 'pink' : 'white'} glyph={sign.glyph} pose="open" pose2="up" k={ease((t - tl) / 0.25)} t={t} />
+      <Stick x={540} s={0.95} color={t >= tl ? 'pink' : 'white'} glyph={sign && sign.glyph} pose="open" pose2="up" k={ease((t - tl) / 0.25)} t={t} />
       <div style={{ position: 'absolute', right: 70, top: 300, display: 'flex', alignItems: 'flex-end', gap: 8, height: 220 }}>
         {Array.from({ length: 10 }).map((_, i) => <div key={i} style={{ width: 22, height: 40 + i * 18, borderRadius: 6, background: i < level ? (i > 6 ? PINK : '#d9c6ff') : 'rgba(200,180,255,0.15)', boxShadow: i < level ? `0 0 12px ${i > 6 ? PINK : VIOLET}` : 'none' }} />)}
       </div>
@@ -368,16 +369,16 @@ const FinaleScene = ({ sc, v, t, fps, sign, signKey }) => {
   );
 };
 // ================= format « each sign » : 12 vignettes =================
-const Chip = ({ sign, n, t, when, fps, pre = null }) => {
+const Chip = ({ sign, n, t, when, fps, pre = null, total = 12, color = PINK2 }) => {
   const s = pop(t, when, fps);
-  if (!sign) return null;
+  if (!sign && !pre) return null;
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: 250, display: 'flex', justifyContent: 'center', opacity: s, transform: `translateY(${(1 - s) * -30}px)` }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 22, border: '2px solid rgba(220,190,255,0.75)', background: 'rgba(110,70,200,0.28)', borderRadius: 60, padding: '14px 40px', boxShadow: `0 0 30px ${VIOLET}66` }}>
-        {pre && <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 52, color: PINK2, letterSpacing: 2, textShadow: `0 0 14px ${PINK}` }}>{pre}</span>}
-        <span style={{ fontFamily: SYMBOL, fontSize: 64, color: PINK2, filter: `drop-shadow(0 0 10px ${PINK})` }}>{G(sign.glyph)}</span>
-        <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 52, color: '#fff', letterSpacing: 2 }}>{sign.name}</span>
-        {n != null && <span style={{ fontFamily: MONO, fontSize: 28, color: 'rgba(225,205,255,0.75)', letterSpacing: 4 }}>{String(n).padStart(2, '0')}/12</span>}
+        {pre && <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 52, color, letterSpacing: 2, textShadow: `0 0 14px ${color}` }}>{pre}</span>}
+        {sign && <span style={{ fontFamily: SYMBOL, fontSize: 64, color: PINK2, filter: `drop-shadow(0 0 10px ${PINK})` }}>{G(sign.glyph)}</span>}
+        {sign && <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 52, color: '#fff', letterSpacing: 2 }}>{sign.name}</span>}
+        {n != null && <span style={{ fontFamily: MONO, fontSize: 28, color: 'rgba(225,205,255,0.75)', letterSpacing: 4 }}>{total === 12 ? String(n).padStart(2, '0') : n}/{total}</span>}
       </div>
     </div>
   );
@@ -643,8 +644,13 @@ const Vignette = ({ sc, v, t, fps, sign, story }) => {
       {sc.reveal && t < sc.start + 0.9 && Array.from({ length: 22 }).map((_, i) => <div key={'r' + i} style={{ position: 'absolute', left: 540, top: FLOOR - 400, width: 1400, height: 6 + (i % 3) * 4, background: `linear-gradient(90deg, ${i % 2 ? PINK2 : '#fff'}, rgba(255,255,255,0))`, transform: `rotate(${(i / 22) * 360 + (t - sc.start) * 30}deg)`, transformOrigin: 'left center', opacity: 0.5 * Math.max(0, 1 - (t - sc.start) / 0.9) }} />)}
       {extra}
       {sc.reveal && <AbsoluteFill style={{ background: '#fff', opacity: interpolate(t - sc.start, [0, 0.03, 0.18], [0, 0.75, 0], clamp) }} />}
-      <Stick x={hero.x} y={hero.y} s={0.88} color={hero.color} glyph={sign.glyph} pose={hero.pose} pose2={hero.pose2} k={hero.k} walk={hero.walk} t={t} />
+      <Stick x={hero.x} y={hero.y} s={0.88} color={hero.color} glyph={sign && sign.glyph} pose={hero.pose} pose2={hero.pose2} k={hero.k} walk={hero.walk} t={t} />
       {variant === 'each-sign' && <Chip sign={sign} n={n} t={t} when={sc.start + 0.02} fps={fps} />}
+      {variant === 'horoscope' && <Chip sign={sign} n={n} total={story.scenes.filter((x) => x.scene === 'vignette').length} t={t} when={sc.start + 0.02} fps={fps} />}
+      {variant === 'flags' && sc.flag && <Chip sign={null} pre={sc.flag === 'green' ? 'GREEN FLAG' : 'RED FLAG'} color={sc.flag === 'green' ? GREEN : RED} t={t} when={sc.start + 0.02} fps={fps} />}
+      {variant === 'flags' && sc.flag && <Flag x={40} s={0.7} color={sc.flag === 'green' ? GREEN : RED} t={t} k={pop(t, sc.start + 0.1, fps)} />}
+      {variant === 'month' && story.month && <Chip sign={null} pre={`${story.month.toUpperCase()} BABIES`} t={t} when={sc.start + 0.02} fps={fps} />}
+      {sc.tag && <div style={{ position: 'absolute', left: 0, right: 0, top: 392, textAlign: 'center', transform: `scale(${pop(t, sc.start + 0.2, fps)})` }}><span style={{ fontFamily: MONO, fontSize: 36, letterSpacing: 6, color: '#fff', padding: '10px 24px', borderRadius: 12, background: 'rgba(255,79,200,0.22)', border: `2px solid ${PINK}`, boxShadow: `0 0 24px ${PINK}88` }}>{sc.tag}</span></div>}
       {variant === 'ranking' && sc.rank && <Chip sign={sign} n={null} pre={`Nº${sc.rank}`} t={t} when={sc.start + 0.02} fps={fps} />}
       {variant === 'pov' && <Chip sign={sign} n={null} pre="POV" t={t} when={sc.start + 0.02} fps={fps} />}
     </>
@@ -710,7 +716,110 @@ const Intro12 = ({ sc, v, t, fps }) => {
   );
 };
 
-const SCENES = { vignette: Vignette, intro12: Intro12, podium: PodiumIntro, pov: PovIntro, scan: ScanScene, crowdscan: CrowdScanScene, memory: MemoryScene, labels: LabelsScene, flash: FlashScene, loud: LoudScene, wheel: WheelScene, finale: FinaleScene };
+// ---------- drapeau qui flotte (red / green flag) ----------
+const Flag = ({ x, y = FLOOR, color, t, k = 1, s = 1 }) => {
+  const wave = (i) => Math.sin(t * 6 + i) * 10;
+  return (
+    <svg width={260 * s} height={520 * s} viewBox="0 0 260 520" style={{ position: 'absolute', left: x - 20 * s, top: y - 520 * s, overflow: 'visible', opacity: k, transform: `scale(${0.7 + 0.3 * k})`, transformOrigin: 'bottom left', filter: `drop-shadow(0 0 14px ${color})` }}>
+      <line x1={20} y1={0} x2={20} y2={520} stroke="#efe6ff" strokeWidth={10} strokeLinecap="round" />
+      <path d={`M24 10 C 80 ${-10 + wave(0)}, 150 ${40 + wave(1)}, 230 ${20 + wave(2)} L 230 ${150 + wave(2)} C 150 ${170 + wave(1)}, 80 ${120 + wave(0)}, 24 140 Z`} fill={color} opacity={0.9} />
+    </svg>
+  );
+};
+// ---------- intro horoscope : la vraie lune du jour ----------
+const SkyIntro = ({ sc, t, fps, story }) => {
+  const k = ease((t - sc.start) / 0.5);
+  const phase = story.moon_phase ?? 0.5; // 0 = nouvelle lune, 0.5 = pleine, 1 = nouvelle
+  const lit = Math.cos(phase * 2 * Math.PI); // 1 nouvelle, -1 pleine
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 540 - 190, top: 430, width: 380, height: 380, borderRadius: '50%', background: 'radial-gradient(circle at 40% 35%, #fff, #f0e2ff 55%, #cdb6ff)', boxShadow: `0 0 80px ${VIOLET}, 0 0 160px ${PINK}55`, opacity: k, transform: `scale(${0.8 + 0.2 * k})`, overflow: 'hidden' }}>
+        <div style={{ position: 'absolute', top: 0, height: '100%', width: '100%', left: phase < 0.5 ? `${-100 * (1 - lit) / 2}%` : `${100 * (1 - lit) / 2}%`, borderRadius: '50%', background: '#120726', opacity: 0.92 }} />
+      </div>
+      {Array.from({ length: 30 }).map((_, i) => <div key={i} style={{ position: 'absolute', left: rnd(i + 200) * W, top: 200 + rnd(i + 300) * 800, width: 5, height: 5, borderRadius: '50%', background: '#fff', opacity: (0.3 + 0.7 * Math.abs(Math.sin(t * 2 + i))) * k }} />)}
+      <Stick x={540} s={0.6} color="white" pose="idle" pose2="up" k={ease((t - sc.start - 0.8) / 0.4)} t={t} />
+      <Hud x={70} y={260} label="TODAY" value={story.date || ''} t={t} when={sc.start + 0.15} fps={fps} w={340} />
+      <Hud x={70} y={260} label="SKY" value={story.sky || ''} t={t} when={sc.start + 0.4} fps={fps} w={400} accent align="right" />
+    </>
+  );
+};
+// ---------- machine à sous : faux n°1, « change of mind », vrai n°1 ----------
+const SlotScene = ({ sc, v, t, fps }) => {
+  const real = ORDER.indexOf(sc.sign), fake = ORDER.indexOf(sc.fake);
+  const T1 = at(v, sc, SIGNS[sc.fake].name.toLowerCase(), 1.2), T2 = at(v, sc, SIGNS[sc.sign].name.toLowerCase(), 3.2);
+  const tc = at(v, sc, 'change', 1.9);
+  const p1 = ease((t - sc.start) / Math.max(0.3, T1 - sc.start));
+  let pos = fake - 24 * (1 - p1); // 24 cases défilent avant la cible
+  if (t > tc) {
+    const p2 = ease((t - tc) / Math.max(0.3, T2 - tc));
+    pos = fake + ((real - fake + 36) % 12 + 24) * p2;
+  }
+  const CELL = 230, cx = 540, cy = 700;
+  const stopped = t >= T2 + 0.05;
+  const cells = [];
+  for (let d = -2; d <= 2; d++) {
+    const i = Math.floor(pos) + d;
+    const key = ORDER[((i % 12) + 12) % 12];
+    const y = cy + (i - pos) * CELL;
+    const on = Math.abs(i - pos) < 0.5;
+    cells.push(
+      <div key={i} style={{ position: 'absolute', left: cx - 300, width: 600, top: y - CELL / 2, height: CELL, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 30, opacity: 1 - Math.min(1, Math.abs(i - pos) / 2.2), filter: `blur(${t < T1 - 0.15 || (t > tc && t < T2 - 0.15) ? 3 : 0}px)` }}>
+        <span style={{ fontFamily: SYMBOL, fontSize: 120, color: on && stopped ? PINK2 : '#efe6ff', filter: `drop-shadow(0 0 14px ${on && stopped ? PINK : VIOLET})` }}>{G(SIGNS[key].glyph)}</span>
+        <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 70, color: on && stopped ? PINK2 : '#fff' }}>{SIGNS[key].name}</span>
+      </div>
+    );
+  }
+  const flash = interpolate(t - T2, [0, 0.03, 0.18], [0, 0.75, 0], clamp);
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 100, top: cy - CELL * 1.7, width: 880, height: CELL * 3.4, borderRadius: 40, border: `4px solid ${stopped ? PINK : 'rgba(210,185,255,0.7)'}`, background: 'rgba(40,20,90,0.55)', boxShadow: `0 0 50px ${stopped ? PINK : VIOLET}88`, overflow: 'hidden' }}>
+        <div style={{ position: 'absolute', left: -100, top: -(cy - CELL * 1.7) }}>{cells}</div>
+        <div style={{ position: 'absolute', left: 0, right: 0, top: CELL * 1.2, height: CELL, borderTop: `3px solid ${PINK}88`, borderBottom: `3px solid ${PINK}88` }} />
+      </div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 260, textAlign: 'center', fontFamily: DISPLAY, fontWeight: 900, fontSize: 64, color: PINK2, textShadow: `0 0 20px ${PINK}` }}>Nº1</div>
+      {t >= tc && t < T2 + 0.6 && (
+        <div style={{ position: 'absolute', left: 140, right: 140, top: 1080, transform: `translateY(${(1 - pop(t, tc, fps)) * -60}px)`, opacity: pop(t, tc, fps), borderRadius: 26, background: 'rgba(255,255,255,0.92)', padding: '22px 30px', boxShadow: `0 0 40px ${PINK}` }}>
+          <div style={{ fontFamily: MONO, fontSize: 24, color: '#7a4fd0', letterSpacing: 3 }}>⚠︎ NOTIFICATION</div>
+          <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 46, color: '#2a1260' }}>CHANGE OF MIND</div>
+        </div>
+      )}
+      <AbsoluteFill style={{ background: '#fff', opacity: flash }} />
+    </>
+  );
+};
+// ---------- intro red flag / green flag ----------
+const FlagsIntro = ({ sc, t, fps, sign }) => {
+  const k = pop(t, sc.start + 0.25, fps);
+  return (
+    <>
+      <Flag x={170} color={RED} t={t} k={k} />
+      <Flag x={720} color={GREEN} t={t} k={pop(t, sc.start + 0.55, fps)} />
+      <Stick x={540} s={0.9} color="white" glyph={sign && sign.glyph} pose="idle" pose2="open" k={ease((t - sc.start - 0.3) / 0.3)} t={t} />
+      <Chip sign={sign} n={null} t={t} when={sc.start + 0.05} fps={fps} />
+      <FootLabel x={540} text={sign ? sign.name : ''} />
+    </>
+  );
+};
+// ---------- intro mois de naissance : page de calendrier ----------
+const MonthIntro = ({ sc, t, fps, story }) => {
+  const k = pop(t, sc.start + 0.15, fps);
+  const m = (story.month || 'march').toUpperCase();
+  const day = story.day || 14;
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 560, top: 470, width: 420, height: 470, borderRadius: 26, border: '3px solid rgba(220,190,255,0.85)', background: 'rgba(90,55,180,0.3)', boxShadow: `0 0 40px ${VIOLET}88`, transform: `scale(${k}) rotate(4deg)`, overflow: 'hidden' }}>
+        <div style={{ background: `linear-gradient(135deg, ${PINK}, #c25bff)`, padding: '18px 0', textAlign: 'center', fontFamily: DISPLAY, fontWeight: 900, fontSize: 52, color: '#fff' }}>{m}</div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 10, padding: 22 }}>
+          {Array.from({ length: 31 }).map((_, i) => <div key={i} style={{ height: 40, borderRadius: 8, fontFamily: MONO, fontSize: 20, display: 'flex', alignItems: 'center', justifyContent: 'center', color: i + 1 === day ? '#fff' : 'rgba(230,210,255,0.7)', background: i + 1 === day && t > sc.start + 0.8 ? PINK : 'transparent', boxShadow: i + 1 === day && t > sc.start + 0.8 ? `0 0 16px ${PINK}` : 'none' }}>{i + 1}</div>)}
+        </div>
+      </div>
+      <Stick x={320} s={0.88} color="white" pose="idle" pose2="point" k={ease((t - sc.start - 0.5) / 0.3)} t={t} />
+      <FootLabel x={320} text={`${m} BABY`} />
+    </>
+  );
+};
+
+const SCENES = { vignette: Vignette, intro12: Intro12, podium: PodiumIntro, pov: PovIntro, sky: SkyIntro, slot: SlotScene, flags: FlagsIntro, month: MonthIntro, scan: ScanScene, crowdscan: CrowdScanScene, memory: MemoryScene, labels: LabelsScene, flash: FlashScene, loud: LoudScene, wheel: WheelScene, finale: FinaleScene };
 
 // bruitages déclenchés par scène (moment = mot prononcé)
 const sfxFor = (sc, v) => {
@@ -736,7 +845,15 @@ const sfxFor = (sc, v) => {
     door: [S('tick', b0, 0.3), S('whoosh', b1, 0.35), S('boom', b1 + 0.7, 0.35)],
   };
   switch (sc.scene) {
-    case 'vignette': return [S('pop', sc.start + 0.02, 0.25), ...(sc.reveal ? [S('shimmer', sc.start, 0.45), S('boom', sc.start + 0.02, 0.4)] : []), ...(PROP_SFX[sc.prop] || [])];
+    case 'vignette': return [S(sc.flag ? 'clack' : 'pop', sc.start + 0.02, sc.flag ? 0.4 : 0.25), ...(sc.reveal ? [S('shimmer', sc.start, 0.45), S('boom', sc.start + 0.02, 0.4)] : []), ...(PROP_SFX[sc.prop] || [])];
+    case 'sky': return [S('scan', sc.start + 0.1, 0.3), S('shimmer', sc.start + 0.2, 0.3), S('pop', sc.start + 0.4, 0.25)];
+    case 'slot': {
+      const T1 = A(SIGNS[sc.fake].name.toLowerCase(), 1.2), T2 = A(SIGNS[sc.sign].name.toLowerCase(), 3.2), tc = A('change', 1.9);
+      const spins = (a, b) => Array.from({ length: Math.max(1, Math.ceil((b - a) / 1.1)) }).map((_, i) => S('spin', a + i * 1.1, 0.35));
+      return [...spins(sc.start, T1 - 0.1), S('ding', T1, 0.35), S('msg', tc, 0.45), ...spins(tc + 0.1, T2 - 0.1), S('shimmer', T2 - 0.05, 0.45), S('boom', T2, 0.5)];
+    }
+    case 'flags': return [S('whoosh', sc.start + 0.2, 0.3), S('clack', sc.start + 0.25, 0.4), S('clack', sc.start + 0.55, 0.4)];
+    case 'month': return [S('pop', sc.start + 0.15, 0.3), S('ding', sc.start + 0.8, 0.35)];
     case 'podium': return [0, 1, 2].map((i) => S('boom', sc.start + 0.15 + i * 0.25, 0.3)).concat([S('scan', sc.start + 0.2, 0.2)]);
     case 'pov': return [S('pop', sc.start + 0.3, 0.3), S('pulse', A((sc.beats || [])[0], 0.9), 0.45), S('ding', A((sc.beats || [])[0], 0.9) + 0.05, 0.25)];
     case 'intro12': return [...ORDER.map((_, i) => S('tick', sc.start + 0.1 + i * ((A('hurt', 1.4) - sc.start - 0.1) / 12), 0.25)), S('boom', A('hurt', 1.4), 0.45), S('clack', A('hurt', 1.4) + 0.15, 0.4)];

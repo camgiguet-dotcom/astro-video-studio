@@ -19,7 +19,7 @@ rm -f "$DIR"/fr-* "$DIR"/test-* 2>/dev/null
 {
   echo "TikTok à la main — $(date +%d/%m/%Y)"
   echo "Pour chaque vidéo : importer, ajouter un son tendance (volume 5-10 %), cocher « Contenu généré par IA », coller la description."
-  for f in "$DIR"/horoscope-*.txt "$DIR"/portrait-*.txt "$DIR"/each-sign-*.txt "$DIR"/top3-*.txt "$DIR"/pov-*.txt "$DIR"/ranking-*.txt "$DIR"/about-*.txt "$DIR"/tarot-*.txt; do
+  for f in "$DIR"/horoscope-*.txt "$DIR"/portrait-*.txt "$DIR"/each-sign-*.txt "$DIR"/top3-*.txt "$DIR"/pov-*.txt "$DIR"/mystery-*.txt "$DIR"/flags-*.txt "$DIR"/month-*.txt "$DIR"/ranking-*.txt "$DIR"/about-*.txt "$DIR"/tarot-*.txt; do
     [ -f "$f" ] || continue
     echo; echo "=== $(basename "${f%.txt}").mp4 ==="; cat "$f"; echo
   done

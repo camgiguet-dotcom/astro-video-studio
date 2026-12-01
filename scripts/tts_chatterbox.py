@@ -45,7 +45,7 @@ for i, sc in enumerate(story['scenes']):
         for w in s.words:
             raw = w.word.strip()
             txt = raw.strip('.,!?…"\'')
-            if txt:
+            if txt and not (words and words[-1]['scene'] == sc['id'] and t + w.start < words[-1]['start']):  # jamais de retour en arrière
                 words.append({'w': txt, 'start': round(t + w.start, 3), 'end': round(t + w.end, 3), 'scene': sc['id'],
                               'p': bool(raw) and raw.rstrip('"\'')[-1:] in '.!?…,'})
     start = t

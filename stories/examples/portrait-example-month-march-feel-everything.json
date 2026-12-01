@@ -1,0 +1,121 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "month",
+ "month": "march",
+ "day": 14,
+ "title": "March babies feel everything",
+ "caption": "March babies, is this you? 🌙 Comment your birthday",
+ "hashtags": [
+  "#march",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "March babies feel everything, and show almost nothing.",
+   "accent": [
+    "march",
+    "nothing"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v1",
+   "prop": "rain",
+   "text": "They cry at movies, then blame allergies.",
+   "accent": [
+    "cry",
+    "allergies"
+   ],
+   "beats": [
+    "cry",
+    "allergies"
+   ],
+   "say": [
+    "allergies, sure"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v2",
+   "prop": "playlist",
+   "text": "They have a song for every single mood.",
+   "accent": [
+    "song"
+   ],
+   "beats": [
+    "song",
+    "mood"
+   ],
+   "say": [
+    "crying in the car",
+    "fake happy",
+    "late night feels",
+    "main character"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "labels",
+   "text": "People call them dreamy, dramatic, distant.",
+   "accent": [
+    "dreamy",
+    "dramatic",
+    "distant"
+   ],
+   "labels": [
+    "dreamy",
+    "dramatic",
+    "distant"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v5",
+   "prop": "heart",
+   "text": "They just love harder than they'll ever admit.",
+   "accent": [
+    "harder"
+   ],
+   "beats": [
+    "love",
+    "admit"
+   ],
+   "say": [
+    "LOVE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "March babies, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "MARCH 14"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if this was you.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ]
+}

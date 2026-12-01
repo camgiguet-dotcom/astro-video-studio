@@ -1,6 +1,6 @@
 # Guide des histoires — format PORTRAIT (néon, style MindLoop) — depuis le 2026-12-01
 
-Planning : **4 vidéos par jour, une de chaque variante** (portrait, each-sign, ranking, pov). Anglais uniquement.
+Planning (validé 2026-12-01) : **6 vidéos par jour** = l'horoscope du jour + 5 concepts tirés par `python3 scripts/pick_concepts.py` parmi 7 : portrait, each-sign, top3, pov, mystery, flags, month. Anglais uniquement. Plus de tarot, d'about ni de compatibilité de couple.
 Modèles à imiter EXACTEMENT (forme JSON) : `stories/examples/portrait-*.json`.
 Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les règles ci-dessous.
 
@@ -14,7 +14,7 @@ Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les r
 
 ## Champs communs
 ```
-{ "format": "portrait", "variant": "portrait|each-sign|ranking|pov", "sign": "<signe>" (portrait et pov),
+{ "format": "portrait", "variant": "portrait|each-sign|ranking|pov|horoscope|flags|month", "sign": "<signe>" (portrait et pov),
   "gap": 0.2, "tight": true, "title": "…", "caption": "… (1 ligne + 1 emoji max)", "hashtags": ["#…" x4],
   "scenes": [ { "id", "scene", "text", "accent": [mots en rose], … } ] }
 ```
@@ -35,6 +35,10 @@ Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les r
 | `intro12` | accroche each-sign : les 12 symboles + cœur brisé | le texte contient « hurt » ou mettre le mot fort en accent |
 | `podium` | accroche ranking : 3 podiums « ? » | — |
 | `pov` | accroche pov : « YOU » + le signe + cœur | `beats` [mot] (le cœur apparaît sur ce mot) |
+| `sky` | accroche horoscope : la vraie lune du jour + date + événement | rien dans la scène ; à la racine : `date` (« WED · DEC 2 »), `sky` (« MOON → LIBRA », ≤ 16 car.), `moon_phase` (= degrés de sky.py / 360) |
+| `slot` | machine à sous du n°1 : faux signe, « CHANGE OF MIND », vrai signe | `sign` (vrai), `fake` ; texte : « And number one is <Fake>? Wait. Change of mind. It's <Sign>. » (fake AVANT sign, dire « change ») |
+| `flags` | accroche red/green flag : drapeau rouge + drapeau vert + le signe | — |
+| `month` | accroche mois de naissance : page de calendrier | à la racine : `month` (anglais minuscule), `day` (jour surligné) |
 | `wheel` | roue du zodiaque + bulle qui se tape | le texte DOIT dire « comment » ; `bubble` (≤ 20 caractères) |
 | `finale` | foule, clic FOLLOW, faisceau + constellation | le texte DOIT dire « follow » ; finir sur « one » si possible |
 
@@ -68,6 +72,15 @@ Varie les props : jamais deux fois le même dans une vidéo (sauf each-sign où 
    podium (« These three signs … ») → 3 vignettes avec `rank` 3, 2, 1 et `sign` (« Number three, Capricorn. … »), la n°1 avec `"reveal": true` et commençant par « And number one, » → wheel (« Is your sign on the list? Comment below. ») → finale
 4. **pov** (un signe, ~15-25 s) — fichier `pov-<sign>-<slug>.json`, `"sign"` au niveau racine
    pov (« POV, you're dating a Leo. ») → 3 ou 4 vignettes à la 2e personne (« Every photo you take, they need to see it first. ») → wheel (« Leos, comment if this is you. ») → finale
+
+5. **horoscope** (~25 s, TOUS LES JOURS) — fichier `horoscope-<AAAA-MM-JJ>.json`, `"variant": "horoscope"`
+   Lancer `python3 scripts/sky.py $(date -u +%F)` et n'utiliser QUE ces vrais événements. sky → 6 vignettes (aries→virgo si jour pair, libra→pisces si impair), chacune avec `sign`, `prop`, `beats`, et `tag` = la prédiction en 2-3 mots (≤ 18 car., ex. « A REPLY IS COMING ») → wheel (« Libra to Pisces, you're tomorrow. Comment your sign. ») → finale.
+6. **mystery** (classement mystère machine à sous, ~22 s) — fichier `mystery-<nnn>-<slug>.json` (nnn = plus grand numéro existant + 1), `"variant": "ranking"`
+   podium → vignettes rank 3 et 2 → scène `slot` (le n°1 : `sign` + `fake`) → une vignette `rank` 1 qui explique (sans `reveal`) → wheel → finale. Signes : `python3 scripts/pick_signs.py 1` (rank3, rank2, rank1 et fake).
+7. **flags** (red flag / green flag d'un signe, ~20 s) — fichier `flags-<sign>-<slug>.json`, `"variant": "flags"`, `"sign"` à la racine
+   flags (« Dating a <Sign>. Red flags and green flags. ») → 4 vignettes qui alternent `"flag": "red"` / `"green"`, texte commençant par « Red flag. » / « Green flag. » → wheel (« <Sign>s, comment your best green flag. ») → finale. Red flags taquins, jamais méchants.
+8. **month** (mois de naissance, ~20 s) — fichier `month-<month>-<slug>.json`, `"variant": "month"`, `"month"` + `"day"` à la racine, AUCUN signe
+   month (accroche-contradiction « <Month> babies … ») → 2 ou 3 vignettes → labels → flash → 1 vignette → wheel (« <Month> babies, comment your birthday. », bubble = « <MONTH> <jour> ») → finale. Changer de mois à chaque fois (jamais un mois déjà fait).
 
 ## Choix des signes et des thèmes
 - portrait et pov : `python3 scripts/pick_signs.py 1` → prendre le signe `rank1` pour portrait et `rank3` pour pov (jamais le même signe 2 jours de suite).
