@@ -2,7 +2,7 @@
 // scène violette à projecteur, bonhommes bâtons néon, UN mot géant à la fois, une mini-scène littérale par phrase,
 // HUD en police mono, transitions en traînée, AUCUNE musique : uniquement des bruitages calés sur l'image.
 import React from 'react';
-import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate } from 'remotion';
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate as rawInterpolate } from 'remotion';
 import { SIGNS, ORDER, G, SYMBOL } from './zodiac.js';
 import { BgMusic } from './music.jsx';
 
@@ -12,6 +12,12 @@ const W = 1080, H = 1920;
 const FLOOR = 1240;          // ligne des pieds
 const CAP_Y = 1405;          // centre du mot géant
 const PINK = '#ff4fc8', PINK2 = '#ff9de6', VIOLET = '#b77dff', LAV = '#9d8ad8', RED = '#ff3d6e', GREEN = '#4dffa6';
+// interpolate qui ne plante jamais : si deux repères arrivent en même temps ou à l'envers (mot absent, voix rapide), on les remet dans l'ordre
+const interpolate = (x, input, output, opts) => {
+  const r = [];
+  input.forEach((n, i) => { const val = Number.isFinite(n) ? n : 0; r.push(i && val <= r[i - 1] ? r[i - 1] + 0.1 : val); });
+  return rawInterpolate(Number.isFinite(x) ? x : 0, r, output, opts);
+};
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 // bruitages baissés le 2026-12-01 (Camille : ils couvraient la voix) ; ×0,6 en plus pendant les 2,5 premières secondes
 const SFX_GAIN = 0.6;
@@ -23,10 +29,15 @@ const norm = (s) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
 const wordsOf = (v, id) => v.words.filter((w) => w.scene === id);
 // moment où un mot est prononcé dans une scène (n-ième occurrence), sinon début de scène + fb
 const at = (v, sc, word, fb = 0, nth = 0) => {
-  if (!word) return sc.start + fb;
+  // repère de secours : jamais après la fin de la scène
+  const backup = Math.max(sc.start, Math.min(sc.start + fb, sc.end - 0.4));
+  if (!word) return backup;
   const ws = wordsOf(v, sc.id).filter((w) => norm(w.w) === norm(word));
-  return ws[nth] ? ws[nth].start : sc.start + fb;
+  return ws[nth] ? ws[nth].start : backup;
 };
+// deux repères qui se suivent : le 2e toujours au moins 0,4 s après le 1er
+const after = (first, second) => Math.max(second, first + 0.4);
+const lastWord = (v, sc) => { const ws = wordsOf(v, sc.id); return ws.length ? ws[ws.length - 1].start : Math.max(sc.start, sc.end - 0.6); };
 const pop = (t, when, fps, cfg = { damping: 12, stiffness: 240 }) => (t < when ? 0 : spring({ frame: Math.round((t - when) * fps), fps, config: cfg }));
 const isAccent = (story, sid, w) => {
   const sc = story.scenes.find((s) => s.id === sid);
@@ -134,7 +145,7 @@ const Caption = ({ v: v0, story, t }) => {
   for (let i = 0; i < v.words.length; i++) {
     if (v.words[i].start <= t || i === 0) cur = i; else break;
   }
-  if (cur == null) return null;
+  if (cur == null || !v.words[cur]) return null;
   const w = v.words[cur];
   const startT = cur === 0 ? 0 : w.start;
   const k = interpolate(t - startT, [0, 0.09], [0, 1], clamp);
@@ -264,7 +275,7 @@ const FlashScene = ({ sc, v, t, fps, sign }) => {
   );
 };
 const LoudScene = ({ sc, v, t, fps, sign }) => {
-  const tl = at(v, sc, 'louder', 1.8), te = at(v, sc, 'everything', 0.6);
+  const te0 = at(v, sc, 'everything', 0.2), tl = after(sc.start, at(v, sc, 'louder', 1.8)), te = Math.min(te0, tl - 0.3);
   const level = Math.floor(interpolate(t, [te, tl + 0.1], [1, 10], clamp));
   return (
     <>
@@ -324,7 +335,7 @@ const CONST = {
 };
 const FinaleScene = ({ sc, v, t, fps, sign, signKey }) => {
   const ws = wordsOf(v, sc.id);
-  const tf = at(v, sc, 'follow', 1.1), to = ws.some((w) => norm(w.w) === 'one') ? at(v, sc, 'one') : ws[ws.length - 1].start;
+  const tf = at(v, sc, 'follow', 1.1), to = ws.some((w) => norm(w.w) === 'one') ? at(v, sc, 'one') : lastWord(v, sc);
   const z = interpolate(t, [sc.start, sc.end], [1, 0.82], clamp);
   const crowdN = Math.floor(interpolate(t, [sc.start, to], [6, 60], clamp));
   const clicked = t >= tf + 0.25;
@@ -414,7 +425,7 @@ const Plane = ({ x, y, s = 1 }) => (
 const Vignette = ({ sc, v, t, fps, sign, story }) => {
   const n = story.scenes.filter((s) => s.scene === 'vignette').findIndex((s) => s.id === sc.id) + 1;
   const [w0, w1] = sc.beats || [];
-  const b0 = at(v, sc, w0, 0.6), b1 = at(v, sc, w1, 1.6);
+  const b0 = at(v, sc, w0, 0.6), b1 = after(b0, at(v, sc, w1, 1.6));
   const k0 = ease((t - b0) / 0.3), k1 = ease((t - b1) / 0.3);
   const hot = t >= b1;
   const say = (i, d) => (sc.say && sc.say[i]) || d;
@@ -830,7 +841,7 @@ const sfxFor = (sc, v) => {
   const A = (w, fb, nth) => at(v, sc, w, fb, nth);
   const S = (name, time, vol = 0.35) => ({ name, time, vol });
   const [w0, w1] = sc.beats || [];
-  const b0 = A(w0, 0.6), b1 = A(w1, 1.6);
+  const b0 = A(w0, 0.6), b1 = after(b0, A(w1, 1.6));
   const PROP_SFX = {
     fire: [S('pulse', b0, 0.5), S('whoosh', b1, 0.4)],
     mute: [S('pop', b0, 0.35), S('boom', b1, 0.5)],
@@ -868,7 +879,7 @@ const sfxFor = (sc, v) => {
     case 'flash': return [S('shimmer', A('not', 0.4) - 0.05, 0.45), S('boom', A('not', 0.4), 0.5)];
     case 'loud': return [S('pulse', A('everything', 0.6), 0.45), S('pulse', A('everything', 0.6) + 0.7, 0.45), S('boom', A('louder', 1.8), 0.45)];
     case 'wheel': return [S('whoosh', sc.start, 0.3), S('pop', A('comment', 0.6), 0.3), ...Array.from({ length: 8 }).map((_, i) => S('tick', A('comment', 0.6) + 0.1 + i * 0.06, 0.25))];
-    case 'finale': return [S('crowd', sc.start, 0.2), S('click', A('follow', 1.1) + 0.25, 0.6), S('pop', A('follow', 1.1) + 0.27, 0.3), S('shimmer', (wordsOf(v, sc.id).some((w) => norm(w.w) === 'one') ? A('one') : wordsOf(v, sc.id).slice(-1)[0].start) - 0.1, 0.45)];
+    case 'finale': return [S('crowd', sc.start, 0.2), S('click', A('follow', 1.1) + 0.25, 0.6), S('pop', A('follow', 1.1) + 0.27, 0.3), S('shimmer', (wordsOf(v, sc.id).some((w) => norm(w.w) === 'one') ? A('one') : lastWord(v, sc)) - 0.1, 0.45)];
     default: return [];
   }
 };

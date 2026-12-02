@@ -5,6 +5,10 @@ import datetime as dt, random, sys
 
 POOL = ['portrait', 'each-sign', 'top3', 'pov', 'mystery', 'flags', 'month']
 day = sys.argv[1] if len(sys.argv) > 1 else dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d')
+import os
+if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'stories', 'written', day + '.txt')):
+    print(f'{day} : ALL DONE, the stories of today are already written. Write nothing and stop.')
+    raise SystemExit(0)
 rng = random.Random(day)
 picked = rng.sample(POOL, 5)
 import os

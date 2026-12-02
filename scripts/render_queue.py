@@ -154,8 +154,8 @@ os.makedirs('out/videos', exist_ok=True); os.makedirs('out/props', exist_ok=True
 files = sorted(glob.glob('stories/queue/*.json'))
 if not files:
     print('Aucune histoire en attente.'); sys.exit(0)
-made = []
-for f in files:
+def make(f):
+    """Fabrique une vidéo de A à Z."""
     name = re.sub(r'[^a-z0-9-]', '-', os.path.splitext(os.path.basename(f))[0].lower())
     story = json.load(open(f))
     check(story, name)
@@ -187,5 +187,25 @@ for f in files:
     with open(f'out/videos/{name}.txt', 'w') as o:
         o.write(story.get('caption', ' '.join(story.get('title', ['The Zodiac Report'])).title()) + '\n\n' + ' '.join(story.get('hashtags', ['#astrology', '#zodiac', '#zodiacsigns', '#horoscope'])) + '\n')
     shutil.move(f, f'stories/done/{os.path.basename(f)}')
-    made.append(name)
+    return name
+
+
+# une vidéo ratée ne doit JAMAIS empêcher les autres : 2 essais chacune, puis on passe à la suivante
+made, failed = [], []
+for f in files:
+    base = re.sub(r'[^a-z0-9-]', '-', os.path.splitext(os.path.basename(f))[0].lower())
+    for attempt in (1, 2):
+        try:
+            made.append(make(f))
+            break
+        except (Exception, SystemExit) as e:
+            print(f'ÉCHEC {base} (essai {attempt}/2) : {e}', flush=True)
+            for ext in ('mp4', 'jpg', 'txt'):  # pas de vidéo à moitié faite dans la Release
+                if os.path.exists(f'out/videos/{base}.{ext}'):
+                    os.remove(f'out/videos/{base}.{ext}')
+    else:
+        failed.append(base)  # reste dans la file : la relance de secours réessaiera
 print('FAIT:', ', '.join(made))
+if failed:
+    print('RATÉ:', ', '.join(failed))
+    open('out/failed.txt', 'w').write('\n'.join(failed) + '\n')

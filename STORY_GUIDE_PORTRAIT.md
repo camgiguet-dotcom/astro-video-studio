@@ -31,7 +31,7 @@ Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les r
 | `memory` | carnet qui se remplit, SAVED | mots « smile » et « every » si possible |
 | `labels` | étiquettes collées : « People call them A, B, C. » | `labels` [A, B, C] |
 | `flash` | « They're not. » (flash + saut) | le texte doit contenir « not » |
-| `loud` | ondes + jauge x10 | mots « everything » et « louder » si possible |
+| `loud` | ondes + jauge x10 | conseillé : dire « everything » puis « louder » (sans eux, les repères sont automatiques) |
 | `intro12` | accroche each-sign : les 12 symboles + cœur brisé | le texte contient « hurt » ou mettre le mot fort en accent |
 | `podium` | accroche ranking : 3 podiums « ? » | — |
 | `pov` | accroche pov : « YOU » + le signe + cœur | `beats` [mot] (le cœur apparaît sur ce mot) |
