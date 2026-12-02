@@ -1,0 +1,23 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "sign": "leo",
+ "speed": 1.05,
+ "gap": 0.2,
+ "tight": true,
+ "title": "Leos aren't loud for attention. They're loud to feel safe.",
+ "caption": "Leos aren't loud for attention. They're loud to feel safe. 🦁",
+ "scenes": [
+  {"id": "s1", "scene": "scan", "text": "Leos aren't loud for attention. They're loud to feel safe.", "accent": ["Leos", "safe"], "hud": ["PROFILE", "???"]},
+  {"id": "s2", "scene": "crowdscan", "text": "They walk into a party and check who looks lonely first.", "accent": ["lonely"], "hud": ["SCANNING", "ONE SAD FACE"]},
+  {"id": "s3", "scene": "vignette", "prop": "phone", "text": "They text you at midnight, just to ask if you're okay.", "accent": ["midnight", "okay"], "beats": ["text", "okay"], "say": ["you okay?", "yeah, fine.", "LEO"]},
+  {"id": "s4", "scene": "vignette", "prop": "fine", "text": "They say I'm fine, but one kind word cracks them open.", "accent": ["fine", "cracks"], "beats": ["fine", "cracks"], "say": ["I'M FINE :)"]},
+  {"id": "s5", "scene": "vignette", "prop": "heart", "text": "They love so big that the whole room can feel it.", "accent": ["love", "big"], "beats": ["love", "big"], "say": ["LOVE"]},
+  {"id": "s6", "scene": "labels", "text": "People call them bossy, dramatic, vain.", "accent": ["bossy", "dramatic", "vain"], "labels": ["bossy", "dramatic", "vain"]},
+  {"id": "s7", "scene": "flash", "text": "They're not.", "accent": ["not"]},
+  {"id": "s8", "scene": "loud", "text": "They just love louder, because quiet love once went unseen.", "accent": ["louder", "unseen"], "hud": ["LOVE", "x10"]},
+  {"id": "s9", "scene": "wheel", "text": "Leo, comment your birthday.", "accent": ["Leo", "birthday"], "bubble": "LEO BIRTHDAY"},
+  {"id": "s10", "scene": "finale", "text": "And if this was you, follow. You're not the only one.", "accent": ["follow", "one"]}
+ ],
+ "hashtags": ["#leo", "#zodiacsigns", "#astrology", "#psychologytiktok"]
+}
