@@ -1,0 +1,260 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "each-sign",
+ "title": "What each sign does when they have a crush",
+ "caption": "What each sign does when they have a crush 💘 Which one are you?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Here's what each sign does when they have a crush.",
+   "accent": [
+    "crush"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s1",
+   "prop": "fire",
+   "text": "Aries confesses everything in five loud minutes.",
+   "accent": [
+    "aries",
+    "confesses"
+   ],
+   "beats": [
+    "confesses",
+    "minutes"
+   ],
+   "sign": "aries"
+  },
+  {
+   "scene": "vignette",
+   "id": "s2",
+   "prop": "heart",
+   "text": "Taurus cooks you dinner and calls it nothing.",
+   "accent": [
+    "taurus",
+    "cooks"
+   ],
+   "beats": [
+    "cooks",
+    "nothing"
+   ],
+   "say": [
+    "DINNER"
+   ],
+   "sign": "taurus"
+  },
+  {
+   "scene": "vignette",
+   "id": "s3",
+   "prop": "phone",
+   "text": "Gemini sends you memes to avoid saying it.",
+   "accent": [
+    "gemini",
+    "memes"
+   ],
+   "beats": [
+    "memes",
+    "saying"
+   ],
+   "say": [
+    "lol look",
+    "haha",
+    "MESSAGES"
+   ],
+   "sign": "gemini"
+  },
+  {
+   "scene": "vignette",
+   "id": "s4",
+   "prop": "list",
+   "text": "Cancer remembers your coffee order after one date.",
+   "accent": [
+    "cancer",
+    "remembers"
+   ],
+   "beats": [
+    "remembers",
+    "order"
+   ],
+   "say": [
+    "THINGS THEY KNOW"
+   ],
+   "sign": "cancer"
+  },
+  {
+   "scene": "vignette",
+   "id": "s5",
+   "prop": "door",
+   "text": "Leo plans a grand gesture, then panics halfway.",
+   "accent": [
+    "leo",
+    "gesture"
+   ],
+   "beats": [
+    "gesture",
+    "panics"
+   ],
+   "say": [
+    "COURAGE",
+    "GONE",
+    "HERE"
+   ],
+   "sign": "leo"
+  },
+  {
+   "scene": "vignette",
+   "id": "s6",
+   "prop": "eye",
+   "text": "Virgo studies you quietly for three weeks.",
+   "accent": [
+    "virgo",
+    "studies"
+   ],
+   "beats": [
+    "studies",
+    "weeks"
+   ],
+   "say": [
+    "STUDYING"
+   ],
+   "sign": "virgo"
+  },
+  {
+   "scene": "vignette",
+   "id": "s7",
+   "prop": "balance",
+   "text": "Libra asks five friends for advice, then waits.",
+   "accent": [
+    "libra",
+    "friends"
+   ],
+   "beats": [
+    "friends",
+    "waits"
+   ],
+   "sign": "libra"
+  },
+  {
+   "scene": "vignette",
+   "id": "s8",
+   "prop": "mute",
+   "text": "Scorpio goes silent and pretends not to care.",
+   "accent": [
+    "scorpio",
+    "silent"
+   ],
+   "beats": [
+    "silent",
+    "care"
+   ],
+   "say": [
+    "PRETENDING"
+   ],
+   "sign": "scorpio"
+  },
+  {
+   "scene": "vignette",
+   "id": "s9",
+   "prop": "trip",
+   "text": "Sagittarius invites you on a trip next week.",
+   "accent": [
+    "sagittarius",
+    "invites"
+   ],
+   "beats": [
+    "invites",
+    "trip"
+   ],
+   "say": [
+    "FOR TWO?"
+   ],
+   "sign": "sagittarius"
+  },
+  {
+   "scene": "vignette",
+   "id": "s10",
+   "prop": "work",
+   "text": "Capricorn schedules you into their busy week.",
+   "accent": [
+    "capricorn",
+    "schedules"
+   ],
+   "beats": [
+    "schedules",
+    "busy"
+   ],
+   "say": [
+    "PRIORITY"
+   ],
+   "sign": "capricorn"
+  },
+  {
+   "scene": "vignette",
+   "id": "s11",
+   "prop": "night",
+   "text": "Aquarius talks about aliens until sunrise.",
+   "accent": [
+    "aquarius",
+    "aliens"
+   ],
+   "beats": [
+    "aliens",
+    "sunrise"
+   ],
+   "say": [
+    "are aliens real?"
+   ],
+   "sign": "aquarius"
+  },
+  {
+   "scene": "vignette",
+   "id": "s12",
+   "prop": "playlist",
+   "text": "Pisces makes you a playlist with hidden messages.",
+   "accent": [
+    "pisces",
+    "playlist"
+   ],
+   "beats": [
+    "playlist",
+    "hidden"
+   ],
+   "say": [
+    "Fade Into You",
+    "Dreams",
+    "Just Like Heaven"
+   ],
+   "sign": "pisces"
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Who's the most obvious? Comment your sign.",
+   "accent": [
+    "obvious",
+    "sign"
+   ],
+   "bubble": "TAURUS. BUSTED."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow to catch part two.",
+   "accent": [
+    "follow",
+    "two"
+   ]
+  }
+ ]
+}

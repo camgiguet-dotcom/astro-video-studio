@@ -1,0 +1,132 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "libra",
+ "title": "POV: you're dating a Libra",
+ "caption": "POV: you're dating a Libra ♎ Tag your Libra",
+ "hashtags": [
+  "#libra",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Libra.",
+   "accent": [
+    "libra"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v1",
+   "prop": "list",
+   "text": "Every restaurant choice takes them forty long minutes, and three menus.",
+   "accent": [
+    "restaurant",
+    "forty"
+   ],
+   "beats": [
+    "restaurant",
+    "forty"
+   ],
+   "say": [
+    "WHERE TO EAT?"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v2",
+   "prop": "door",
+   "text": "Their outfit changes four times before you can finally leave the house.",
+   "accent": [
+    "outfit",
+    "leave"
+   ],
+   "beats": [
+    "outfit",
+    "leave"
+   ],
+   "say": [
+    "OUTFIT",
+    "DONE",
+    "NOT DONE"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v3",
+   "prop": "fine",
+   "text": "They hate arguing, so they smile and say sure, every single time, even when it's not.",
+   "accent": [
+    "arguing",
+    "sure"
+   ],
+   "beats": [
+    "arguing",
+    "sure"
+   ],
+   "say": [
+    "SURE :)"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v4",
+   "prop": "heart",
+   "text": "But on your worst day, they show up with snacks and a blanket.",
+   "accent": [
+    "worst",
+    "snacks"
+   ],
+   "beats": [
+    "worst",
+    "snacks"
+   ],
+   "say": [
+    "SNACKS"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "v5",
+   "prop": "balance",
+   "text": "They keep the peace for everyone, even when it quietly costs them.",
+   "accent": [
+    "peace",
+    "costs"
+   ],
+   "beats": [
+    "peace",
+    "costs"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Libras, comment if this is you.",
+   "accent": [
+    "libras",
+    "comment"
+   ],
+   "bubble": "LIBRA FOREVER"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a patient Libra.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}

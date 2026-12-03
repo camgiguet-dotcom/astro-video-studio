@@ -1,0 +1,111 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "ranking",
+ "title": "The 3 signs who say they don't care, but care",
+ "caption": "The 3 signs who say they don't care 😶 Is yours #1?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "These three signs say they don't care. They care so much.",
+   "accent": [
+    "care"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "r3",
+   "prop": "phone",
+   "text": "Number three, Cancer. They text whatever, then check your profile twice. Then once more.",
+   "accent": [
+    "cancer",
+    "whatever"
+   ],
+   "beats": [
+    "whatever",
+    "profile"
+   ],
+   "say": [
+    "whatever.",
+    "you ok?",
+    "MESSAGES"
+   ],
+   "rank": 3,
+   "sign": "cancer"
+  },
+  {
+   "scene": "vignette",
+   "id": "r2",
+   "prop": "fire",
+   "text": "Number two, Aries. They shrug loudly, then fight anyone who upsets you. Nobody knows.",
+   "accent": [
+    "aries",
+    "shrug"
+   ],
+   "beats": [
+    "shrug",
+    "fight"
+   ],
+   "rank": 2,
+   "sign": "aries"
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "capricorn",
+   "fake": "virgo",
+   "text": "And number one is Virgo? Wait. Change of mind. It's Capricorn.",
+   "accent": [
+    "change",
+    "capricorn"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "r1b",
+   "prop": "fine",
+   "text": "They say no big deal, then quietly fix your whole problem. At two a.m.",
+   "accent": [
+    "deal",
+    "fix"
+   ],
+   "beats": [
+    "deal",
+    "fix"
+   ],
+   "say": [
+    "NO BIG DEAL :)"
+   ],
+   "rank": 1,
+   "sign": "capricorn"
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did we catch your sign? Comment below.",
+   "accent": [
+    "sign",
+    "comment"
+   ],
+   "bubble": "CANCER. CAUGHT."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for the signs who hide it best.",
+   "accent": [
+    "follow",
+    "best"
+   ]
+  }
+ ]
+}

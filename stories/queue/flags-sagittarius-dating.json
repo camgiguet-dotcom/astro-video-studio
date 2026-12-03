@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "flags",
+ "sign": "sagittarius",
+ "title": "Dating a Sagittarius: red flags and green flags",
+ "caption": "Dating a Sagittarius 🏹 Red flags and green flags",
+ "hashtags": [
+  "#sagittarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "flags",
+   "text": "Dating a Sagittarius. Red flags and green flags.",
+   "accent": [
+    "sagittarius"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "f1",
+   "prop": "trip",
+   "text": "Red flag. They book a flight to Lisbon before they even ask your plans.",
+   "accent": [
+    "red",
+    "flight"
+   ],
+   "beats": [
+    "flight",
+    "plans"
+   ],
+   "say": [
+    "GATE 7"
+   ],
+   "flag": "red"
+  },
+  {
+   "scene": "vignette",
+   "id": "f2",
+   "prop": "eye",
+   "text": "Green flag. They tell you the honest truth, even when it stings a little, and then hug you.",
+   "accent": [
+    "green",
+    "honest"
+   ],
+   "beats": [
+    "honest",
+    "stings"
+   ],
+   "say": [
+    "HONEST"
+   ],
+   "flag": "green"
+  },
+  {
+   "scene": "vignette",
+   "id": "f3",
+   "prop": "phone",
+   "text": "Red flag. They promise to call you back tonight, then forget for two weeks.",
+   "accent": [
+    "red",
+    "forget"
+   ],
+   "beats": [
+    "promise",
+    "forget"
+   ],
+   "say": [
+    "call you later",
+    "...",
+    "MESSAGES"
+   ],
+   "flag": "red"
+  },
+  {
+   "scene": "vignette",
+   "id": "f4",
+   "prop": "heart",
+   "text": "Green flag. They turn every boring Tuesday into a tiny adventure you remember.",
+   "accent": [
+    "green",
+    "adventure"
+   ],
+   "beats": [
+    "boring",
+    "adventure"
+   ],
+   "say": [
+    "ADVENTURE"
+   ],
+   "flag": "green"
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Sagittarius, comment your best green flag.",
+   "accent": [
+    "sagittarius",
+    "comment"
+   ],
+   "bubble": "BEST GREEN FLAG"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a wild Sagittarius.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}

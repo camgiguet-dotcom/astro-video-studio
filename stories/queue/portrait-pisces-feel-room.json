@@ -1,0 +1,132 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "portrait",
+ "sign": "pisces",
+ "title": "Pisces aren't zoning out. They're feeling the room.",
+ "caption": "Pisces aren't zoning out. They're feeling the room. 🐟",
+ "hashtags": [
+  "#pisces",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Pisces aren't zoning out. They're feeling the whole room.",
+   "accent": [
+    "pisces",
+    "room"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They notice who's sad before that person says a single word.",
+   "accent": [
+    "sad"
+   ],
+   "hud": [
+    "SCANNING",
+    "ONE SAD FACE"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s3",
+   "prop": "rain",
+   "text": "A stranger's sad story on the train this morning ruins their whole entire afternoon.",
+   "accent": [
+    "story",
+    "afternoon"
+   ],
+   "beats": [
+    "story",
+    "afternoon"
+   ],
+   "say": [
+    "thinking of you"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s4",
+   "prop": "night",
+   "text": "They replay one awkward sentence from years ago at midnight, wincing.",
+   "accent": [
+    "awkward",
+    "midnight"
+   ],
+   "beats": [
+    "awkward",
+    "midnight"
+   ],
+   "say": [
+    "I said WHAT?"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them dreamy, flaky, way too sensitive.",
+   "accent": [
+    "dreamy",
+    "flaky",
+    "sensitive"
+   ],
+   "labels": [
+    "dreamy",
+    "flaky",
+    "sensitive"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just feel everything louder, and nobody ever checks on them.",
+   "accent": [
+    "louder",
+    "nobody"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Pisces, comment your birthday.",
+   "accent": [
+    "pisces",
+    "birthday"
+   ],
+   "bubble": "PISCES BIRTHDAY"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And if this was you, follow. You're not the only one.",
+   "accent": [
+    "follow",
+    "one"
+   ]
+  }
+ ]
+}

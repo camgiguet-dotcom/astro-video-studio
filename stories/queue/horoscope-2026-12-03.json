@@ -1,0 +1,159 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "speed": 1.05,
+ "variant": "horoscope",
+ "date": "THU · DEC 3",
+ "sky": "MOON IN LIBRA",
+ "moon_phase": 0.82,
+ "title": "Your horoscope for Thursday, December 3",
+ "caption": "Your Thursday horoscope 🔮 Libra to Pisces, find your sign!",
+ "hashtags": [
+  "#horoscope",
+  "#astrology",
+  "#zodiacsigns",
+  "#dailyhoroscope"
+ ],
+ "scenes": [
+  {
+   "id": "intro",
+   "scene": "sky",
+   "text": "Your horoscope for Thursday. The Moon is still in Libra, thin and fading.",
+   "accent": [
+    "libra"
+   ]
+  },
+  {
+   "scene": "vignette",
+   "id": "s1",
+   "prop": "balance",
+   "text": "Libra, the Moon is in your sign. Make one small decision just for yourself.",
+   "accent": [
+    "libra",
+    "yourself"
+   ],
+   "beats": [
+    "decision",
+    "yourself"
+   ],
+   "sign": "libra",
+   "tag": "CHOOSE YOURSELF"
+  },
+  {
+   "scene": "vignette",
+   "id": "s2",
+   "prop": "eye",
+   "text": "Scorpio, that feeling about someone was right. Quietly stop explaining yourself to them.",
+   "accent": [
+    "scorpio",
+    "right"
+   ],
+   "beats": [
+    "feeling",
+    "right"
+   ],
+   "say": [
+    "RIGHT"
+   ],
+   "sign": "scorpio",
+   "tag": "YOU WERE RIGHT"
+  },
+  {
+   "scene": "vignette",
+   "id": "s3",
+   "prop": "trip",
+   "text": "Sagittarius, the Sun is in your sign. Open the tab and book the weekend away.",
+   "accent": [
+    "sagittarius",
+    "book"
+   ],
+   "beats": [
+    "book",
+    "weekend"
+   ],
+   "say": [
+    "WEEKEND AWAY"
+   ],
+   "sign": "sagittarius",
+   "tag": "BOOK THE TRIP"
+  },
+  {
+   "scene": "vignette",
+   "id": "s4",
+   "prop": "work",
+   "text": "Capricorn, a coworker asks for a favor today. Say no, and sleep well.",
+   "accent": [
+    "capricorn",
+    "no"
+   ],
+   "beats": [
+    "favor",
+    "sleep"
+   ],
+   "say": [
+    "DENIED"
+   ],
+   "sign": "capricorn",
+   "tag": "SAY NO TO IT"
+  },
+  {
+   "scene": "vignette",
+   "id": "s5",
+   "prop": "phone",
+   "text": "Aquarius, an old friend texts you out of nowhere. Answer fast, they miss you.",
+   "accent": [
+    "aquarius",
+    "miss"
+   ],
+   "beats": [
+    "texts",
+    "miss"
+   ],
+   "say": [
+    "remember me?",
+    "omg hi!!",
+    "MESSAGES"
+   ],
+   "sign": "aquarius",
+   "tag": "OLD FRIEND TEXTS"
+  },
+  {
+   "scene": "vignette",
+   "id": "s6",
+   "prop": "night",
+   "text": "Pisces, the fading Moon brings a vivid dream tonight. Write it down at once.",
+   "accent": [
+    "pisces",
+    "dream"
+   ],
+   "beats": [
+    "dream",
+    "write"
+   ],
+   "say": [
+    "what was that?"
+   ],
+   "sign": "pisces",
+   "tag": "DREAM TONIGHT"
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Aries to Virgo, you're tomorrow. Comment your sign.",
+   "accent": [
+    "tomorrow",
+    "comment"
+   ],
+   "bubble": "PART 1 TOMORROW"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow, so tomorrow finds you first.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ]
+}
