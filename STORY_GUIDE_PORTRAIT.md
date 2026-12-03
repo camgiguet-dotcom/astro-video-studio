@@ -1,6 +1,6 @@
 # Guide des histoires — format PORTRAIT (néon, style MindLoop) — depuis le 2026-12-01
 
-Planning (validé par Camille le 2026-12-03) : **4 vidéos par jour**, une de chaque : portrait, each-sign, pov, month (liste donnée par `python3 scripts/pick_concepts.py`). Anglais uniquement. EN PAUSE : mystery, top3, flags. **PLUS AUCUN HOROSCOPE.** Plus de tarot, d'about ni de compatibilité de couple.
+Planning (validé par Camille le 2026-12-03) : **4 vidéos par jour**, each-sign, pov, month, et portrait OU mystery un jour sur deux (liste donnée par `python3 scripts/pick_concepts.py`). Anglais uniquement. **ARRÊTÉS, ne plus en écrire : horoscope, top3, flags (red/green flag).** Plus de tarot, d'about ni de compatibilité de couple.
 Modèles à imiter EXACTEMENT (forme JSON) : `stories/examples/portrait-*.json`.
 Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les règles ci-dessous.
 
