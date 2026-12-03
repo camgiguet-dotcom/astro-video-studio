@@ -1,6 +1,6 @@
 # Guide des histoires — format PORTRAIT (néon, style MindLoop) — depuis le 2026-12-01
 
-Planning (validé 2026-12-01) : **6 vidéos par jour** = l'horoscope du jour + 5 concepts tirés par `python3 scripts/pick_concepts.py` parmi 7 : portrait, each-sign, top3, pov, mystery, flags, month. Anglais uniquement. Plus de tarot, d'about ni de compatibilité de couple.
+Planning (validé 2026-12-01) : **6 vidéos par jour** = 6 concepts différents tirés par `python3 scripts/pick_concepts.py` parmi 7 : portrait, each-sign, top3, pov, mystery, flags, month. Anglais uniquement. **PLUS AUCUN HOROSCOPE (arrêté par Camille le 2026-12-03).** Plus de tarot, d'about ni de compatibilité de couple.
 Modèles à imiter EXACTEMENT (forme JSON) : `stories/examples/portrait-*.json`.
 Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les règles ci-dessous.
 
@@ -73,7 +73,7 @@ Varie les props : jamais deux fois le même dans une vidéo (sauf each-sign où 
 4. **pov** (un signe, ~15-25 s) — fichier `pov-<sign>-<slug>.json`, `"sign"` au niveau racine
    pov (« POV, you're dating a Leo. ») → 3 ou 4 vignettes à la 2e personne (« Every photo you take, they need to see it first. ») → wheel (« Leos, comment if this is you. ») → finale
 
-5. **horoscope** (~25 s, TOUS LES JOURS) — fichier `horoscope-<AAAA-MM-JJ>.json`, `"variant": "horoscope"`
+5. **horoscope — ARRÊTÉ le 2026-12-03, NE PLUS EN ÉCRIRE** (ancien format) — fichier `horoscope-<AAAA-MM-JJ>.json`, `"variant": "horoscope"`
    Lancer `python3 scripts/sky.py $(date -u +%F)` et n'utiliser QUE ces vrais événements. sky → 6 vignettes (aries→virgo si jour pair, libra→pisces si impair), chacune avec `sign`, `prop`, `beats`, et `tag` = la prédiction en 2-3 mots (≤ 18 car., ex. « A REPLY IS COMING ») → wheel (« Libra to Pisces, you're tomorrow. Comment your sign. ») → finale.
 6. **mystery** (classement mystère machine à sous, ~22 s) — fichier `mystery-<nnn>-<slug>.json` (nnn = plus grand numéro existant + 1), `"variant": "ranking"`
    podium → vignettes rank 3 et 2 → scène `slot` (le n°1 : `sign` + `fake`) → une vignette `rank` 1 qui explique (sans `reveal`) → wheel → finale. Signes : `python3 scripts/pick_signs.py 1` (rank3, rank2, rank1 et fake).
