@@ -20,3 +20,4 @@ portrait-pisces-feel-room
 mystery-002-dont-care
 pov-libra-dating
 flags-sagittarius-dating
+each-sign-crush
