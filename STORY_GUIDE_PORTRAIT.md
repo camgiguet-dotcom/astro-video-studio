@@ -1,6 +1,6 @@
 # Guide des histoires — format PORTRAIT (néon, style MindLoop) — depuis le 2026-12-01
 
-Planning (validé 2026-12-01) : **6 vidéos par jour** = 6 concepts différents tirés par `python3 scripts/pick_concepts.py` parmi 7 : portrait, each-sign, top3, pov, mystery, flags, month. Anglais uniquement. **PLUS AUCUN HOROSCOPE (arrêté par Camille le 2026-12-03).** Plus de tarot, d'about ni de compatibilité de couple.
+Planning (validé par Camille le 2026-12-03) : **4 vidéos par jour**, une de chaque : portrait, each-sign, pov, month (liste donnée par `python3 scripts/pick_concepts.py`). Anglais uniquement. EN PAUSE : mystery, top3, flags. **PLUS AUCUN HOROSCOPE.** Plus de tarot, d'about ni de compatibilité de couple.
 Modèles à imiter EXACTEMENT (forme JSON) : `stories/examples/portrait-*.json`.
 Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les règles ci-dessous.
 
@@ -80,7 +80,7 @@ Varie les props : jamais deux fois le même dans une vidéo (sauf each-sign où 
 7. **flags** (red flag / green flag d'un signe, ~20 s) — fichier `flags-<sign>-<slug>.json`, `"variant": "flags"`, `"sign"` à la racine
    flags (« Dating a <Sign>. Red flags and green flags. ») → 4 vignettes qui alternent `"flag": "red"` / `"green"`, texte commençant par « Red flag. » / « Green flag. » → wheel (« <Sign>s, comment your best green flag. ») → finale. Red flags taquins, jamais méchants.
 8. **month** (mois de naissance, ~20 s) — fichier `month-<month>-<slug>.json`, `"variant": "month"`, `"month"` + `"day"` à la racine, AUCUN signe
-   month (accroche-contradiction « <Month> babies … ») → 2 ou 3 vignettes → labels → flash → 1 vignette → wheel (« <Month> babies, comment your birthday. », bubble = « <MONTH> <jour> ») → finale. Changer de mois à chaque fois (jamais un mois déjà fait).
+   month (accroche-contradiction « <Month> babies … ») → 2 ou 3 vignettes → labels → flash → 1 vignette → wheel (« <Month> babies, comment your birthday. », bubble = « <MONTH> <jour> ») → finale. Changer de mois à chaque fois : prendre un mois jamais fait ; quand les 12 sont faits, reprendre le plus ancien avec un thème et des phrases entièrement nouveaux.
 
 ## Choix des signes et des thèmes
 - portrait et pov : `python3 scripts/pick_signs.py 1` → prendre le signe `rank1` pour portrait et `rank3` pour pov (jamais le même signe 2 jours de suite).

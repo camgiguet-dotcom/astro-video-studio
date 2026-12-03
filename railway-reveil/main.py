@@ -11,7 +11,7 @@ import datetime as dt, json, os, sys, time, urllib.request, urllib.error
 REPO = os.environ.get('REPO', 'camgiguet-dotcom/astro-video-studio')
 TOKEN = os.environ['GH_TOKEN']
 WORKFLOWS = ['publish-instagram.yml', 'publish-youtube.yml']
-PUBLISH_HOURS = {1, 12, 14, 16, 18, 21}
+PUBLISH_HOURS = {1, 12, 16, 21}  # 4 vidéos par jour : 13h, 17h, 22h, 2h à Paris (heure d'hiver)
 # fabrication : relancée plusieurs fois ; ne fait rien si tout est déjà fabriqué
 RENDER_HOURS = {6, 7, 8, 9, 10, 11, 13, 15, 17, 20}
 
@@ -31,7 +31,7 @@ if '--check' in sys.argv:
     sys.exit(0)
 
 hour = dt.datetime.now(dt.timezone.utc).hour
-kind = 'horoscope' if hour == 12 else 'other'
+kind = 'other'
 jobs = []
 if hour in RENDER_HOURS:
     jobs.append(('render.yml', {'ref': 'main'}))
