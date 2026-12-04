@@ -91,6 +91,21 @@ jobs:
             gh release create "$TAG" out/videos/*.mp4 out/videos/*.txt $(ls out/videos/*.jpg 2>/dev/null) --title "Vidéos $(date -u +%d/%m/%Y)" --notes "Vidéos prêtes à poster. Chaque .txt contient la légende + hashtags."
           fi
 
+      - name: Copie dans le Google Drive perso de Camille (dossier « Vidéos astro »)
+        if: ${{ !cancelled() && steps.release.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
+        run: |
+          [ -n "$RCLONE_CONF" ] && ls out/videos/*.mp4 >/dev/null 2>&1 || exit 0
+          curl -sL https://downloads.rclone.org/rclone-current-linux-amd64.zip -o rc.zip && unzip -q rc.zip && R=$(ls -d rclone-*-linux-amd64)/rclone
+          printf '%s\n' "$RCLONE_CONF" > rc.conf
+          D=$(date -u +%Y-%m-%d)
+          for f in out/videos/*.mp4 out/videos/*.txt; do
+            for i in 1 2 3; do $R --config rc.conf copyto "$f" "gperso:Vidéos astro/$D/$(basename "$f")" -q && echo "Drive OK $(basename "$f")" && break; sleep 20; done
+          done
+          rm -f rc.conf
+
       - name: Marquer les histoires comme faites
         if: ${{ !cancelled() && steps.release.outcome == 'success' }}
         run: |
