@@ -1,0 +1,116 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "ranking",
+ "title": "The 3 signs who never forget your birthday",
+ "caption": "The 3 signs who never forget your birthday 🎂 Is yours #1?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "These three signs never forget your birthday.",
+   "accent": [
+    "never",
+    "birthday"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "rank": 3,
+   "sign": "pisces",
+   "prop": "list",
+   "text": "Number three, Pisces. They set a reminder weeks early. Then buy a gift that's way too personal, and cry while wrapping it.",
+   "accent": [
+    "pisces",
+    "personal"
+   ],
+   "beats": [
+    "reminder",
+    "personal"
+   ],
+   "say": [
+    "MARCH REMINDER"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "rank": 2,
+   "sign": "taurus",
+   "prop": "heart",
+   "text": "Number two, Taurus. They book the restaurant weeks ahead, then show up with your favorite cake and a handwritten card.",
+   "accent": [
+    "taurus",
+    "cake"
+   ],
+   "beats": [
+    "book",
+    "cake"
+   ],
+   "say": [
+    "CAKE"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "cancer",
+   "fake": "sagittarius",
+   "text": "And number one is Sagittarius? Wait. Change of mind. It's Cancer.",
+   "accent": [
+    "change",
+    "cancer"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "rank": 1,
+   "sign": "cancer",
+   "prop": "phone",
+   "text": "They remember your favorite snack from one random text, two years ago. Then they hide it in your bag.",
+   "accent": [
+    "snack",
+    "remember"
+   ],
+   "beats": [
+    "snack",
+    "years"
+   ],
+   "say": [
+    "i love these",
+    "two years later",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did we catch your sign? Comment below.",
+   "accent": [
+    "sign",
+    "comment"
+   ],
+   "bubble": "CANCER. OBVIOUSLY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for the signs who always forget.",
+   "accent": [
+    "follow",
+    "forget"
+   ]
+  }
+ ]
+}

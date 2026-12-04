@@ -1,0 +1,257 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "each-sign",
+ "title": "What each sign does when they're jealous",
+ "caption": "What each sign does when they're jealous 💚 Which one are you?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Here's what each sign does when they're jealous.",
+   "accent": [
+    "jealous"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries gets loud, then pretends it's a joke.",
+   "accent": [
+    "aries",
+    "joke"
+   ],
+   "beats": [
+    "loud",
+    "joke"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus sits closer and says nothing.",
+   "accent": [
+    "taurus",
+    "nothing"
+   ],
+   "beats": [
+    "closer",
+    "nothing"
+   ],
+   "say": [
+    "SILENT"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "night",
+   "text": "Gemini checks your last seen at night.",
+   "accent": [
+    "gemini",
+    "night"
+   ],
+   "beats": [
+    "checks",
+    "night"
+   ],
+   "say": [
+    "seen 2:58 AM"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "fine",
+   "text": "Cancer says fine, then cries in the shower.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "fine",
+    "cries"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo dresses up to look unbothered.",
+   "accent": [
+    "leo",
+    "unbothered"
+   ],
+   "beats": [
+    "dresses",
+    "unbothered"
+   ],
+   "say": [
+    "UNBOTHERED"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo keeps a quiet list of suspicious things.",
+   "accent": [
+    "virgo",
+    "suspicious"
+   ],
+   "beats": [
+    "quiet",
+    "suspicious"
+   ],
+   "say": [
+    "SUSPICIOUS"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra acts fair, but quietly keeps score.",
+   "accent": [
+    "libra",
+    "score"
+   ],
+   "beats": [
+    "fair",
+    "score"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio watches everything and says nothing.",
+   "accent": [
+    "scorpio",
+    "nothing"
+   ],
+   "beats": [
+    "watches",
+    "nothing"
+   ],
+   "say": [
+    "SUSPECT"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a trip alone, no explanation.",
+   "accent": [
+    "sagittarius",
+    "alone"
+   ],
+   "beats": [
+    "trip",
+    "alone"
+   ],
+   "say": [
+    "ONE WAY"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn works late to avoid the topic.",
+   "accent": [
+    "capricorn",
+    "topic"
+   ],
+   "beats": [
+    "works",
+    "topic"
+   ],
+   "say": [
+    "AVOIDING"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "block",
+   "text": "Aquarius mutes your story and acts distant.",
+   "accent": [
+    "aquarius",
+    "distant"
+   ],
+   "beats": [
+    "mutes",
+    "distant"
+   ],
+   "say": [
+    "DISTANT"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "playlist",
+   "text": "Pisces plays sad songs, hoping you notice.",
+   "accent": [
+    "pisces",
+    "notice"
+   ],
+   "beats": [
+    "sad",
+    "notice"
+   ],
+   "say": [
+    "why aren't you here",
+    "3am thoughts",
+    "almost said it"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "sign"
+   ],
+   "bubble": "SCORPIO, 100%"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for part two.",
+   "accent": [
+    "follow",
+    "two"
+   ]
+  }
+ ]
+}

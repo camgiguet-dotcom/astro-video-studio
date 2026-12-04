@@ -1,0 +1,136 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "gemini",
+ "title": "POV: you're dating a Gemini",
+ "caption": "POV: you're dating a Gemini ♊ Tag your Gemini",
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Gemini.",
+   "accent": [
+    "gemini"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send twelve memes before answering your simple question, and somehow it still works.",
+   "accent": [
+    "memes",
+    "question"
+   ],
+   "beats": [
+    "memes",
+    "question"
+   ],
+   "say": [
+    "lol look",
+    "this is us",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "At three a.m., they want to talk about everything, from your childhood to aliens.",
+   "accent": [
+    "three",
+    "everything"
+   ],
+   "beats": [
+    "three",
+    "everything"
+   ],
+   "say": [
+    "wanna talk?"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "When you're sad, they make you laugh within seconds, even when you're trying not to.",
+   "accent": [
+    "sad",
+    "laugh"
+   ],
+   "beats": [
+    "sad",
+    "laugh"
+   ],
+   "say": [
+    "LAUGHING"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They suggest a random trip on a Tuesday, then forget the passport at home.",
+   "accent": [
+    "trip",
+    "passport"
+   ],
+   "beats": [
+    "trip",
+    "passport"
+   ],
+   "say": [
+    "PASSPORT?"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They can tell you're upset from one single word. Even over text.",
+   "accent": [
+    "upset",
+    "word"
+   ],
+   "beats": [
+    "upset",
+    "word"
+   ],
+   "say": [
+    "BUSTED"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Geminis, comment if this is you.",
+   "accent": [
+    "geminis",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a Gemini.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "month",
+ "month": "october",
+ "day": 21,
+ "title": "October babies notice everything",
+ "caption": "October babies, is this you? 🍂 Comment your birthday",
+ "hashtags": [
+  "#october",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "October babies look relaxed, but they notice everything.",
+   "accent": [
+    "october",
+    "everything"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They notice who went quiet at the party, and who left early.",
+   "accent": [
+    "notice",
+    "quiet"
+   ],
+   "beats": [
+    "notice",
+    "quiet"
+   ],
+   "say": [
+    "NOTICED"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They write a long text, delete it, then send ok.",
+   "accent": [
+    "long",
+    "ok"
+   ],
+   "beats": [
+    "write",
+    "ok"
+   ],
+   "say": [
+    "I missed you so much...",
+    "ok",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2b",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "They can't stand when anyone is treated unfairly, even strangers in a restaurant.",
+   "accent": [
+    "unfairly"
+   ],
+   "beats": [
+    "stand",
+    "unfairly"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "labels",
+   "text": "People call them picky, cold, indecisive.",
+   "accent": [
+    "picky",
+    "cold",
+    "indecisive"
+   ],
+   "labels": [
+    "picky",
+    "cold",
+    "indecisive"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v4b",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They remember every promise you made them, down to the date.",
+   "accent": [
+    "remember",
+    "promise"
+   ],
+   "beats": [
+    "remember",
+    "date"
+   ],
+   "say": [
+    "PROMISES"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just care deeply, and want everyone around them to feel safe.",
+   "accent": [
+    "care",
+    "safe"
+   ],
+   "beats": [
+    "care",
+    "safe"
+   ],
+   "say": [
+    "SAFE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "October babies, comment your birthday.",
+   "accent": [
+    "october",
+    "birthday"
+   ],
+   "bubble": "OCTOBER 21"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if this was you.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ]
+}
