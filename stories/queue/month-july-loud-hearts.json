@@ -1,0 +1,155 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "month",
+ "month": "july",
+ "day": 19,
+ "title": "July babies care too much",
+ "caption": "July babies, is this you? 🌙 Comment your birthday",
+ "hashtags": [
+  "#july",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "July babies act tough, but they care way too much.",
+   "accent": [
+    "july",
+    "care"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They check on everyone, and nobody ever checks on them, not once.",
+   "accent": [
+    "nobody"
+   ],
+   "beats": [
+    "check",
+    "nobody"
+   ],
+   "say": [
+    "you ok?",
+    "fine, you?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They laugh at dinner, then replay everything in bed.",
+   "accent": [
+    "laugh",
+    "replay"
+   ],
+   "beats": [
+    "laugh",
+    "replay"
+   ],
+   "say": [
+    "HAHA"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They keep every old photo, movie ticket, and birthday card in a shoebox.",
+   "accent": [
+    "photo",
+    "card"
+   ],
+   "beats": [
+    "photo",
+    "card"
+   ],
+   "say": [
+    "MEMORIES"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They say they're over it, but they still know the exact date.",
+   "accent": [
+    "date"
+   ],
+   "beats": [
+    "over",
+    "date"
+   ],
+   "say": [
+    "OVER IT"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "labels",
+   "text": "People call them moody, sensitive, clingy.",
+   "accent": [
+    "moody",
+    "sensitive",
+    "clingy"
+   ],
+   "labels": [
+    "moody",
+    "sensitive",
+    "clingy"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v7",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just protect everyone they love, fiercely and quietly.",
+   "accent": [
+    "protect",
+    "love"
+   ],
+   "beats": [
+    "protect",
+    "quietly"
+   ],
+   "say": [
+    "LOVE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "July babies, comment your birthday.",
+   "accent": [
+    "july",
+    "birthday"
+   ],
+   "bubble": "JULY 19"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if this was you.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "format": "portrait",
+ "sign": "aquarius",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "portrait",
+ "title": "Aquarius isn't distant. They're giving you space.",
+ "caption": "Aquarius isn't distant. They're giving you space. ♒",
+ "hashtags": [
+  "#aquarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aquarius isn't ignoring you. They're giving you space.",
+   "accent": [
+    "aquarius",
+    "space"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "At every party, they find the quiet person in the corner.",
+   "accent": [
+    "quiet"
+   ],
+   "hud": [
+    "SCANNING",
+    "1 PERSON"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They reply to your long text three hours later, with a perfect answer.",
+   "accent": [
+    "perfect"
+   ],
+   "beats": [
+    "text",
+    "perfect"
+   ],
+   "say": [
+    "you ok?",
+    "I thought about it",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They never say I miss you, but they send you random songs.",
+   "accent": [
+    "songs"
+   ],
+   "beats": [
+    "miss",
+    "songs"
+   ],
+   "say": [
+    "listen to this"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They hate being tied down, yet they never forget your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "beats": [
+    "tied",
+    "birthday"
+   ],
+   "say": [
+    "FREEDOM",
+    "STILL HERE",
+    "LEAVING"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "labels",
+   "text": "People call them cold, weird, unreachable.",
+   "accent": [
+    "cold",
+    "weird",
+    "unreachable"
+   ],
+   "labels": [
+    "cold",
+    "weird",
+    "unreachable"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just love in their own way, and stay forever.",
+   "accent": [
+    "forever"
+   ],
+   "beats": [
+    "love",
+    "forever"
+   ],
+   "say": [
+    "LOYAL"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Aquarius, comment your birthday.",
+   "accent": [
+    "aquarius",
+    "birthday"
+   ],
+   "bubble": "AQUARIUS 21"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And if this was you, follow. You're not the only one.",
+   "accent": [
+    "follow",
+    "one"
+   ]
+  }
+ ]
+}

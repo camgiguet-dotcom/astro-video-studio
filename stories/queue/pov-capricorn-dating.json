@@ -1,0 +1,150 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "capricorn",
+ "title": "POV: you're dating a Capricorn",
+ "caption": "POV: you're dating a Capricorn ♑ Tag your Capricorn",
+ "hashtags": [
+  "#capricorn",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Capricorn.",
+   "accent": [
+    "capricorn"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "They answer your texts on their lunch break, every single day.",
+   "accent": [
+    "lunch",
+    "day"
+   ],
+   "beats": [
+    "texts",
+    "lunch"
+   ],
+   "say": [
+    "ON IT"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They remember your coffee order, your allergies, and your mother's name.",
+   "accent": [
+    "remember"
+   ],
+   "beats": [
+    "coffee",
+    "name"
+   ],
+   "say": [
+    "THINGS THEY KNOW"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "When they're stressed, they say it's fine and keep working.",
+   "accent": [
+    "stressed",
+    "fine"
+   ],
+   "beats": [
+    "stressed",
+    "working"
+   ],
+   "say": [
+    "IT'S FINE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "But one tiny surprise from you, and they melt completely.",
+   "accent": [
+    "surprise",
+    "melt"
+   ],
+   "beats": [
+    "surprise",
+    "melt"
+   ],
+   "say": [
+    "MELTING"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They plan your vacation in a spreadsheet, then pretend it's not romantic.",
+   "accent": [
+    "spreadsheet",
+    "romantic"
+   ],
+   "beats": [
+    "plan",
+    "romantic"
+   ],
+   "say": [
+    "GATE 7"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "And once they trust you, they'd protect you forever.",
+   "accent": [
+    "trust",
+    "forever"
+   ],
+   "beats": [
+    "trust",
+    "forever"
+   ],
+   "say": [
+    "LOYAL"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Capricorns, comment if this is you.",
+   "accent": [
+    "capricorns",
+    "comment"
+   ],
+   "bubble": "STRESSED BUT HERE"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a Capricorn.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}

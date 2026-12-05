@@ -1,0 +1,232 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "title": "What each sign does when you leave them on read",
+ "caption": "What each sign does when you leave them on read 👀 Which one are you?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Here's what each sign does when you leave them on read.",
+   "accent": [
+    "read"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries replies instantly, then complains.",
+   "accent": [
+    "aries",
+    "replies",
+    "complains"
+   ],
+   "beats": [
+    "replies",
+    "complains"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus ignores it and eats a snack.",
+   "accent": [
+    "taurus",
+    "ignores",
+    "snack"
+   ],
+   "beats": [
+    "ignores",
+    "snack"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "night",
+   "text": "Gemini overthinks it until three a.m.",
+   "accent": [
+    "gemini",
+    "overthinks"
+   ],
+   "beats": [
+    "overthinks",
+    "three"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer thinks you hate them. Cries.",
+   "accent": [
+    "cancer",
+    "hate",
+    "cries"
+   ],
+   "beats": [
+    "hate",
+    "cries"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "fine",
+   "text": "Leo posts a very happy selfie.",
+   "accent": [
+    "leo",
+    "selfie"
+   ],
+   "beats": [
+    "posts",
+    "selfie"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo rereads everything, hunting their mistake.",
+   "accent": [
+    "virgo",
+    "rereads",
+    "mistake"
+   ],
+   "beats": [
+    "rereads",
+    "mistake"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra invents excuses for you.",
+   "accent": [
+    "libra",
+    "excuses"
+   ],
+   "beats": [
+    "invents",
+    "excuses"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio sees it. Says nothing.",
+   "accent": [
+    "scorpio",
+    "sees",
+    "nothing"
+   ],
+   "beats": [
+    "sees",
+    "nothing"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius answers three days later.",
+   "accent": [
+    "sagittarius",
+    "later"
+   ],
+   "beats": [
+    "answers",
+    "later"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn replies between two meetings.",
+   "accent": [
+    "capricorn",
+    "replies",
+    "meetings"
+   ],
+   "beats": [
+    "replies",
+    "meetings"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "block",
+   "text": "Aquarius leaves it unread, just to feel free.",
+   "accent": [
+    "aquarius",
+    "unread",
+    "free"
+   ],
+   "beats": [
+    "unread",
+    "free"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "playlist",
+   "text": "Pisces writes a poem, then never sends it.",
+   "accent": [
+    "pisces",
+    "poem",
+    "never"
+   ],
+   "beats": [
+    "poem",
+    "never"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "sign"
+   ],
+   "bubble": "GEMINI, SADLY"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for part two.",
+   "accent": [
+    "follow",
+    "two"
+   ]
+  }
+ ]
+}
