@@ -2,15 +2,20 @@
 
 Secrets : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN ; GH_TOKEN pour lire les Releases.
   python3 scripts/publish_youtube.py --kind horoscope|other     -> publie 1 vidéo
+  python3 scripts/publish_youtube.py --kind schedule            -> envoie les 2 vidéos du jour, PROGRAMMÉES à 22:00 et 02:00
+                                                                   (heure de Paris), comme les chaînes horreur et géo
   python3 scripts/publish_youtube.py --check                    -> vérifie juste l'accès
 Liste des vidéos déjà publiées : posted/youtube.txt.
 Tant que Google n'a pas audité le projet, YouTube force les vidéos en « privé » (à passer en public à la main).
 """
-import json, os, subprocess, sys, time, urllib.parse, urllib.request
+import datetime as dt, json, os, subprocess, sys, time, urllib.parse, urllib.request
+from zoneinfo import ZoneInfo
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio')
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
+SCHEDULED = 'posted/youtube-programmees.txt'  # « AAAA-MM-JJ nom » : vidéos programmées ce jour-là
+SLOTS = [(22, 0), (2, 0)]  # heure de Paris : 22:00 puis 02:00 (le lendemain) = 16h et 20h à New York
 ORDER = ['horoscope', 'portrait', 'mystery', 'top3', 'pov', 'flags', 'month', 'each-sign', 'ranking', 'about', 'tarot']
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
@@ -62,7 +67,29 @@ def pick(kind):
     return None
 
 
-todo = pick(KIND) or (pick('other') if KIND == 'horoscope' else None)  # pas d'horoscope du jour : une autre vidéo
+PARIS = ZoneInfo('Europe/Paris')
+publish_at = None
+if KIND == 'schedule':
+    # 1 passage par jour (Railway, après la fabrication) : programme la prochaine vidéo du jour au prochain créneau
+    today = dt.datetime.now(PARIS).date()
+    sched = [l.split() for l in open(SCHEDULED).read().splitlines() if l.strip()] if os.path.exists(SCHEDULED) else []
+    n_today = sum(1 for d, _ in sched if d == today.isoformat())
+    if n_today >= len(SLOTS):
+        print(f'Les {len(SLOTS)} vidéos YouTube du jour sont déjà programmées.')
+        sys.exit(0)
+    if not releases or not releases[0]['createdAt'].startswith(time.strftime('%Y-%m-%d', time.gmtime())):
+        print("Vidéos du jour pas encore fabriquées : on réessaiera au prochain passage.")
+        sys.exit(0)
+    releases = releases[:1]
+    h, m = SLOTS[n_today]
+    when = dt.datetime.combine(today + dt.timedelta(days=1 if h < 12 else 0), dt.time(h, m), PARIS)
+    if when < dt.datetime.now(PARIS) + dt.timedelta(minutes=20):
+        print('Créneau déjà passé, rien à programmer.')
+        sys.exit(0)
+    publish_at = when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    todo = pick('other')
+else:
+    todo = pick(KIND) or (pick('other') if KIND == 'horoscope' else None)  # pas d'horoscope du jour : une autre vidéo
 if not todo:
     print('Rien à publier sur YouTube pour ce créneau.')
     sys.exit(0)
@@ -90,7 +117,8 @@ desc = caption + '\n\nNew zodiac Shorts every day. Comment your sign! ✨'
 tags = [t.lstrip('#') for t in caption.split() if t.startswith('#')][:15] + ['astrology', 'zodiac', 'horoscope', 'shorts']
 
 meta = json.dumps({'snippet': {'title': title, 'description': desc, 'tags': tags, 'categoryId': '24'},
-                   'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}}).encode()
+                   'status': ({'privacyStatus': 'private', 'publishAt': publish_at} if publish_at else {'privacyStatus': 'public'})
+                             | {'selfDeclaredMadeForKids': False}}).encode()
 size = os.path.getsize(f'dl/{name}.mp4')
 status, headers, _ = http('POST', 'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
                           data=meta, headers={**AUTH, 'Content-Type': 'application/json; charset=UTF-8',
@@ -102,3 +130,7 @@ vid = json.loads(b)
 print(f"Publié sur YouTube ✓ « {title} » → https://youtube.com/shorts/{vid.get('id')} (statut : {vid.get('status', {}).get('privacyStatus')})")
 with open(POSTED, 'a') as f:
     f.write(name + '\n')
+if publish_at:
+    print(f'  programmée : en ligne à {when:%d/%m %H:%M} (Paris)')
+    with open(SCHEDULED, 'a') as f:
+        f.write(f'{today.isoformat()} {name}\n')

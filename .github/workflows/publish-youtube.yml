@@ -1,5 +1,5 @@
-# Publie 1 Short sur YouTube à chaque créneau (4 par jour), dans l'ordre des Releases.
-# 12h UTC = 7h New York : l'horoscope du jour. 17h, 21h, 1h UTC = 12h, 16h, 20h New York : les autres vidéos.
+# YouTube : 2 Shorts par jour, envoyés après la fabrication et PROGRAMMÉS à 22:00 et 02:00 (Paris) = 16h et 20h New York.
+# Railway lance kind=schedule plusieurs fois l'après-midi ; chaque passage programme la vidéo suivante s'il en manque.
 name: publish-youtube
 
 on:
@@ -11,9 +11,9 @@ on:
         type: boolean
         default: false
       kind:
-        description: 'horoscope (celui du jour) ou other'
+        description: 'schedule (programme la vidéo suivante du jour), horoscope ou other (tout de suite)'
         type: choice
-        options: [other, horoscope]
+        options: [other, horoscope, schedule]
         default: other
 
 permissions:
