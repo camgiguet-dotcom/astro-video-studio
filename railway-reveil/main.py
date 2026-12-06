@@ -15,7 +15,8 @@ from zoneinfo import ZoneInfo
 REPO = os.environ.get('REPO', 'camgiguet-dotcom/astro-video-studio')
 TOKEN = os.environ['GH_TOKEN']
 WORKFLOWS = ['publish-instagram.yml', 'publish-youtube.yml']
-PUBLISH_HOURS = {1, 12, 16, 21}  # 4 vidéos par jour : 13h, 17h, 22h, 2h à Paris (heure d'hiver)
+PUBLISH_HOURS = {1, 12, 16, 21}  # Instagram : 4 vidéos par jour : 13h, 17h, 22h, 2h à Paris (heure d'hiver)
+YT_HOURS = {21, 1}  # YouTube : 2 vidéos par jour seulement (22h et 2h à Paris = 16h et 20h à New York)
 # fabrication : relancée plusieurs fois ; ne fait rien si tout est déjà fabriqué
 RENDER_HOURS = {6, 7, 8, 9, 10, 11, 13, 15, 17, 20}
 
@@ -49,7 +50,8 @@ jobs = []
 if hour in RENDER_HOURS:
     jobs.append(('render.yml', {'ref': 'main'}))
 if hour in PUBLISH_HOURS:
-    jobs += [(wf, {'ref': 'main', 'inputs': {'kind': kind}}) for wf in WORKFLOWS]
+    jobs += [(wf, {'ref': 'main', 'inputs': {'kind': kind}}) for wf in WORKFLOWS
+             if wf != 'publish-youtube.yml' or hour in YT_HOURS]
 jobs = [(REPO, wf, body) for wf, body in jobs]
 berlin_hour = dt.datetime.now(ZoneInfo('Europe/Berlin')).hour
 if berlin_hour in KARTO_IG:

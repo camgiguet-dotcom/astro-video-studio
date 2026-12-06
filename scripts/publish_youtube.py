@@ -44,7 +44,8 @@ if '--check' in sys.argv:
 os.makedirs('posted', exist_ok=True)
 done = set(open(POSTED).read().split()) if os.path.exists(POSTED) else set()
 releases = json.loads(gh('release', 'list', '--limit', '60', '--json', 'tagName,createdAt'))
-releases = sorted([r for r in releases if r['tagName'] >= START], key=lambda r: r['createdAt'])
+# 2 vidéos/jour seulement sur YouTube : on prend dans la fabrication la plus récente (les restes ne s'accumulent pas)
+releases = sorted([r for r in releases if r['tagName'] >= START], key=lambda r: r['createdAt'], reverse=True)
 def pick(kind):
     for r in releases:
         assets = json.loads(gh('release', 'view', r['tagName'], '--json', 'assets'))['assets']
