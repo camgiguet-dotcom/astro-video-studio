@@ -1,0 +1,151 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "month",
+ "month": "december",
+ "day": 6,
+ "title": "December babies secretly miss everyone",
+ "caption": "December babies, is this you? \u2744\ufe0f Comment your birthday",
+ "hashtags": [
+  "#december",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "December babies act independent, but they secretly miss everyone.",
+   "accent": [
+    "december",
+    "miss"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They say they're busy, then check their phone every five minutes.",
+   "accent": [
+    "busy",
+    "check"
+   ],
+   "beats": [
+    "busy",
+    "check"
+   ],
+   "say": [
+    "you free?",
+    "maybe later",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They leave every party early, then wish someone asked them to stay.",
+   "accent": [
+    "leave",
+    "stay"
+   ],
+   "beats": [
+    "leave",
+    "stay"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They lie awake planning next year, down to the minute.",
+   "accent": [
+    "awake",
+    "minute"
+   ],
+   "beats": [
+    "awake",
+    "minute"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "labels",
+   "text": "People call them stubborn, distant, serious.",
+   "accent": [
+    "stubborn",
+    "distant",
+    "serious"
+   ],
+   "labels": [
+    "stubborn",
+    "distant",
+    "serious"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just wait for someone to stay without being asked.",
+   "accent": [
+    "wait",
+    "asked"
+   ],
+   "beats": [
+    "wait",
+    "asked"
+   ],
+   "say": [
+    "STAY"
+   ]
+  },
+  {
+   "id": "v7",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They remember exactly who showed up when it was cold.",
+   "accent": [
+    "remember",
+    "cold"
+   ],
+   "beats": [
+    "remember",
+    "cold"
+   ],
+   "say": [
+    "SHOWED UP"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "December babies, comment your birthday.",
+   "accent": [
+    "december",
+    "birthday"
+   ],
+   "bubble": "DECEMBER 6"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if this was you.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ]
+}

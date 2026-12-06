@@ -1,0 +1,150 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "sagittarius",
+ "title": "POV: you're dating a Sagittarius",
+ "caption": "POV: you're dating a Sagittarius \u2650 Tag your Sagittarius",
+ "hashtags": [
+  "#sagittarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Sagittarius.",
+   "accent": [
+    "sagittarius"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They say ten minutes, and mean forty. But they arrive with snacks.",
+   "accent": [
+    "forty",
+    "snacks"
+   ],
+   "beats": [
+    "ten",
+    "forty"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They laugh the loudest at your worst jokes, every single time.",
+   "accent": [
+    "loudest",
+    "worst"
+   ],
+   "beats": [
+    "laugh",
+    "worst"
+   ],
+   "say": [
+    "LAUGHS"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "Ask what's wrong, and they answer, nothing, let's go hiking.",
+   "accent": [
+    "nothing",
+    "hiking"
+   ],
+   "beats": [
+    "nothing",
+    "hiking"
+   ],
+   "say": [
+    "LET'S GO HIKING"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send you a voice note from a mountain, just because.",
+   "accent": [
+    "voice",
+    "mountain"
+   ],
+   "beats": [
+    "voice",
+    "because"
+   ],
+   "say": [
+    "wish you were here",
+    "on my way",
+    "VOICE NOTES"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "But feel trapped once, and they vanish for a whole weekend.",
+   "accent": [
+    "trapped",
+    "vanish"
+   ],
+   "beats": [
+    "trapped",
+    "weekend"
+   ],
+   "say": [
+    "GATE 4"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "And they always come back, with snacks and a long, honest apology.",
+   "accent": [
+    "back",
+    "apology"
+   ],
+   "beats": [
+    "back",
+    "apology"
+   ],
+   "say": [
+    "WHY I'M SORRY"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Sagittarius, comment if this is you.",
+   "accent": [
+    "sagittarius",
+    "comment"
+   ],
+   "bubble": "GUILTY, LOL"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a Sagittarius.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}

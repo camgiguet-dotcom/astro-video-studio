@@ -1,0 +1,228 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "each-sign",
+ "title": "What each sign does when they're stressed",
+ "caption": "What each sign does when they're stressed \ud83d\ude2e\u200d\ud83d\udca8 Which one are you?",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Here's what each sign does when they're stressed.",
+   "accent": [
+    "stressed"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries picks a fight with the printer.",
+   "accent": [
+    "aries",
+    "printer"
+   ],
+   "beats": [
+    "fight",
+    "printer"
+   ],
+   "say": [
+    "PIZZA TIME"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus orders pizza and ignores everyone.",
+   "accent": [
+    "taurus",
+    "ignores"
+   ],
+   "beats": [
+    "ignores",
+    "everyone"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "night",
+   "text": "Gemini talks nonstop, then lies awake at midnight.",
+   "accent": [
+    "gemini",
+    "awake"
+   ],
+   "beats": [
+    "talks",
+    "awake"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer cleans the kitchen at dawn, crying quietly.",
+   "accent": [
+    "cancer",
+    "crying"
+   ],
+   "beats": [
+    "cleans",
+    "crying"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "fine",
+   "text": "Leo says everything is perfect. It is not.",
+   "accent": [
+    "leo",
+    "not"
+   ],
+   "beats": [
+    "perfect",
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo rewrites the to-do list for the fifth time.",
+   "accent": [
+    "virgo",
+    "fifth"
+   ],
+   "beats": [
+    "rewrites",
+    "fifth"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra asks everyone's opinion, then decides nothing.",
+   "accent": [
+    "libra",
+    "nothing"
+   ],
+   "beats": [
+    "opinion",
+    "nothing"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio goes silent and watches everyone.",
+   "accent": [
+    "scorpio",
+    "watches"
+   ],
+   "beats": [
+    "silent",
+    "watches"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius googles flights to nowhere.",
+   "accent": [
+    "sagittarius",
+    "nowhere"
+   ],
+   "beats": [
+    "googles",
+    "nowhere"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn works through lunch, then through dinner.",
+   "accent": [
+    "capricorn",
+    "dinner"
+   ],
+   "beats": [
+    "lunch",
+    "dinner"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius leaves the group chat and the building.",
+   "accent": [
+    "aquarius",
+    "building"
+   ],
+   "beats": [
+    "leaves",
+    "building"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "playlist",
+   "text": "Pisces makes a playlist called everything's fine.",
+   "accent": [
+    "pisces",
+    "playlist"
+   ],
+   "beats": [
+    "playlist",
+    "fine"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "sign"
+   ],
+   "bubble": "CAPRICORN, ALWAYS"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for part two.",
+   "accent": [
+    "follow",
+    "two"
+   ]
+  }
+ ]
+}
