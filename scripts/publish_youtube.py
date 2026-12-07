@@ -15,7 +15,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio'
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
 SCHEDULED = 'posted/youtube-programmees.txt'  # « AAAA-MM-JJ nom » : vidéos programmées ce jour-là
-SLOTS = [(22, 0), (2, 0)]  # heure de Paris : 22:00 puis 02:00 (le lendemain) = 16h et 20h à New York
+SLOTS = [(22, 0), (2, 0)]  # heure de Paris : vers 22:00 puis vers 02:00 (± 35 min selon le jour) = 16h et 20h à New York
 ORDER = ['horoscope', 'each-sign', 'mystery', 'pov', 'portrait', 'top3', 'flags', 'month', 'ranking', 'about', 'tarot']  # séries d'abord (2026-12-07)
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
@@ -83,6 +83,9 @@ if KIND == 'schedule':
     releases = releases[:1]
     h, m = SLOTS[n_today]
     when = dt.datetime.combine(today + dt.timedelta(days=1 if h < 12 else 0), dt.time(h, m), PARIS)
+    # heure qui varie chaque jour (jamais pile 22:00 / 02:00) : plus naturel pour YouTube
+    import random
+    when += dt.timedelta(minutes=random.Random(f'{today.isoformat()}-{n_today}').randint(-35, 35))
     if when < dt.datetime.now(PARIS) + dt.timedelta(minutes=20):
         print('Créneau déjà passé, rien à programmer.')
         sys.exit(0)
