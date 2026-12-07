@@ -1,0 +1,153 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "virgo",
+ "title": "POV: you're dating a Virgo",
+ "caption": "POV: you're dating a Virgo ♍ Tag your Virgo",
+ "hashtags": [
+  "#virgo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Virgo.",
+   "accent": [
+    "virgo"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text you to drink water, every single afternoon.",
+   "accent": [
+    "water",
+    "afternoon"
+   ],
+   "beats": [
+    "water",
+    "afternoon"
+   ],
+   "say": [
+    "drink water",
+    "did you eat?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They keep a note of your favorite snacks, in alphabetical order.",
+   "accent": [
+    "snacks",
+    "alphabetical"
+   ],
+   "beats": [
+    "snacks",
+    "alphabetical"
+   ],
+   "say": [
+    "YOUR SNACKS"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They notice your new haircut, and also the loose thread.",
+   "accent": [
+    "haircut",
+    "thread"
+   ],
+   "beats": [
+    "haircut",
+    "thread"
+   ],
+   "say": [
+    "NOTICED"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "When they're stressed, they say I'm fine and reorganize the closet.",
+   "accent": [
+    "fine",
+    "closet"
+   ],
+   "beats": [
+    "fine",
+    "closet"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "But on your worst day, they cancel everything and stay.",
+   "accent": [
+    "worst",
+    "stay"
+   ],
+   "beats": [
+    "worst",
+    "stay"
+   ],
+   "say": [
+    "STAYING"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "They never say I love you. They just fix your sink quietly.",
+   "accent": [
+    "love",
+    "fix"
+   ],
+   "beats": [
+    "love",
+    "fix"
+   ],
+   "say": [
+    "FIXED"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Virgos, comment if this is you.",
+   "accent": [
+    "virgos",
+    "comment"
+   ],
+   "bubble": "GUILTY, SORRY"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if you love a Virgo.",
+   "accent": [
+    "follow",
+    "love"
+   ]
+  }
+ ]
+}

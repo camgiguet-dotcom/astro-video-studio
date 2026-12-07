@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "month",
+ "month": "november",
+ "day": 19,
+ "title": "November babies are fiercely loyal",
+ "caption": "November babies, is this you? 🌙 Comment your birthday",
+ "hashtags": [
+  "#november",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "November babies look intense, but they're just loyal.",
+   "accent": [
+    "november",
+    "loyal"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They stay up late, fixing everyone else's problems, and never ask for help.",
+   "accent": [
+    "late",
+    "problems"
+   ],
+   "beats": [
+    "late",
+    "problems"
+   ],
+   "say": [
+    "it's fine, call me"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They hear one wrong tone of voice and instantly know you're lying.",
+   "accent": [
+    "wrong",
+    "lying"
+   ],
+   "beats": [
+    "wrong",
+    "lying"
+   ],
+   "say": [
+    "CAUGHT"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They write a long text at midnight, then send nothing.",
+   "accent": [
+    "midnight",
+    "nothing"
+   ],
+   "beats": [
+    "midnight",
+    "nothing"
+   ],
+   "say": [
+    "I miss you, but",
+    "DRAFT",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "labels",
+   "text": "People call them secretive, intense, stubborn.",
+   "accent": [
+    "secretive",
+    "intense",
+    "stubborn"
+   ],
+   "labels": [
+    "secretive",
+    "intense",
+    "stubborn"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just guard their heart, until you prove you're staying.",
+   "accent": [
+    "guard",
+    "staying"
+   ],
+   "beats": [
+    "guard",
+    "staying"
+   ],
+   "say": [
+    "TRUST"
+   ]
+  },
+  {
+   "id": "v7",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They remember every single time you showed up for them, even years later.",
+   "accent": [
+    "remember",
+    "showed"
+   ],
+   "beats": [
+    "remember",
+    "showed"
+   ],
+   "say": [
+    "YOU SHOWED UP"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "November babies, comment your birthday.",
+   "accent": [
+    "november",
+    "birthday"
+   ],
+   "bubble": "NOVEMBER 19"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow if this was you.",
+   "accent": [
+    "follow"
+   ]
+  }
+ ]
+}

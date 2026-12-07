@@ -1,0 +1,137 @@
+{
+ "format": "portrait",
+ "sign": "gemini",
+ "speed": 1.05,
+ "title": "Geminis aren't fake. They're making you comfortable.",
+ "caption": "Geminis don't talk too much. They're making you comfortable. ♊",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Geminis don't talk too much. They're making you comfortable.",
+   "accent": [
+    "geminis",
+    "comfortable"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They spot the quiet person at every party, and walk over to say hello first.",
+   "accent": [
+    "quiet",
+    "hello"
+   ],
+   "hud": [
+    "SCANNING",
+    "1 SHY ONE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "At three a.m., they replay every joke they told today.",
+   "accent": [
+    "three",
+    "joke"
+   ],
+   "beats": [
+    "three",
+    "joke"
+   ],
+   "say": [
+    "did that land?"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send you a silly meme on the exact day you're sad, without being asked.",
+   "accent": [
+    "meme",
+    "sad"
+   ],
+   "beats": [
+    "meme",
+    "sad"
+   ],
+   "say": [
+    "saw this, thought of you",
+    "lol ur right",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them fake, restless, flaky.",
+   "accent": [
+    "fake",
+    "restless",
+    "flaky"
+   ],
+   "labels": [
+    "fake",
+    "restless",
+    "flaky"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just change shape, so nobody in the room feels left out.",
+   "accent": [
+    "shape",
+    "left"
+   ],
+   "beats": [
+    "shape",
+    "left"
+   ],
+   "say": [
+    "INCLUDED"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "wheel",
+   "text": "Gemini, comment your birthday.",
+   "accent": [
+    "gemini",
+    "birthday"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "finale",
+   "text": "And if this was you, follow. You're not the only one.",
+   "accent": [
+    "follow",
+    "one"
+   ]
+  }
+ ],
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ]
+}

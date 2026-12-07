@@ -1,0 +1,259 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "title": "What each sign does when you cancel plans",
+ "caption": "What each sign does when you cancel plans 📅 Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Here's what each sign does when you cancel plans.",
+   "accent": [
+    "cancel",
+    "plans"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries sighs loudly, then forgets by dinner.",
+   "accent": [
+    "aries",
+    "forgets"
+   ],
+   "beats": [
+    "sighs",
+    "forgets"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus goes silent, but quietly celebrates on the couch.",
+   "accent": [
+    "taurus",
+    "celebrates"
+   ],
+   "beats": [
+    "silent",
+    "celebrates"
+   ],
+   "say": [
+    "SO FREE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "night",
+   "text": "Gemini says no problem, then overthinks it at midnight.",
+   "accent": [
+    "gemini",
+    "overthinks"
+   ],
+   "beats": [
+    "problem",
+    "overthinks"
+   ],
+   "say": [
+    "did I upset them?"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer says it's fine, then cries over soup.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "fine",
+    "cries"
+   ],
+   "say": [
+    "it's fine"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "fine",
+   "text": "Leo says no worries. There were worries.",
+   "accent": [
+    "leo",
+    "worries"
+   ],
+   "beats": [
+    "says",
+    "worries"
+   ],
+   "say": [
+    "NO WORRIES :)"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo adds your name to a list of cancellations.",
+   "accent": [
+    "virgo",
+    "list"
+   ],
+   "beats": [
+    "list",
+    "cancellations"
+   ],
+   "say": [
+    "CANCELLED"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra understands both sides, then feels sad anyway.",
+   "accent": [
+    "libra",
+    "sad"
+   ],
+   "beats": [
+    "understands",
+    "anyway"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio says nothing. Scorpio counts.",
+   "accent": [
+    "scorpio",
+    "counts"
+   ],
+   "beats": [
+    "nothing",
+    "counts"
+   ],
+   "say": [
+    "COUNTED"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a hike instead, thrilled.",
+   "accent": [
+    "sagittarius",
+    "thrilled"
+   ],
+   "beats": [
+    "hike",
+    "thrilled"
+   ],
+   "say": [
+    "HIKE, 6 AM"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn uses the free time to work harder.",
+   "accent": [
+    "capricorn",
+    "harder"
+   ],
+   "beats": [
+    "free",
+    "harder"
+   ],
+   "say": [
+    "PRODUCTIVE"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius is relieved, then disappears for days.",
+   "accent": [
+    "aquarius",
+    "disappears"
+   ],
+   "beats": [
+    "relieved",
+    "disappears"
+   ],
+   "say": [
+    "FREEDOM",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "playlist",
+   "text": "Pisces plays sad songs by the window.",
+   "accent": [
+    "pisces",
+    "songs"
+   ],
+   "beats": [
+    "sad",
+    "songs"
+   ],
+   "say": [
+    "window seat",
+    "sad again",
+    "rain on glass"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "sign"
+   ],
+   "bubble": "LEO, NO WORRIES"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "And follow for part two.",
+   "accent": [
+    "follow",
+    "two"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ]
+}
