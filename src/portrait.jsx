@@ -911,13 +911,35 @@ export const Portrait = ({ v, story, voice }) => {
   const local = t - scMeta.start;
   const TR = 0.12;
   const echo = scv > 0 && local < TR ? 1 - local / TR : 0;
-  const drift = 1 + Math.min(1, local / 3) * 0.035;
+  // ---- caméra dynamique (Camille, 2026-12-07) : poussée/recul lent, pan, « punch » sur les mots forts, whip entre les scènes, secousse sur les impacts
+  const dur = Math.max(0.5, scMeta.end - scMeta.start);
+  const prog = Math.min(1, Math.max(0, local / dur));
+  const dir = scv % 2 === 0 ? 1 : -1;
+  const sm = prog * prog * (3 - 2 * prog);
+  let zoom = scv % 2 === 0 ? 1.0 + 0.07 * sm : 1.09 - 0.06 * sm;
+  let panX = dir * interpolate(sm, [0, 1], [-28, 28]);
+  let panY = interpolate(sm, [0, 1], [10, -14]);
+  const rot = dir * interpolate(sm, [0, 1], [-0.7, 0.7]);
+  // punch-in sur les mots en accent
+  for (const w of scMeta.accent || []) {
+    const ta = at(v, scMeta, w, -99);
+    if (ta >= scMeta.start && t >= ta) zoom += 0.06 * Math.exp(-(t - ta) * 7) * Math.min(1, (t - ta) * 30);
+  }
+  // whip : la nouvelle scène arrive en glissant vite, avec flou de mouvement
+  const whipK = scv > 0 ? Math.max(0, 1 - local / 0.2) : 0;
+  const whip = whipK * whipK * dir * -160;
+  // secousse sur les impacts (boom / clack)
+  const hits = sfxFor(scMeta, v).filter((e) => e.name === 'boom' || e.name === 'clack').map((e) => e.time);
+  let shake = 0;
+  for (const h of hits) if (t >= h && t < h + 0.3) shake = Math.max(shake, (1 - (t - h) / 0.3) * 9);
+  const shX = shake * Math.sin(t * 95), shY = shake * Math.cos(t * 83);
+  const cam = `translate(${panX + whip + shX}px, ${panY + shY}px) rotate(${rot}deg) scale(${zoom})`;
   const content = <Scene sc={scMeta} v={v} story={story} t={t} fps={fps} sign={sign} signKey={signKey} />;
   const stageOn = interpolate(t, [0.04, 0.35], [0, 1], clamp);
   return (
     <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
-      <Stage t={t} on={stageOn} />
-      <AbsoluteFill style={{ opacity: stageOn, transform: `scale(${drift})`, transformOrigin: `540px ${FLOOR - 300}px` }}>
+      <AbsoluteFill style={{ transform: `translate(${(panX + whip) * 0.35}px, ${panY * 0.35}px) scale(${1.04 + (zoom - 1) * 0.3})` }}><Stage t={t} on={stageOn} /></AbsoluteFill>
+      <AbsoluteFill style={{ opacity: stageOn, transform: cam, transformOrigin: `540px ${FLOOR - 300}px`, filter: whipK > 0.05 ? `blur(${whipK * 7}px)` : undefined }}>
         {echo > 0 && [-90, -45].map((dy, i) => (
           <AbsoluteFill key={i} style={{ transform: `translateY(${dy * echo}px)`, opacity: 0.3 * echo, filter: `blur(${3 * echo}px)` }}>{content}</AbsoluteFill>
         ))}
