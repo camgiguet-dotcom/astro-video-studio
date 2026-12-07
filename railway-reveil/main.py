@@ -16,7 +16,7 @@ REPO = os.environ.get('REPO', 'camgiguet-dotcom/astro-video-studio')
 TOKEN = os.environ['GH_TOKEN']
 WORKFLOWS = ['publish-instagram.yml', 'publish-youtube.yml']
 PUBLISH_HOURS = {1, 12, 16, 21}  # Instagram : 4 vidéos par jour : 13h, 17h, 22h, 2h à Paris (heure d'hiver)
-YT_SCHEDULE_HOURS = {12, 13, 14, 15}  # YouTube : 2 vidéos/jour envoyées après la fabrication, programmées à 22h et 2h (Paris)
+YT_SCHEDULE_HOURS = {12, 13, 14, 15}  # YouTube : 2 vidéos/jour envoyées après la fabrication, programmées vers 20h et 22h (Paris)
 # fabrication : relancée plusieurs fois ; ne fait rien si tout est déjà fabriqué
 RENDER_HOURS = {6, 7, 8, 9, 10, 11, 13, 15, 17, 20}
 

@@ -2,7 +2,7 @@
 
 Secrets : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN ; GH_TOKEN pour lire les Releases.
   python3 scripts/publish_youtube.py --kind horoscope|other     -> publie 1 vidéo
-  python3 scripts/publish_youtube.py --kind schedule            -> envoie les 2 vidéos du jour, PROGRAMMÉES à 22:00 et 02:00
+  python3 scripts/publish_youtube.py --kind schedule            -> envoie les 2 vidéos du jour, PROGRAMMÉES vers 20:00 et 22:00
                                                                    (heure de Paris), comme les chaînes horreur et géo
   python3 scripts/publish_youtube.py --check                    -> vérifie juste l'accès
 Liste des vidéos déjà publiées : posted/youtube.txt.
@@ -15,7 +15,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio'
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
 SCHEDULED = 'posted/youtube-programmees.txt'  # « AAAA-MM-JJ nom » : vidéos programmées ce jour-là
-SLOTS = [(22, 0), (2, 0)]  # heure de Paris : vers 22:00 puis vers 02:00 (± 35 min selon le jour) = 16h et 20h à New York
+SLOTS = [(20, 0), (22, 0)]  # heure de Paris : vers 20:00 puis vers 22:00 (± 25 min selon le jour), Camille 2026-12-07
 ORDER = ['horoscope', 'each-sign', 'mystery', 'pov', 'portrait', 'top3', 'flags', 'month', 'ranking', 'about', 'tarot']  # séries d'abord (2026-12-07)
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
@@ -85,7 +85,7 @@ if KIND == 'schedule':
     when = dt.datetime.combine(today + dt.timedelta(days=1 if h < 12 else 0), dt.time(h, m), PARIS)
     # heure qui varie chaque jour (jamais pile 22:00 / 02:00) : plus naturel pour YouTube
     import random
-    when += dt.timedelta(minutes=random.Random(f'{today.isoformat()}-{n_today}').randint(-35, 35))
+    when += dt.timedelta(minutes=random.Random(f'{today.isoformat()}-{n_today}').randint(-25, 25))
     if when < dt.datetime.now(PARIS) + dt.timedelta(minutes=20):
         print('Créneau déjà passé, rien à programmer.')
         sys.exit(0)
