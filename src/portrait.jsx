@@ -333,14 +333,16 @@ const CONST = {
   aquarius: [[0, 100], [90, 40], [170, 110], [260, 50], [350, 120], [260, 250], [300, 420]],
   pisces: [[0, 0], [60, 140], [140, 300], [230, 440], [320, 300], [400, 250], [430, 320], [380, 380], [320, 300]],
 };
-const FinaleScene = ({ sc, v, t, fps, sign, signKey }) => {
+const FinaleScene = ({ sc, v, t, fps, sign, signKey, story = {} }) => {
   const ws = wordsOf(v, sc.id);
+  const nextTxt = story.next ? String(story.next).toUpperCase() : null;
+  const tn = nextTxt ? (ws.some((w) => norm(w.w).startsWith('tomorrow')) ? at(v, sc, 'tomorrow') : sc.start + 0.3) : 0;
   const tf = at(v, sc, 'follow', 1.1), to = ws.some((w) => norm(w.w) === 'one') ? at(v, sc, 'one') : lastWord(v, sc);
   const z = interpolate(t, [sc.start, sc.end], [1, 0.82], clamp);
   const crowdN = Math.floor(interpolate(t, [sc.start, to], [6, 60], clamp));
   const clicked = t >= tf + 0.25;
   const cur = interpolate(t, [tf - 0.45, tf + 0.2], [0, 1], clamp);
-  const stars = CONST[signKey] || (signKey ? Array.from({ length: 8 }).map((_, i) => [i * 55, Math.sin(i * 1.7) * 90 + i * 30]) : []);
+  const stars = nextTxt ? [] : CONST[signKey] || (signKey ? Array.from({ length: 8 }).map((_, i) => [i * 55, Math.sin(i * 1.7) * 90 + i * 30]) : []);
   const drawn = interpolate(t, [to - 0.1, to + 0.9], [0, stars.length], clamp);
   return (
     <>
@@ -367,6 +369,17 @@ const FinaleScene = ({ sc, v, t, fps, sign, signKey }) => {
           );
         })}
       </svg>
+      {nextTxt && t >= tn - 0.05 && (() => {
+        const k = pop(t, tn - 0.05, fps), glow = 0.75 + 0.25 * Math.sin((t - tn) * 6);
+        return (
+          <div style={{ position: 'absolute', left: 0, right: 0, top: 470, display: 'flex', justifyContent: 'center', opacity: k, transform: `scale(${0.6 + 0.4 * k})` }}>
+            <div style={{ textAlign: 'center', padding: '24px 46px 28px', borderRadius: 34, border: `4px solid ${PINK}`, background: 'rgba(255,79,200,0.16)', boxShadow: `0 0 ${50 * glow}px ${PINK}aa, inset 0 0 30px rgba(255,120,220,0.2)` }}>
+              <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: 10, color: 'rgba(240,220,255,0.85)', marginBottom: 10 }}>TO BE CONTINUED</div>
+              <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: nextTxt.length > 16 ? 50 : 60, letterSpacing: 2, whiteSpace: 'nowrap', color: '#fff', textShadow: `0 0 22px ${PINK}` }}>{nextTxt}</div>
+            </div>
+          </div>
+        );
+      })()}
       {/* bouton follow + curseur */}
       {t >= sc.start + 0.2 && (
         <div style={{ position: 'absolute', right: 70, top: 280, transform: `scale(${pop(t, sc.start + 0.2, fps) * (clicked ? 1 + 0.15 * Math.max(0, 1 - (t - tf - 0.25) * 5) : 1)})`, transformOrigin: 'right center', borderRadius: 40, padding: '18px 40px', fontFamily: MONO, fontSize: 36, letterSpacing: 5, color: clicked ? PINK2 : '#fff', background: clicked ? 'rgba(120,70,220,0.3)' : `linear-gradient(135deg, ${PINK}, #c25bff)`, border: `3px solid ${clicked ? PINK : 'rgba(255,220,250,0.9)'}`, boxShadow: `0 0 30px ${PINK}aa` }}>{clicked ? 'FOLLOWING ✓' : '+ FOLLOW'}</div>
@@ -910,6 +923,7 @@ export const Portrait = ({ v, story, voice }) => {
         ))}
         <AbsoluteFill style={{ filter: echo ? `blur(${echo * 2}px)` : undefined }}>{content}</AbsoluteFill>
       </AbsoluteFill>
+      {story.part && <div style={{ position: 'absolute', right: 60, top: 120, fontFamily: MONO, fontSize: 30, letterSpacing: 6, color: '#fff', padding: '10px 24px', borderRadius: 30, border: `3px solid ${PINK}`, background: 'rgba(255,79,200,0.22)', boxShadow: `0 0 24px ${PINK}88`, opacity: stageOn }}>PART {story.part}</div>}
       <Caption v={v} story={story} t={t} />
       <Audio src={staticFile(voice)} />
       {/* musique « cosmic » très légère (validée par Camille le 2026-12-01 : ~15 dB sous la voix) */}
@@ -929,16 +943,17 @@ export const PortraitCover = ({ story }) => {
   const sKey = ['each-sign', 'horoscope'].includes(story.variant) ? null : story.sign || (story.scenes.find((s) => s.sign) || {}).sign || null;
   const sign = sKey ? SIGNS[sKey] : null;
   const acc = new Set(story.scenes.flatMap((s) => s.accent || []).map(norm));
-  const title = String(story.title || '').toUpperCase();
+  const title = String(story.title || '').replace(/\s*\(part \d\)\s*/i, ' ').trim().toUpperCase();
   const words = title.split(/\s+/).filter(Boolean);
   const fs = title.length > 48 ? 70 : title.length > 32 ? 80 : 92;
   const variant = story.variant || 'portrait';
   const badge = { 'each-sign': 'ALL 12 SIGNS', ranking: 'TOP 3', pov: 'POV', horoscope: story.date || 'HOROSCOPE', flags: 'RED FLAG / GREEN FLAG', month: `${(story.month || '').toUpperCase()} BABIES` }[variant];
+  const badge2 = story.part ? `${badge ? badge.replace('ALL 12 SIGNS', 'EACH SIGN') + ' · ' : ''}PART ${story.part}` : badge;
   return (
     <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
       <Stage t={3} on={1} />
-      {badge && <div style={{ position: 'absolute', left: 0, right: 0, top: 230, display: 'flex', justifyContent: 'center' }}>
-        <div style={{ fontFamily: MONO, fontSize: 40, letterSpacing: 8, color: '#fff', padding: '14px 34px', borderRadius: 40, border: `3px solid ${PINK}`, background: 'rgba(255,79,200,0.2)', boxShadow: `0 0 30px ${PINK}88` }}>{badge}</div>
+      {badge2 && <div style={{ position: 'absolute', left: 0, right: 0, top: 230, display: 'flex', justifyContent: 'center' }}>
+        <div style={{ fontFamily: MONO, fontSize: 40, letterSpacing: 8, color: '#fff', padding: '14px 34px', borderRadius: 40, border: `3px solid ${PINK}`, background: 'rgba(255,79,200,0.2)', boxShadow: `0 0 30px ${PINK}88` }}>{badge2}</div>
       </div>}
       <div style={{ position: 'absolute', left: 70, right: 70, top: 1300, textAlign: 'center', fontFamily: DISPLAY, fontWeight: 900, fontSize: fs, lineHeight: 1.12 }}>
         {words.map((w, i) => {

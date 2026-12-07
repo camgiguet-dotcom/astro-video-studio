@@ -105,6 +105,45 @@ def check_portrait(story, name):
             errs.append(f"{sc['id']}: la scène wheel doit dire « comment »")
         if sc.get('scene') == 'finale' and 'follow' not in txt:
             errs.append(f"{sc['id']}: la scène finale doit dire « follow »")
+    # séries en 2 parties (objectif abonnés, 2026-12-07)
+    part = story.get('part')
+    if part is not None:
+        if part not in (1, 2):
+            errs.append('part doit valoir 1 ou 2')
+        for k in ('series', 'date'):
+            if not story.get(k):
+                errs.append(f'{k} manquant (série en 2 parties)')
+        vsigns = [sc.get('sign') for sc in story['scenes'] if sc.get('scene') == 'vignette']
+        if variant == 'each-sign':
+            want = SIGNS[:6] if part == 1 else SIGNS[6:]
+            if vsigns != want:
+                errs.append(f"each-sign partie {part} : vignettes attendues {', '.join(want)}")
+        if variant == 'ranking':
+            slots = [sc for sc in story['scenes'] if sc.get('scene') == 'slot']
+            if part == 1:
+                rv = story.get('reveal') or {}
+                if slots:
+                    errs.append('mystery partie 1 : pas de scène slot, le n°1 reste secret')
+                if rv.get('sign') not in SIGNS or rv.get('fake') not in SIGNS:
+                    errs.append('mystery partie 1 : "reveal": {"sign", "fake"} obligatoire (le n°1 de demain)')
+                if story.get('rank3') not in SIGNS or story.get('rank2') not in SIGNS:
+                    errs.append('mystery partie 1 : "rank3" et "rank2" obligatoires à la racine')
+                if rv.get('sign') and any(rv['sign'] in re.sub(r"[^a-z ]", ' ', sc['text'].lower()).split() for sc in story['scenes']):
+                    errs.append('mystery partie 1 : le n°1 ne doit PAS être prononcé')
+            elif not slots:
+                errs.append('mystery partie 2 : la scène slot (le n°1) est obligatoire')
+        fin = ' '.join(sc['text'].lower() for sc in story['scenes'] if sc.get('scene') == 'finale')
+        if True:  # toute vidéo d'une série annonce demain
+            if not story.get('next') or len(story['next']) > 22:
+                errs.append('"next" obligatoire en partie 1 (texte de la carte de fin, 22 caractères max, ex. « PART 2 TOMORROW »)')
+            if 'tomorrow' not in fin:
+                errs.append('la scène finale doit dire « tomorrow »')
+    elif story.get('date'):  # nouvelles histoires (depuis 2026-12-07) : la fin annonce demain
+        fin = ' '.join(sc['text'].lower() for sc in story['scenes'] if sc.get('scene') == 'finale')
+        if not story.get('next') or len(story['next']) > 22:
+            errs.append('"next" obligatoire (carte de fin, 22 caractères max)')
+        if 'tomorrow' not in fin:
+            errs.append('la scène finale doit dire « tomorrow » (raison de s\'abonner)')
     # durée visée 25-35 s : la voix finale dit ~3,1 mots/s
     nw = sum(len(re.findall(r"[A-Za-z0-9']+", sc['text'])) for sc in story['scenes'])
     if not name.startswith(('test-', 'stories/queue/test-')) and 'test-' not in name and not story.get('allow_short') and not 80 <= nw <= 115:

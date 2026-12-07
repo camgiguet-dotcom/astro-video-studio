@@ -1,0 +1,134 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "forgive",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-08",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "taurus",
+ "rank2": "cancer",
+ "reveal": {
+  "sign": "scorpio",
+  "fake": "capricorn"
+ },
+ "title": "The 3 signs who never forgive (part 1)",
+ "caption": "The 3 signs who never forgive 🔒 Number 1 drops tomorrow. Guess it in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "These three signs never forgive. Only two today.",
+   "accent": [
+    "never",
+    "forgive"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Number three, Taurus. They stay calm, they smile, and they remove you from their life without a word.",
+   "accent": [
+    "taurus",
+    "remove"
+   ],
+   "beats": [
+    "calm",
+    "remove"
+   ],
+   "say": [
+    "REMOVED"
+   ],
+   "rank": 3
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "taurus",
+   "rank": 3,
+   "prop": "door",
+   "text": "You can say sorry ten times. The door is already closed.",
+   "accent": [
+    "sorry",
+    "closed"
+   ],
+   "beats": [
+    "sorry",
+    "closed"
+   ],
+   "say": [
+    "SORRY",
+    "CLOSED",
+    "OPEN"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Number two, Cancer. They say they forgive you. But they remember the date, the time, and what you were wearing.",
+   "accent": [
+    "cancer",
+    "remember"
+   ],
+   "beats": [
+    "forgive",
+    "remember"
+   ],
+   "say": [
+    "I remember"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "cancer",
+   "rank": 2,
+   "prop": "playlist",
+   "text": "Five years later, one song comes on, and they're mad again.",
+   "accent": [
+    "mad"
+   ],
+   "beats": [
+    "song",
+    "mad"
+   ],
+   "say": [
+    "our song",
+    "why",
+    "still mad"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S SCORPIO RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Number one is revealed tomorrow. Follow, so you don't miss it.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

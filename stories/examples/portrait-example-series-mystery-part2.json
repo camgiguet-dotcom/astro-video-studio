@@ -1,0 +1,115 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "forgive",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-09",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The 3 signs who never forgive (part 2)",
+ "caption": "Part 2: the sign who never forgives 🔒 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Yesterday, number three was Taurus, number two was Cancer. Now, number one.",
+   "accent": [
+    "one"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "scorpio",
+   "fake": "capricorn",
+   "text": "And number one is Capricorn? Wait. Change of mind. It's Scorpio.",
+   "accent": [
+    "change",
+    "scorpio"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio doesn't get angry. They get quiet. And they never forget what you did.",
+   "accent": [
+    "quiet",
+    "forget"
+   ],
+   "beats": [
+    "quiet",
+    "forget"
+   ],
+   "say": [
+    "NOTED"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "block",
+   "text": "You think it's over. It's over for you. Not for them.",
+   "accent": [
+    "over",
+    "them"
+   ],
+   "beats": [
+    "over",
+    "them"
+   ],
+   "say": [
+    "blocked forever"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "rank": 1,
+   "prop": "night",
+   "text": "Three a.m., they are still replaying it in their head, planning the perfect comeback.",
+   "accent": [
+    "comeback"
+   ],
+   "beats": [
+    "replaying",
+    "comeback"
+   ],
+   "say": [
+    "ROUND 2"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. SCORPIO."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "A new top three starts tomorrow. Follow, and guess number one first.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

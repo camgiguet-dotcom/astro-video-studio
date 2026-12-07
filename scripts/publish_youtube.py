@@ -16,7 +16,7 @@ START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
 SCHEDULED = 'posted/youtube-programmees.txt'  # « AAAA-MM-JJ nom » : vidéos programmées ce jour-là
 SLOTS = [(22, 0), (2, 0)]  # heure de Paris : 22:00 puis 02:00 (le lendemain) = 16h et 20h à New York
-ORDER = ['horoscope', 'portrait', 'mystery', 'top3', 'pov', 'flags', 'month', 'each-sign', 'ranking', 'about', 'tarot']
+ORDER = ['horoscope', 'each-sign', 'mystery', 'pov', 'portrait', 'top3', 'flags', 'month', 'ranking', 'about', 'tarot']  # séries d'abord (2026-12-07)
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
 

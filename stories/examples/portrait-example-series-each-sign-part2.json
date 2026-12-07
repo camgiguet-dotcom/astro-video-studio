@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "miss-you",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-09",
+ "part": 2,
+ "next": "NEW SERIES TOMORROW",
+ "title": "What each sign does when they miss you (part 2)",
+ "caption": "Part 2: what each sign does when they miss you 💭 Libra to Pisces. Part 1 is on our page.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Part two. What each sign does when they miss you. Libra to Pisces.",
+   "accent": [
+    "miss",
+    "two"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra asks your friends how you're doing, very casually, three times.",
+   "accent": [
+    "libra",
+    "casually"
+   ],
+   "beats": [
+    "asks",
+    "casually"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio checks your profile every hour and never leaves a single like.",
+   "accent": [
+    "scorpio",
+    "never"
+   ],
+   "beats": [
+    "checks",
+    "never"
+   ],
+   "say": [
+    "SEEN"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a trip to forget you, then sends you the pictures.",
+   "accent": [
+    "sagittarius",
+    "pictures"
+   ],
+   "beats": [
+    "trip",
+    "pictures"
+   ],
+   "say": [
+    "ESCAPE PLAN"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn works late every night so they don't have time to feel it.",
+   "accent": [
+    "capricorn",
+    "feel"
+   ],
+   "beats": [
+    "works",
+    "feel"
+   ],
+   "say": [
+    "BUSY"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius says they're fine alone, then shows up at your door.",
+   "accent": [
+    "aquarius",
+    "door"
+   ],
+   "beats": [
+    "fine",
+    "door"
+   ],
+   "say": [
+    "ALONE",
+    "HERE",
+    "GONE"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "Pisces writes you a long letter at three a.m. and never sends it.",
+   "accent": [
+    "pisces",
+    "never"
+   ],
+   "beats": [
+    "letter",
+    "never"
+   ],
+   "say": [
+    "unsent"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "A new series starts tomorrow. Follow, and you won't miss one.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

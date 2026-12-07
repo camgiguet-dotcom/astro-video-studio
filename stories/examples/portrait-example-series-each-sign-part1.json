@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "miss-you",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-08",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when they miss you (part 1)",
+ "caption": "What each sign does when they miss you 💭 Part 1. Your sign isn't here? Part 2 tomorrow.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "Here's what each sign does when they miss you. Part one.",
+   "accent": [
+    "miss",
+    "one"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries gets angry at you for being gone, then texts you first anyway.",
+   "accent": [
+    "aries",
+    "angry"
+   ],
+   "beats": [
+    "angry",
+    "texts"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "playlist",
+   "text": "Taurus replays your voice notes in bed and pretends they're over it.",
+   "accent": [
+    "taurus",
+    "voice"
+   ],
+   "beats": [
+    "replays",
+    "pretends"
+   ],
+   "say": [
+    "your voice note",
+    "again",
+    "3:12"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini sends you a random meme at midnight. It's never about the meme.",
+   "accent": [
+    "gemini",
+    "never"
+   ],
+   "beats": [
+    "meme",
+    "never"
+   ],
+   "say": [
+    "lol look",
+    "this is us",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer rereads your old messages until they cry a little.",
+   "accent": [
+    "cancer",
+    "cry"
+   ],
+   "beats": [
+    "rereads",
+    "cry"
+   ],
+   "say": [
+    "miss you too"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo posts a photo looking amazing, just to make sure you see it.",
+   "accent": [
+    "leo",
+    "see"
+   ],
+   "beats": [
+    "posts",
+    "see"
+   ],
+   "say": [
+    "DID THEY SEE IT?"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo makes a list of every reason to stop missing you. It doesn't work.",
+   "accent": [
+    "virgo",
+    "work"
+   ],
+   "beats": [
+    "list",
+    "work"
+   ],
+   "say": [
+    "WHY I'M FINE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Your sign isn't here yet? Comment it below.",
+   "accent": [
+    "comment"
+   ],
+   "bubble": "WHERE IS SCORPIO"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Libra to Pisces is tomorrow. Follow so you don't miss part two.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
