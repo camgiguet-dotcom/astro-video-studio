@@ -14,16 +14,16 @@
  "date": "2026-12-08",
  "part": 1,
  "next": "PART 2 TOMORROW",
- "title": "What each sign does when they miss you (part 1)",
- "caption": "What each sign does when they miss you 💭 Part 1. Your sign isn't here? Part 2 tomorrow.",
+ "title": "What each sign does when they miss you",
+ "caption": "What each sign does when they miss you 💭 Virgo's is the worst. Which one are you?",
  "scenes": [
   {
    "id": "h",
    "scene": "intro12",
-   "text": "Here's what each sign does when they miss you. Part one.",
+   "text": "What each sign does when they miss you. Virgo's is the worst.",
    "accent": [
     "miss",
-    "one"
+    "worst"
    ]
   },
   {
@@ -138,16 +138,17 @@
   {
    "id": "c",
    "scene": "wheel",
-   "text": "Your sign isn't here yet? Comment it below.",
+   "text": "Which one is you? Comment your sign.",
    "accent": [
+    "you",
     "comment"
    ],
-   "bubble": "WHERE IS SCORPIO"
+   "bubble": "TAURUS. GUILTY."
   },
   {
    "id": "f",
    "scene": "finale",
-   "text": "Libra to Pisces is tomorrow. Follow so you don't miss part two.",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
    "accent": [
     "follow",
     "tomorrow"

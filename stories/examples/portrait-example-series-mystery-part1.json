@@ -20,16 +20,16 @@
   "sign": "scorpio",
   "fake": "capricorn"
  },
- "title": "The 3 signs who never forgive (part 1)",
- "caption": "The 3 signs who never forgive 🔒 Number 1 drops tomorrow. Guess it in the comments.",
+ "title": "The 3 signs who never forgive",
+ "caption": "The 3 signs who never forgive 🔒 Guess number 1 in the comments.",
  "scenes": [
   {
    "id": "h",
    "scene": "podium",
-   "text": "These three signs never forgive. Only two today.",
+   "text": "Three signs never forgive you. Number two will scare you.",
    "accent": [
     "never",
-    "forgive"
+    "scare"
    ]
   },
   {
@@ -124,7 +124,7 @@
   {
    "id": "f",
    "scene": "finale",
-   "text": "Number one is revealed tomorrow. Follow, so you don't miss it.",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
    "accent": [
     "follow",
     "tomorrow"

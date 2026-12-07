@@ -923,7 +923,6 @@ export const Portrait = ({ v, story, voice }) => {
         ))}
         <AbsoluteFill style={{ filter: echo ? `blur(${echo * 2}px)` : undefined }}>{content}</AbsoluteFill>
       </AbsoluteFill>
-      {story.part && <div style={{ position: 'absolute', right: 60, top: 120, fontFamily: MONO, fontSize: 30, letterSpacing: 6, color: '#fff', padding: '10px 24px', borderRadius: 30, border: `3px solid ${PINK}`, background: 'rgba(255,79,200,0.22)', boxShadow: `0 0 24px ${PINK}88`, opacity: stageOn }}>PART {story.part}</div>}
       <Caption v={v} story={story} t={t} />
       <Audio src={staticFile(voice)} />
       {/* musique « cosmic » très légère (validée par Camille le 2026-12-01 : ~15 dB sous la voix) */}
@@ -948,7 +947,7 @@ export const PortraitCover = ({ story }) => {
   const fs = title.length > 48 ? 70 : title.length > 32 ? 80 : 92;
   const variant = story.variant || 'portrait';
   const badge = { 'each-sign': 'ALL 12 SIGNS', ranking: 'TOP 3', pov: 'POV', horoscope: story.date || 'HOROSCOPE', flags: 'RED FLAG / GREEN FLAG', month: `${(story.month || '').toUpperCase()} BABIES` }[variant];
-  const badge2 = story.part ? `${badge ? badge.replace('ALL 12 SIGNS', 'EACH SIGN') + ' · ' : ''}PART ${story.part}` : badge;
+  const badge2 = story.part && variant === 'each-sign' ? 'EACH SIGN' : badge;  // jamais de « PART » sur la miniature (Camille, 2026-12-07)
   return (
     <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
       <Stage t={3} on={1} />

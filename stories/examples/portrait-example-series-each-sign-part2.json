@@ -14,16 +14,16 @@
  "date": "2026-12-09",
  "part": 2,
  "next": "NEW SERIES TOMORROW",
- "title": "What each sign does when they miss you (part 2)",
- "caption": "Part 2: what each sign does when they miss you 💭 Libra to Pisces. Part 1 is on our page.",
+ "title": "What each sign does when they miss you",
+ "caption": "What each sign does when they miss you 💭 Pisces' is heartbreaking. Which one are you?",
  "scenes": [
   {
    "id": "h",
    "scene": "intro12",
-   "text": "Part two. What each sign does when they miss you. Libra to Pisces.",
+   "text": "What each sign does when they miss you. Wait for Pisces.",
    "accent": [
     "miss",
-    "two"
+    "pisces"
    ]
   },
   {
@@ -146,7 +146,7 @@
   {
    "id": "f",
    "scene": "finale",
-   "text": "A new series starts tomorrow. Follow, and you won't miss one.",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
    "accent": [
     "follow",
     "tomorrow"

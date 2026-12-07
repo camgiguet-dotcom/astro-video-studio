@@ -14,15 +14,16 @@
  "date": "2026-12-09",
  "part": 2,
  "next": "NEW TOP 3 TOMORROW",
- "title": "The 3 signs who never forgive (part 2)",
- "caption": "Part 2: the sign who never forgives 🔒 Did you guess right?",
+ "title": "The sign who never forgives",
+ "caption": "The sign who never forgives 🔒 Did you guess right?",
  "scenes": [
   {
    "id": "h",
    "scene": "podium",
-   "text": "Yesterday, number three was Taurus, number two was Cancer. Now, number one.",
+   "text": "One sign never forgives. And trust me, you've already hurt one.",
    "accent": [
-    "one"
+    "never",
+    "hurt"
    ]
   },
   {
@@ -105,7 +106,7 @@
   {
    "id": "f",
    "scene": "finale",
-   "text": "A new top three starts tomorrow. Follow, and guess number one first.",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
    "accent": [
     "follow",
     "tomorrow"

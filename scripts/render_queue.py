@@ -133,6 +133,13 @@ def check_portrait(story, name):
             elif not slots:
                 errs.append('mystery partie 2 : la scène slot (le n°1) est obligatoire')
         fin = ' '.join(sc['text'].lower() for sc in story['scenes'] if sc.get('scene') == 'finale')
+        # Camille : on ne parle JAMAIS de partie avant la toute fin (ça fait fuir), ni dans le titre / la légende
+        for sc in story['scenes']:
+            if sc.get('scene') != 'finale' and re.search(r"\b(part|parts|yesterday|tomorrow|series|episode)\b", sc['text'].lower()):
+                errs.append(f"{sc['id']}: ne jamais parler de partie / hier / demain avant la scène finale")
+        for k in ('title', 'caption'):
+            if re.search(r"\b(part|parts|series|episode)\b", str(story.get(k, '')).lower()):
+                errs.append(f"{k} : ne jamais écrire « part » (ça fait fuir)")
         if True:  # toute vidéo d'une série annonce demain
             if not story.get('next') or len(story['next']) > 22:
                 errs.append('"next" obligatoire en partie 1 (texte de la carte de fin, 22 caractères max, ex. « PART 2 TOMORROW »)')

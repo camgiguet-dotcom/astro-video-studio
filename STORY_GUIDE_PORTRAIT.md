@@ -2,24 +2,27 @@
 
 Planning (Camille, 2026-12-07) : **OBJECTIF N°1 = GAGNER DES ABONNÉS.** 4 vidéos par jour, liste donnée par `python3 scripts/pick_concepts.py` (la suivre À LA LETTRE). Anglais uniquement. **ARRÊTÉS : horoscope, top3, flags, tarot, about, compatibilité.**
 
-## SÉRIES EN 2 PARTIES (le plus important)
-Le but : que la personne s'abonne pour voir la suite. On ne donne JAMAIS tout dans une seule vidéo.
-- **each-sign partie 1** (`"part": 1`) : intro12 → 6 vignettes aries, taurus, gemini, cancer, leo, virgo (10 à 14 mots chacune) → wheel (« Your sign isn't here yet? Comment it below. ») → finale qui dit « tomorrow » et « follow » (« Libra to Pisces is tomorrow. Follow so you don't miss part two. »). `"next": "PART 2 TOMORROW"`.
-- **each-sign partie 2** (le lendemain, même thème, même `series`) : intro12 (« Part two. What each sign does when … Libra to Pisces. ») → 6 vignettes libra → pisces → wheel → finale (« A new series starts tomorrow. Follow, and you won't miss one. »).
-- **mystery partie 1** : podium (« These three signs … Only two today. ») → n°3 en 2 vignettes (rank 3) → n°2 en 2 vignettes (rank 2) → PAS de slot, le n°1 n'est JAMAIS prononcé → wheel (« So who is number one? Comment your guess. ») → finale (« Number one is revealed tomorrow. Follow, so you don't miss it. »). À la racine : `"rank3"`, `"rank2"`, `"reveal": {"sign": <n°1>, "fake": <faux>}` (signes de `pick_signs.py`), `"next": "NUMBER 1 TOMORROW"`.
-- **mystery partie 2** (le lendemain) : podium (« Yesterday, number three was X, number two was Y. Now, number one. ») → slot (sign/fake = le `reveal` d'hier) → 3 vignettes rank 1 → wheel (« Did you guess right? Comment your sign. ») → finale (« A new top three starts tomorrow. Follow, and guess number one first. »).
-- Champs racine OBLIGATOIRES pour une série : `"part"`, `"series"` (slug du thème, identique dans les 2 parties), `"date"` (AAAA-MM-JJ du jour). Fichiers : `each-sign-<slug>-part1.json` / `-part2.json`, `mystery-<nnn>-<slug>-part1.json` / `-part2.json`.
-- Titres et légendes : « (part 1) » / « (part 2) » dans le titre ; légende de la partie 1 = « … Part 2 tomorrow. », de la partie 2 = « … Part 1 is on our page. ».
+## RÈGLE D'OR (Camille, 2026-12-07) : JAMAIS « PART » AVANT LA TOUTE FIN
+Annoncer « part 1 », « part 2 », « yesterday », « tomorrow » au début ou au milieu fait FUIR les gens. Personne ne veut regarder une « partie 1 ».
+- Le titre, la légende et TOUTES les scènes sauf la finale n'ont JAMAIS les mots part / yesterday / tomorrow / series / episode (le validateur refuse).
+- La vidéo commence TOUJOURS par un ÉNORME hook qui ouvre une curiosité payée seulement à la fin : « What each sign does when they miss you. Virgo's is the worst. » (on attend Virgo = le dernier) ; « Three signs never forgive you. Number two will scare you. » ; « One sign never forgives. And trust me, you've already hurt one. »
+- La suite n'est annoncée QUE dans la scène finale, en une phrase : « Your sign isn't here? Follow, and I'll see you tomorrow for the other half. » / « Want to know number one? Follow, and I'll see you tomorrow. »
+
+## SÉRIES EN 2 JOURS (en coulisses : le spectateur ne le voit qu'à la fin)
+- **each-sign jour 1** (`"part": 1`) : intro12 (hook qui nomme le DERNIER signe montré, virgo : « … Virgo's is the worst. ») → 6 vignettes aries, taurus, gemini, cancer, leo, virgo (10 à 14 mots chacune) → wheel (« Which one is you? Comment your sign. ») → finale (« Your sign isn't here? Follow, and I'll see you tomorrow for the other half. »). `"next": "PART 2 TOMORROW"` (carte affichée seulement à la fin).
+- **each-sign jour 2** (`"part": 2`, même thème, même `series`) : intro12 (même titre, hook sur le dernier signe : « … Wait for Pisces. ») → 6 vignettes libra → pisces → wheel → finale (« Want a new one? Follow, and I'll see you tomorrow. »). Elle doit marcher SEULE, sans avoir vu la veille.
+- **mystery jour 1** : podium (hook : « Three signs never forgive you. Number two will scare you. ») → n°3 en 2 vignettes (rank 3) → n°2 en 2 vignettes (rank 2) → PAS de slot, le n°1 n'est JAMAIS prononcé → wheel (« So who is number one? Comment your guess. ») → finale (« Want to know number one? Follow, and I'll see you tomorrow. »). À la racine : `"rank3"`, `"rank2"`, `"reveal": {"sign": <n°1>, "fake": <faux>}` (signes de `pick_signs.py`), `"next": "NUMBER 1 TOMORROW"`.
+- **mystery jour 2** : podium (hook, SANS parler d'hier : « One sign never forgives. And trust me, you've already hurt one. ») → slot (sign/fake = le `reveal` d'hier) → 3 vignettes rank 1 → wheel (« Did you guess right? Comment your sign. ») → finale (« Want the next top three? Follow, and I'll see you tomorrow. »).
+- Champs racine OBLIGATOIRES : `"part"`, `"series"` (slug du thème, identique les 2 jours), `"date"` (AAAA-MM-JJ du jour). Fichiers : `each-sign-<slug>-part1.json` / `-part2.json`, `mystery-<nnn>-<slug>-part1.json` / `-part2.json` (le nom de fichier n'est jamais montré).
+- Titres et légendes : normaux, SANS « part » (ex. « What each sign does when they miss you »). La légende reprend le hook (« Virgo's is the worst. Which one are you? »).
 - Modèles EXACTS : `stories/examples/portrait-example-series-*.json`.
 
-## FIN DE CHAQUE VIDÉO = RAISON DE S'ABONNER
-Toute vidéo (série ou non) a `"date"` et un champ `"next"` (≤ 22 caractères, affiché en grand « TO BE CONTINUED ») et sa finale dit « tomorrow » + « follow » :
-- pov : `"next": "TOMORROW: <SIGNE>"` (le signe de demain est donné par pick_concepts) ; finale « Tomorrow, dating a <Signe>. Follow so you don't miss it. »
-- portrait : `"next": "YOUR SIGN IS NEXT"` ; finale « Tomorrow, another sign gets exposed. Follow, yours might be next. »
-- month : `"next": "YOUR MONTH IS NEXT"` ; finale « Your birth month could be tomorrow. Follow so you don't miss it. »
-Plus jamais de « follow for more » tout seul : on promet toujours quelque chose de précis pour demain.
-Modèles à imiter EXACTEMENT (forme JSON) : `stories/examples/portrait-*.json`.
-Analyse du modèle viral : `research/` n'est pas dans le dépôt ; retenir les règles ci-dessous.
+## FIN DE CHAQUE VIDÉO = RAISON DE S'ABONNER (uniquement dans la scène finale)
+Toute vidéo a `"date"` et `"next"` (≤ 22 caractères, carte « TO BE CONTINUED » affichée à la fin) et sa finale dit « follow » + « tomorrow » :
+- pov : `"next": "TOMORROW: <SIGNE>"` (signe de demain donné par pick_concepts) ; finale « Dating a <Signe> is tomorrow. Follow, and I'll see you there. »
+- portrait : `"next": "YOUR SIGN IS NEXT"` ; finale « Want your sign? Follow, and I'll see you tomorrow. »
+- month : `"next": "YOUR MONTH IS NEXT"` ; finale « Want your month? Follow, and I'll see you tomorrow. »
+Plus jamais de « follow for more » tout seul.
 
 ## Ce qui fait marcher ce format (mesuré sur @mindloop65, 1,1M vues)
 - Accroche-contradiction dès les 3 premiers mots : « Scorpios don't trust you yet. They're studying you. »
