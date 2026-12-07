@@ -35,7 +35,7 @@ def part1_of_yesterday(variant):
 
 def pov_sign(d):
     """Signe du POV d'un jour donné : on tourne dans l'ordre du zodiaque (permet d'annoncer celui de demain)."""
-    return SIGNS[dt.date.fromisoformat(d).toordinal() % 12]
+    return SIGNS[(dt.date.fromisoformat(d).toordinal() + 4) % 12]  # 08/12 = libra (suite du pov virgo du 07/12)
 
 
 lines = []
