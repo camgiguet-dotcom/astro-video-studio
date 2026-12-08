@@ -65,6 +65,9 @@ for repo, wf, body in jobs:
             print(f'{repo.split("/")[1]} {wf} déclenché ✓ ({hour}h UTC)')
             break
         except Exception as e:
+            if repo == KARTO:  # Kartograf = simple secours (il publie tout seul) : un refus ne doit jamais faire planter l'astro
+                print(f'kartograph-studio {wf} non lancé ({e}) : secours facultatif, ignoré')
+                break
             print(f'{repo.split("/")[1]} {wf} essai {attempt + 1} raté : {e}')
             time.sleep(20 * (attempt + 1))
     else:
