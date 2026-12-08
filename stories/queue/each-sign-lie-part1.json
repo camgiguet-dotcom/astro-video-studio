@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "lie",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when they lie",
+ "caption": "What each sign does when they lie 🤥 Virgo's is impossible to miss. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they lie. Virgo's is impossible to miss.",
+   "accent": [
+    "lie",
+    "impossible"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries lies loudly, then gets mad when you don't believe them.",
+   "accent": [
+    "aries",
+    "mad"
+   ],
+   "beats": [
+    "lies",
+    "mad"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus goes completely silent and stares at one spot on the wall.",
+   "accent": [
+    "taurus",
+    "silent"
+   ],
+   "beats": [
+    "silent",
+    "wall"
+   ],
+   "say": [
+    "BUSTED"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini tells a story so detailed, even they start believing it.",
+   "accent": [
+    "gemini",
+    "detailed"
+   ],
+   "beats": [
+    "story",
+    "believing"
+   ],
+   "say": [
+    "so then a dog",
+    "wait, what dog?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "fine",
+   "text": "Cancer says I'm fine, with a smile that's slowly cracking.",
+   "accent": [
+    "cancer",
+    "cracking"
+   ],
+   "beats": [
+    "says",
+    "cracking"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "eye",
+   "text": "Leo lies with total confidence. You almost want to applaud.",
+   "accent": [
+    "leo",
+    "applaud"
+   ],
+   "beats": [
+    "confidence",
+    "applaud"
+   ],
+   "say": [
+    "CONVINCING"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo can't lie. They over-explain, blush, and fix their hair.",
+   "accent": [
+    "virgo",
+    "blush"
+   ],
+   "beats": [
+    "explain",
+    "hair"
+   ],
+   "say": [
+    "EXCUSES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "I'M A LEO. SORRY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-08"
+}

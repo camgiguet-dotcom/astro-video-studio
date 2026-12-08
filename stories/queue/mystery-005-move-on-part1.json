@@ -1,0 +1,134 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "move-on",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "virgo",
+ "rank2": "cancer",
+ "reveal": {
+  "sign": "pisces",
+  "fake": "aquarius"
+ },
+ "title": "The 3 signs who never truly move on",
+ "caption": "The 3 signs who never truly move on 💔 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs never truly move on. Number two will surprise you.",
+   "accent": [
+    "never",
+    "surprise"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "virgo",
+   "rank": 3,
+   "prop": "list",
+   "text": "Number three, Virgo. They move on in public, and analyze everything in private.",
+   "accent": [
+    "virgo",
+    "analyze"
+   ],
+   "beats": [
+    "public",
+    "analyze"
+   ],
+   "say": [
+    "WHAT WENT WRONG"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "virgo",
+   "rank": 3,
+   "prop": "eye",
+   "text": "Their friends say they're fine. Their notes app says otherwise, in all caps.",
+   "accent": [
+    "fine",
+    "otherwise"
+   ],
+   "beats": [
+    "fine",
+    "notes"
+   ],
+   "say": [
+    "EVIDENCE"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "cancer",
+   "rank": 2,
+   "prop": "block",
+   "text": "Number two, Cancer. They block you, miss you, then check your profile.",
+   "accent": [
+    "cancer",
+    "profile"
+   ],
+   "beats": [
+    "block",
+    "profile"
+   ],
+   "say": [
+    "CURIOUS"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "cancer",
+   "rank": 2,
+   "prop": "playlist",
+   "text": "Years later, one song plays, and they're crying in a grocery store.",
+   "accent": [
+    "song",
+    "crying"
+   ],
+   "beats": [
+    "song",
+    "crying"
+   ],
+   "say": [
+    "our song",
+    "aisle five",
+    "why now",
+    "still"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S SCORPIO, RIGHT?"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-08"
+}

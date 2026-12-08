@@ -1,0 +1,136 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "libra",
+ "next": "TOMORROW: SCORPIO",
+ "title": "POV: you're best friends with a Libra",
+ "caption": "POV: you're best friends with a Libra ♎ Tag your Libra",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're best friends with a Libra.",
+   "accent": [
+    "libra"
+   ],
+   "beats": [
+    "best"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send you ten dinner options, then ask what you think.",
+   "accent": [
+    "ten",
+    "think"
+   ],
+   "beats": [
+    "options",
+    "think"
+   ],
+   "say": [
+    "1. sushi?",
+    "or tacos? or...",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They remember your coffee order, your allergies, and your mom's birthday.",
+   "accent": [
+    "remember",
+    "birthday"
+   ],
+   "beats": [
+    "coffee",
+    "birthday"
+   ],
+   "say": [
+    "REMEMBERED"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "When you two fight, they somehow make both sides sound completely right.",
+   "accent": [
+    "fight",
+    "both"
+   ],
+   "beats": [
+    "fight",
+    "right"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They'll quietly judge your ex, and never say it out loud.",
+   "accent": [
+    "judge",
+    "quietly"
+   ],
+   "beats": [
+    "judge",
+    "loud"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "But ask what they want, and suddenly it's, I don't mind.",
+   "accent": [
+    "want",
+    "mind"
+   ],
+   "beats": [
+    "want",
+    "mind"
+   ],
+   "say": [
+    "THEIR OPINION",
+    "MISSING",
+    "HERE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Libras, comment if this is you. Be honest.",
+   "accent": [
+    "libras",
+    "comment"
+   ],
+   "bubble": "I DON'T MIND"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Scorpio is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-08"
+}

@@ -1,0 +1,142 @@
+{
+ "format": "portrait",
+ "variant": "month",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "month": "august",
+ "day": 17,
+ "next": "YOUR MONTH IS NEXT",
+ "title": "August babies look confident, but secretly need this",
+ "caption": "August babies, is this you? 🌙 Comment your birthday",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "August babies look confident, and secretly need one compliment to survive.",
+   "accent": [
+    "august",
+    "compliment"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They rehearse every text three times, then send it like it's nothing.",
+   "accent": [
+    "rehearse",
+    "nothing"
+   ],
+   "beats": [
+    "rehearse",
+    "nothing"
+   ],
+   "say": [
+    "hey. no big deal",
+    "typing...",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They laugh the loudest at parties, then lie awake at three a.m.",
+   "accent": [
+    "laugh",
+    "awake"
+   ],
+   "beats": [
+    "laugh",
+    "awake"
+   ],
+   "say": [
+    "haha"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "labels",
+   "text": "People call them dramatic, proud, intense.",
+   "accent": [
+    "dramatic",
+    "proud",
+    "intense"
+   ],
+   "labels": [
+    "dramatic",
+    "proud",
+    "intense"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just want to be chosen, on purpose, every single day.",
+   "accent": [
+    "chosen",
+    "day"
+   ],
+   "beats": [
+    "chosen",
+    "day"
+   ],
+   "say": [
+    "CHOSEN"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "Say one kind thing, and they will remember it for years.",
+   "accent": [
+    "kind",
+    "years"
+   ],
+   "beats": [
+    "kind",
+    "years"
+   ],
+   "say": [
+    "KIND THINGS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "August babies, comment your birthday.",
+   "accent": [
+    "august",
+    "birthday"
+   ],
+   "bubble": "AUGUST 17"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your month? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-08"
+}
