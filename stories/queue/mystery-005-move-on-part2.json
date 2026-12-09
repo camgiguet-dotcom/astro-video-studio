@@ -1,0 +1,121 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "move-on",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who never truly moves on",
+ "caption": "The sign who never truly moves on \ud83d\udc94 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign never truly moves on. And you have probably dated one.",
+   "accent": [
+    "never",
+    "dated"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "pisces",
+   "fake": "aquarius",
+   "text": "And number one is Aquarius? Wait. Change of mind. It's Pisces.",
+   "accent": [
+    "change",
+    "pisces"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "pisces",
+   "rank": 1,
+   "prop": "playlist",
+   "text": "Pisces keeps your old playlist, and plays it every single time it rains.",
+   "accent": [
+    "pisces",
+    "rains"
+   ],
+   "beats": [
+    "playlist",
+    "rains"
+   ],
+   "say": [
+    "our songs",
+    "rainy day",
+    "still here"
+   ]
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "pisces",
+   "rank": 1,
+   "prop": "phone",
+   "text": "They type a long message to you at midnight, then delete every word.",
+   "accent": [
+    "message",
+    "delete"
+   ],
+   "beats": [
+    "message",
+    "delete"
+   ],
+   "say": [
+    "I miss you",
+    "...",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "pisces",
+   "rank": 1,
+   "prop": "heart",
+   "text": "Years later, they still hope you'll text them back, just once, for old times.",
+   "accent": [
+    "years",
+    "hope"
+   ],
+   "beats": [
+    "years",
+    "hope"
+   ],
+   "say": [
+    "HOPE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "I KNEW IT. PISCES."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-09"
+}

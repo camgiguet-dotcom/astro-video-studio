@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "lie",
+ "part": 2,
+ "next": "NEW SERIES TOMORROW",
+ "title": "What each sign does when they lie",
+ "caption": "What each sign does when they lie \ud83e\udd25 Pisces is the sneakiest. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they lie. Wait for Pisces, it's the sneakiest.",
+   "accent": [
+    "lie",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra lies to keep the peace, then feels guilty for three whole days.",
+   "accent": [
+    "libra",
+    "guilty"
+   ],
+   "beats": [
+    "peace",
+    "guilty"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio looks you dead in the eyes and never blinks once.",
+   "accent": [
+    "scorpio",
+    "blinks"
+   ],
+   "beats": [
+    "eyes",
+    "blinks"
+   ],
+   "say": [
+    "POKER FACE"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius says they're on their way, while still standing in the shower.",
+   "accent": [
+    "sagittarius",
+    "shower"
+   ],
+   "beats": [
+    "way",
+    "shower"
+   ],
+   "say": [
+    "ON MY WAY"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn lies with a spreadsheet, a timeline, and a very calm voice.",
+   "accent": [
+    "capricorn",
+    "spreadsheet"
+   ],
+   "beats": [
+    "spreadsheet",
+    "calm"
+   ],
+   "say": [
+    "AIRTIGHT"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "mute",
+   "text": "Aquarius doesn't lie. They just change the subject to space, instantly.",
+   "accent": [
+    "aquarius",
+    "subject"
+   ],
+   "beats": [
+    "lie",
+    "space"
+   ],
+   "say": [
+    "NICE TRY"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "phone",
+   "text": "Pisces lies so softly, you thank them for it later.",
+   "accent": [
+    "pisces",
+    "softly"
+   ],
+   "beats": [
+    "lies",
+    "thank"
+   ],
+   "say": [
+    "I was just there",
+    "you were not",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LIBRA. I'M SORRY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-09"
+}

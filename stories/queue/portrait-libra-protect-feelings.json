@@ -1,0 +1,145 @@
+{
+ "format": "portrait",
+ "sign": "libra",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "title": "Libras aren't indecisive. They're protecting your feelings.",
+ "caption": "Libras aren't indecisive. They're protecting your feelings. \u2696\ufe0f",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Libras aren't indecisive. They're protecting your feelings.",
+   "accent": [
+    "libras",
+    "feelings"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They pick the restaurant you secretly wanted, then pretend it was random.",
+   "accent": [
+    "secretly"
+   ],
+   "hud": [
+    "SCANNING",
+    "WHAT YOU WANT"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They rewrite one text five times so it won't hurt you.",
+   "accent": [
+    "rewrite",
+    "hurt"
+   ],
+   "beats": [
+    "rewrite",
+    "hurt"
+   ],
+   "say": [
+    "sure, you pick",
+    "no, you pick!",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "In every fight, they hear both sides, then apologize to everyone.",
+   "accent": [
+    "both",
+    "apologize"
+   ],
+   "beats": [
+    "both",
+    "apologize"
+   ]
+  },
+  {
+   "id": "s3c",
+   "scene": "memory",
+   "text": "They smile at you, and quietly remember every little thing you love.",
+   "accent": [
+    "smile",
+    "every"
+   ],
+   "hud": [
+    "THINGS YOU LOVE",
+    ""
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them fake, flaky, indecisive.",
+   "accent": [
+    "fake",
+    "flaky",
+    "indecisive"
+   ],
+   "labels": [
+    "fake",
+    "flaky",
+    "indecisive"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just feel everything louder, because everyone else's peace comes first.",
+   "accent": [
+    "everything",
+    "louder"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Libra, comment your birthday.",
+   "accent": [
+    "libra",
+    "birthday"
+   ],
+   "bubble": "LIBRA BIRTHDAY"
+  },
+  {
+   "id": "s8",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#libra",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-09",
+ "next": "YOUR SIGN IS NEXT"
+}

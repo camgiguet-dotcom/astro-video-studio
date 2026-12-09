@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "scorpio",
+ "title": "POV: you're dating a Scorpio",
+ "caption": "POV: you're dating a Scorpio \ud83e\udd82 Tag your Scorpio",
+ "hashtags": [
+  "#scorpio",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Scorpio.",
+   "accent": [
+    "scorpio"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They remember exactly what you wore on your first date.",
+   "accent": [
+    "remember",
+    "first"
+   ],
+   "beats": [
+    "remember",
+    "first"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They read your text slowly, then answer in two words.",
+   "accent": [
+    "slowly",
+    "two"
+   ],
+   "beats": [
+    "text",
+    "two"
+   ],
+   "say": [
+    "we need to talk",
+    "ok.",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They say very little, but they love you with their whole chest.",
+   "accent": [
+    "little",
+    "love"
+   ],
+   "beats": [
+    "little",
+    "love"
+   ],
+   "say": [
+    "LOVE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "Lie to them once, and the door quietly closes forever.",
+   "accent": [
+    "lie",
+    "forever"
+   ],
+   "beats": [
+    "lie",
+    "closes"
+   ],
+   "say": [
+    "TRUST",
+    "CLOSED",
+    "OPEN"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "At three a.m., they hold you tight and say nothing.",
+   "accent": [
+    "tight",
+    "nothing"
+   ],
+   "beats": [
+    "hold",
+    "nothing"
+   ],
+   "say": [
+    "still here"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "And somehow, they know you're upset before you say fine.",
+   "accent": [
+    "upset",
+    "fine"
+   ],
+   "beats": [
+    "upset",
+    "fine"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Scorpios, comment if this is you.",
+   "accent": [
+    "scorpios",
+    "comment"
+   ],
+   "bubble": "GUILTY. DON'T TELL."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Sagittarius is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "date": "2026-12-09",
+ "next": "TOMORROW: SAGITTARIUS"
+}
