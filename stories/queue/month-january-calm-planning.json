@@ -1,0 +1,141 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#january",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "date": "2026-12-10",
+ "variant": "month",
+ "month": "january",
+ "day": 9,
+ "voice": "af_heart",
+ "next": "YOUR MONTH IS NEXT",
+ "title": "January babies look calm, but they're planning everything",
+ "caption": "January babies, is this you? ❄️ Comment your birthday",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "January babies look calm, and they're planning everything.",
+   "accent": [
+    "january",
+    "planning"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They write a to-do list, then add things they already finished, just to cross them off.",
+   "accent": [
+    "list",
+    "finished"
+   ],
+   "beats": [
+    "list",
+    "finished"
+   ],
+   "say": [
+    "DONE ALREADY"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They lie awake rehearsing a conversation that will never happen, and they win every argument.",
+   "accent": [
+    "rehearsing",
+    "never"
+   ],
+   "beats": [
+    "rehearsing",
+    "never"
+   ],
+   "say": [
+    "so, um...",
+    "3:00"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "They get quiet praise from the boss and think about it all week.",
+   "accent": [
+    "praise",
+    "week"
+   ],
+   "beats": [
+    "praise",
+    "week"
+   ],
+   "say": [
+    "PROMOTED"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "labels",
+   "text": "People call them cold, serious, distant.",
+   "accent": [
+    "cold",
+    "serious",
+    "distant"
+   ],
+   "labels": [
+    "cold",
+    "serious",
+    "distant"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just show love by remembering everything about you, down to your coffee order.",
+   "accent": [
+    "love",
+    "remembering"
+   ],
+   "beats": [
+    "love",
+    "remembering"
+   ],
+   "say": [
+    "LOVE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "January babies, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "JANUARY 9"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your month? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

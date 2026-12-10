@@ -1,0 +1,139 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-10",
+ "variant": "pov",
+ "sign": "sagittarius",
+ "voice": "af_heart",
+ "next": "TOMORROW: CAPRICORN",
+ "title": "POV: you're best friends with a Sagittarius",
+ "caption": "POV: you're best friends with a Sagittarius ♐ Tag yours",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're best friends with a Sagittarius.",
+   "accent": [
+    "sagittarius"
+   ],
+   "beats": [
+    "best"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They text you at noon: we're leaving for the airport in an hour.",
+   "accent": [
+    "airport",
+    "hour"
+   ],
+   "beats": [
+    "text",
+    "hour"
+   ],
+   "say": [
+    "GATE 12"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "Every voice note is eleven minutes long, and somehow hilarious.",
+   "accent": [
+    "eleven",
+    "hilarious"
+   ],
+   "beats": [
+    "voice",
+    "hilarious"
+   ],
+   "say": [
+    "voice note 11:04",
+    "WAIT LISTEN",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They tell you the truth, even when you really don't want it.",
+   "accent": [
+    "truth"
+   ],
+   "beats": [
+    "truth",
+    "want"
+   ],
+   "say": [
+    "HONEST",
+    "THE TRUTH",
+    "SUGARCOAT"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "But ask them to be serious, and they make a joke.",
+   "accent": [
+    "serious",
+    "joke"
+   ],
+   "beats": [
+    "serious",
+    "joke"
+   ],
+   "say": [
+    "LOL ANYWAY"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "Still, they'd cross the whole country if you called them crying.",
+   "accent": [
+    "country",
+    "crying"
+   ],
+   "beats": [
+    "cross",
+    "crying"
+   ],
+   "say": [
+    "LOYAL"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Sagittarius, comment if this is you.",
+   "accent": [
+    "sagittarius",
+    "comment"
+   ],
+   "bubble": "PACKING MY BAG"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Best friends with a Capricorn is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

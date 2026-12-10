@@ -1,0 +1,133 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-10",
+ "variant": "ranking",
+ "series": "stalk-profile",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "capricorn",
+ "rank2": "gemini",
+ "reveal": {
+  "sign": "cancer",
+  "fake": "virgo"
+ },
+ "title": "The 3 signs who secretly stalk your profile",
+ "caption": "The 3 signs who secretly stalk your profile 👀 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs secretly stalk your profile. Number two will surprise you.",
+   "accent": [
+    "stalk",
+    "surprise"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "Number three, Capricorn. They never like anything, but they've watched every story you posted.",
+   "accent": [
+    "capricorn",
+    "watched"
+   ],
+   "beats": [
+    "never",
+    "watched"
+   ],
+   "say": [
+    "SEEN"
+   ],
+   "sign": "capricorn",
+   "rank": 3
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They screenshot your trip photos, then pretend they don't care.",
+   "accent": [
+    "screenshot",
+    "care"
+   ],
+   "beats": [
+    "screenshot",
+    "care"
+   ],
+   "say": [
+    "nice photos",
+    "...",
+    "SCREENSHOTS"
+   ],
+   "sign": "capricorn",
+   "rank": 3
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "Number two, Gemini. They have a fake account just to check on you at midnight.",
+   "accent": [
+    "gemini",
+    "fake"
+   ],
+   "beats": [
+    "fake",
+    "midnight"
+   ],
+   "say": [
+    "who is that?"
+   ],
+   "sign": "gemini",
+   "rank": 2
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "prop": "block",
+   "text": "They view your story, panic, and block themselves out of embarrassment.",
+   "accent": [
+    "panic",
+    "embarrassment"
+   ],
+   "beats": [
+    "view",
+    "embarrassment"
+   ],
+   "say": [
+    "TOO OBVIOUS"
+   ],
+   "sign": "gemini",
+   "rank": 2
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S SCORPIO RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
