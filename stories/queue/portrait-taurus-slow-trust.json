@@ -1,0 +1,135 @@
+{
+ "format": "portrait",
+ "sign": "taurus",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "date": "2026-12-11",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Taurus isn't stubborn. They're protecting something.",
+ "caption": "Taurus isn't stubborn. They're protecting something. 🐂",
+ "hashtags": [
+  "#taurus",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Taurus isn't stubborn. They're protecting something.",
+   "accent": [
+    "taurus",
+    "protecting"
+   ],
+   "hud": [
+    "PROFILE",
+    "LOYAL"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They smile, they listen, and they remember every small thing you ever said you love.",
+   "accent": [
+    "every"
+   ],
+   "hud": [
+    "THINGS YOU LOVE",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They answer slowly, because they mean every single word they write you.",
+   "accent": [
+    "slowly",
+    "mean"
+   ],
+   "beats": [
+    "answer",
+    "mean"
+   ],
+   "say": [
+    "...",
+    "ok. I care.",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "Trust takes months. But once you're in, the door never closes, not even after a fight.",
+   "accent": [
+    "months",
+    "never"
+   ],
+   "beats": [
+    "months",
+    "never"
+   ],
+   "say": [
+    "TRUST",
+    "OPEN",
+    "CLOSED"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them lazy, stubborn, slow.",
+   "accent": [
+    "lazy",
+    "stubborn",
+    "slow"
+   ],
+   "labels": [
+    "lazy",
+    "stubborn",
+    "slow"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just love everything deeper, and louder, than they ever show anyone, ever.",
+   "accent": [
+    "deeper",
+    "louder"
+   ],
+   "hud": [
+    "LOVE",
+    "x10"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "wheel",
+   "text": "Taurus, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-11",
+ "variant": "ranking",
+ "series": "stalk-profile",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who watches your profile the most",
+ "caption": "The sign who watches your profile the most 👀 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign checks your profile every single night. And you've definitely noticed.",
+   "accent": [
+    "night",
+    "noticed"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "cancer",
+   "fake": "virgo",
+   "text": "And number one is Virgo? Wait. Change of mind. It's Cancer.",
+   "accent": [
+    "change",
+    "cancer"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "eye",
+   "text": "Cancer watches your story three times, then closes the app, smiling softly at nothing.",
+   "accent": [
+    "cancer",
+    "three"
+   ],
+   "beats": [
+    "watches",
+    "smiling"
+   ],
+   "say": [
+    "REWATCHED"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "heart",
+   "text": "They don't want drama. They just miss you, quietly, in secret, every single day.",
+   "accent": [
+    "miss",
+    "secret"
+   ],
+   "beats": [
+    "miss",
+    "secret"
+   ],
+   "say": [
+    "MISSING YOU"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "And your old texts? Still saved, still read when it rains.",
+   "accent": [
+    "saved",
+    "rains"
+   ],
+   "beats": [
+    "saved",
+    "rains"
+   ],
+   "say": [
+    "still here"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. CANCER."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

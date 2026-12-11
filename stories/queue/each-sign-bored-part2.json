@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-11",
+ "variant": "each-sign",
+ "series": "bored",
+ "part": 2,
+ "next": "NEW SERIES TOMORROW",
+ "title": "What each sign does when they're bored",
+ "caption": "What each sign does when they're bored 🥱 Pisces' is the saddest. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they're bored. Wait for Pisces.",
+   "accent": [
+    "bored",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra changes the playlist nine times and never presses play.",
+   "accent": [
+    "libra",
+    "never"
+   ],
+   "beats": [
+    "changes",
+    "never"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio scrolls your old photos, then pretends it was an accident.",
+   "accent": [
+    "scorpio",
+    "accident"
+   ],
+   "beats": [
+    "scrolls",
+    "accident"
+   ],
+   "say": [
+    "LIKED?!"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a flight at midnight, then cancels at breakfast.",
+   "accent": [
+    "sagittarius",
+    "cancels"
+   ],
+   "beats": [
+    "books",
+    "cancels"
+   ],
+   "say": [
+    "GATE 7"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn reorganizes their calendar, just to feel productive.",
+   "accent": [
+    "capricorn",
+    "productive"
+   ],
+   "beats": [
+    "reorganizes",
+    "productive"
+   ],
+   "say": [
+    "PRODUCTIVE"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius falls into a weird documentary, and comes out a conspiracy expert.",
+   "accent": [
+    "aquarius",
+    "documentary"
+   ],
+   "beats": [
+    "falls",
+    "expert"
+   ],
+   "say": [
+    "BORED",
+    "EXPERT",
+    "BORED"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "Pisces stares at the ceiling and imagines a whole life you never had.",
+   "accent": [
+    "pisces",
+    "ceiling"
+   ],
+   "beats": [
+    "stares",
+    "never"
+   ],
+   "say": [
+    "what if..."
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

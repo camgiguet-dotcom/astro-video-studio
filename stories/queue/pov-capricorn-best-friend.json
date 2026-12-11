@@ -1,0 +1,138 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#capricorn",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-11",
+ "variant": "pov",
+ "sign": "capricorn",
+ "voice": "af_heart",
+ "next": "TOMORROW: AQUARIUS",
+ "title": "POV: your best friend is a Capricorn",
+ "caption": "POV: your best friend is a Capricorn ♑ Tag yours",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, your best friend is a Capricorn.",
+   "accent": [
+    "capricorn"
+   ],
+   "beats": [
+    "best"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They reply to your emergency in four minutes, with a full plan.",
+   "accent": [
+    "emergency",
+    "plan"
+   ],
+   "beats": [
+    "emergency",
+    "plan"
+   ],
+   "say": [
+    "help!!",
+    "ok. step one:",
+    "PLAN"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They never forget your deadlines, your exams, or your big days.",
+   "accent": [
+    "forget",
+    "days"
+   ],
+   "beats": [
+    "deadlines",
+    "days"
+   ],
+   "say": [
+    "BIG DAYS"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They say they're fine, but work until two a.m.",
+   "accent": [
+    "fine",
+    "work"
+   ],
+   "beats": [
+    "fine",
+    "work"
+   ],
+   "say": [
+    "I'M FINE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "Then one sad night, they show up at your door with soup and silence.",
+   "accent": [
+    "soup",
+    "silence"
+   ],
+   "beats": [
+    "soup",
+    "silence"
+   ],
+   "say": [
+    "HERE"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They judge your ex quietly, and remember every awful thing he said.",
+   "accent": [
+    "judge",
+    "remember"
+   ],
+   "beats": [
+    "judge",
+    "remember"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Capricorns, comment if this is you.",
+   "accent": [
+    "capricorns",
+    "comment"
+   ],
+   "bubble": "STRESSED BUT HERE"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating an Aquarius is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
