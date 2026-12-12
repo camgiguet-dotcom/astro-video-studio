@@ -1,0 +1,136 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "aquarius",
+ "next": "TOMORROW: PISCES",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-12",
+ "title": "POV: you're dating an Aquarius",
+ "caption": "POV: you're dating an Aquarius ♒ Tag your Aquarius",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating an Aquarius.",
+   "accent": [
+    "aquarius"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text back in two days, then send a ten minute voice note.",
+   "accent": [
+    "days",
+    "voice"
+   ],
+   "beats": [
+    "days",
+    "voice"
+   ],
+   "say": [
+    "sorry! long story",
+    "2 DAYS LATER",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They notice the tiny thing you said once, three months ago, and remember it.",
+   "accent": [
+    "tiny",
+    "months"
+   ],
+   "beats": [
+    "notice",
+    "months"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "When it gets too intense, they need a night alone.",
+   "accent": [
+    "intense",
+    "alone"
+   ],
+   "beats": [
+    "intense",
+    "alone"
+   ],
+   "say": [
+    "ALONE",
+    "BACK SOON",
+    "HERE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "But they'd never argue with you just to win. They'd rather understand you.",
+   "accent": [
+    "never",
+    "win"
+   ],
+   "beats": [
+    "argue",
+    "win"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They love in strange ways, but they never stop choosing you.",
+   "accent": [
+    "strange",
+    "choosing"
+   ],
+   "beats": [
+    "strange",
+    "choosing"
+   ],
+   "say": [
+    "CHOSEN"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Aquarius, comment if this is you.",
+   "accent": [
+    "aquarius",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Pisces is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "pisces"
+   ]
+  }
+ ]
+}

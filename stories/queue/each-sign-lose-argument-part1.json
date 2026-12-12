@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "lose-argument",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-12",
+ "title": "What each sign does when they lose an argument",
+ "caption": "What each sign does when they lose an argument 😤 Virgo's is the worst. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they lose an argument. Virgo's is the worst.",
+   "accent": [
+    "argument",
+    "worst"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries gets loud, then laughs halfway through because they know you're right.",
+   "accent": [
+    "aries",
+    "right"
+   ],
+   "beats": [
+    "loud",
+    "right"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus goes completely silent and refuses to say another word until dinner.",
+   "accent": [
+    "taurus",
+    "silent"
+   ],
+   "beats": [
+    "silent",
+    "dinner"
+   ],
+   "say": [
+    "SILENT MODE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini changes the subject, then texts you a meme like nothing happened.",
+   "accent": [
+    "gemini",
+    "meme"
+   ],
+   "beats": [
+    "subject",
+    "meme"
+   ],
+   "say": [
+    "anyway lol",
+    "look at this",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer says they're fine, then cries in the shower for ten minutes.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "fine",
+    "cries"
+   ],
+   "say": [
+    "I'M FINE"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "eye",
+   "text": "Leo walks out with their head high and tells everyone you were wrong.",
+   "accent": [
+    "leo",
+    "wrong"
+   ],
+   "beats": [
+    "walks",
+    "wrong"
+   ],
+   "say": [
+    "I WON"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo sends you a three paragraph email the next morning, with bullet points.",
+   "accent": [
+    "virgo",
+    "email"
+   ],
+   "beats": [
+    "email",
+    "bullet"
+   ],
+   "say": [
+    "WHY YOU'RE WRONG"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LEO. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

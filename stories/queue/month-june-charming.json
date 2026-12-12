@@ -1,0 +1,142 @@
+{
+ "format": "portrait",
+ "variant": "month",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "month": "june",
+ "day": 14,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-12",
+ "title": "June babies are charming for a reason",
+ "caption": "June babies, is this you? 🌙 Comment your birthday",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "June babies talk to everyone, and tell almost no one anything real.",
+   "accent": [
+    "june",
+    "real"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They laugh with the whole group, then replay it all at three a.m.",
+   "accent": [
+    "laugh",
+    "replay"
+   ],
+   "beats": [
+    "laugh",
+    "replay"
+   ],
+   "say": [
+    "HAHA!",
+    "did I say that?"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They answer every message instantly, except the important ones.",
+   "accent": [
+    "instantly",
+    "important"
+   ],
+   "beats": [
+    "instantly",
+    "important"
+   ],
+   "say": [
+    "haha omg yes",
+    "...",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They book a trip on a whim, then research it for a week.",
+   "accent": [
+    "trip",
+    "week"
+   ],
+   "beats": [
+    "whim",
+    "week"
+   ],
+   "say": [
+    "ANYWHERE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "labels",
+   "text": "People call them flaky, fake, restless.",
+   "accent": [
+    "flaky",
+    "fake",
+    "restless"
+   ],
+   "labels": [
+    "flaky",
+    "fake",
+    "restless"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just get bored of shallow, and crave someone who stays curious.",
+   "accent": [
+    "bored",
+    "curious"
+   ],
+   "beats": [
+    "bored",
+    "curious"
+   ],
+   "say": [
+    "CURIOUS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "June babies, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "JUNE 14"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your month? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "next": "YOUR MONTH IS NEXT"
+}

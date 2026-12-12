@@ -1,0 +1,135 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "apologize",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "gemini",
+ "rank2": "capricorn",
+ "reveal": {
+  "sign": "sagittarius",
+  "fake": "aquarius"
+ },
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-12",
+ "title": "The 3 signs who never say sorry first",
+ "caption": "The 3 signs who never say sorry first 🙊 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs will never say sorry first. Number two will shock you.",
+   "accent": [
+    "never",
+    "shock"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Gemini. They'll send a random meme at midnight instead of saying sorry.",
+   "accent": [
+    "gemini",
+    "meme"
+   ],
+   "beats": [
+    "meme",
+    "sorry"
+   ],
+   "say": [
+    "lol look",
+    "that's my apology",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "fine",
+   "text": "And if you bring it up later, they say it's old news already.",
+   "accent": [
+    "old",
+    "news"
+   ],
+   "beats": [
+    "bring",
+    "news"
+   ],
+   "say": [
+    "OLD NEWS"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "rank": 2,
+   "prop": "work",
+   "text": "Number two, Capricorn. They'll fix your problem, pay your bill, and never say the word.",
+   "accent": [
+    "capricorn",
+    "word"
+   ],
+   "beats": [
+    "fix",
+    "word"
+   ],
+   "say": [
+    "FIXED"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "rank": 2,
+   "prop": "door",
+   "text": "Their sorry is a warm coffee, quietly left outside your door.",
+   "accent": [
+    "sorry",
+    "coffee"
+   ],
+   "beats": [
+    "sorry",
+    "coffee"
+   ],
+   "say": [
+    "SORRY",
+    "COFFEE",
+    "OPEN"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S LEO RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
