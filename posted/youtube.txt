@@ -42,3 +42,4 @@ each-sign-bored-part1
 pov-sagittarius-best-friend
 each-sign-bored-part2
 portrait-taurus-slow-trust
+each-sign-lose-argument-part1
