@@ -44,3 +44,4 @@ each-sign-bored-part2
 portrait-taurus-slow-trust
 each-sign-lose-argument-part1
 pov-aquarius-dating
+each-sign-lose-argument-part2
