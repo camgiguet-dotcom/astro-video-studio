@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "apologize",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-13",
+ "title": "The sign who never says sorry first",
+ "caption": "The sign who never says sorry first 🙊 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign will wait forever before saying sorry. And you've probably waited on one.",
+   "accent": [
+    "forever",
+    "waited"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "sagittarius",
+   "fake": "aquarius",
+   "text": "And number one is Aquarius? Wait. Change of mind. It's Sagittarius.",
+   "accent": [
+    "change",
+    "sagittarius"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "rank": 1,
+   "prop": "fine",
+   "text": "Sagittarius jokes about the fight, hoping that counts as an apology.",
+   "accent": [
+    "sagittarius",
+    "jokes"
+   ],
+   "beats": [
+    "jokes",
+    "apology"
+   ],
+   "say": [
+    "LOL ANYWAY"
+   ]
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "rank": 1,
+   "prop": "list",
+   "text": "They'll book you a dinner, but the word sorry never leaves their mouth.",
+   "accent": [
+    "dinner",
+    "sorry"
+   ],
+   "beats": [
+    "dinner",
+    "sorry"
+   ],
+   "say": [
+    "THINGS I'LL SAY"
+   ]
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "rank": 1,
+   "prop": "phone",
+   "text": "Three days later, they text you a photo of a dog. That's it.",
+   "accent": [
+    "three",
+    "dog"
+   ],
+   "beats": [
+    "text",
+    "dog"
+   ],
+   "say": [
+    "look, a dog",
+    "...fine. cute.",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. SAGITTARIUS."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

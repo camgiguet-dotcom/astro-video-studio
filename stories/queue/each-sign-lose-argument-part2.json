@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "lose-argument",
+ "part": 2,
+ "next": "NEW ONE TOMORROW",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-13",
+ "title": "What each sign does when they lose an argument",
+ "caption": "What each sign does when they lose an argument 😤 Wait for Pisces. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they lose an argument. Wait for Pisces.",
+   "accent": [
+    "argument",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra says you make a fair point, then argues the other side anyway.",
+   "accent": [
+    "libra",
+    "fair"
+   ],
+   "beats": [
+    "fair",
+    "anyway"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio says nothing, but remembers the exact words for the next ten years.",
+   "accent": [
+    "scorpio",
+    "remembers"
+   ],
+   "beats": [
+    "nothing",
+    "remembers"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius grabs their keys, drives around for an hour, then comes back laughing.",
+   "accent": [
+    "sagittarius",
+    "laughing"
+   ],
+   "beats": [
+    "keys",
+    "laughing"
+   ],
+   "say": [
+    "ROAD TRIP"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn quietly goes back to work and wins the next round with a spreadsheet.",
+   "accent": [
+    "capricorn",
+    "spreadsheet"
+   ],
+   "beats": [
+    "work",
+    "spreadsheet"
+   ],
+   "say": [
+    "ROUND 2"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "phone",
+   "text": "Aquarius calmly says agree to disagree, then ignores your texts all weekend.",
+   "accent": [
+    "aquarius",
+    "weekend"
+   ],
+   "beats": [
+    "disagree",
+    "weekend"
+   ],
+   "say": [
+    "agree to disagree",
+    "...",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "rain",
+   "text": "Pisces says sorry first, then cries because they were right the whole time.",
+   "accent": [
+    "pisces",
+    "cries"
+   ],
+   "beats": [
+    "sorry",
+    "cries"
+   ],
+   "say": [
+    "sorry first"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

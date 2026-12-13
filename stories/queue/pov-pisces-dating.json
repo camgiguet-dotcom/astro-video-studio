@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "pisces",
+ "hashtags": [
+  "#pisces",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "voice": "af_heart",
+ "title": "POV: you're dating a Pisces",
+ "caption": "POV: you're dating a Pisces ♓ Tag your Pisces",
+ "next": "TOMORROW: ARIES",
+ "date": "2026-12-13",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Pisces.",
+   "accent": [
+    "pisces"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They cry at commercials, then pretend it was allergies.",
+   "accent": [
+    "cry",
+    "allergies"
+   ],
+   "beats": [
+    "cry",
+    "allergies"
+   ],
+   "say": [
+    "sniff... allergies"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "playlist",
+   "text": "They send you songs at midnight instead of saying I miss you.",
+   "accent": [
+    "songs",
+    "miss"
+   ],
+   "beats": [
+    "songs",
+    "miss"
+   ],
+   "say": [
+    "our song",
+    "3 a.m. mix",
+    "for you"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They know you're sad before you say a single word.",
+   "accent": [
+    "sad",
+    "word"
+   ],
+   "beats": [
+    "sad",
+    "word"
+   ],
+   "say": [
+    "KNOWS"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They forget their keys, forget lunch, but never forget your favorite flower.",
+   "accent": [
+    "forget",
+    "flower"
+   ],
+   "beats": [
+    "forget",
+    "flower"
+   ],
+   "say": [
+    "THINGS THEY FORGOT"
+   ]
+  },
+  {
+   "id": "v4b",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They'll stay up until sunrise, just listening to you talk about nothing.",
+   "accent": [
+    "sunrise",
+    "nothing"
+   ],
+   "beats": [
+    "sunrise",
+    "nothing"
+   ],
+   "say": [
+    "still here?",
+    "always"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "And when they love you, it feels like the whole ocean.",
+   "accent": [
+    "love",
+    "ocean"
+   ],
+   "beats": [
+    "love",
+    "ocean"
+   ],
+   "say": [
+    "OCEAN"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Pisces, comment if this is you.",
+   "accent": [
+    "pisces",
+    "comment"
+   ],
+   "bubble": "GUILTY. SORRY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating an Aries is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

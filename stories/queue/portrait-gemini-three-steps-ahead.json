@@ -1,0 +1,153 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "gemini",
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "title": "Geminis aren't two-faced. They're always three steps ahead.",
+ "caption": "Geminis aren't two-faced. They're always three steps ahead. ♊",
+ "next": "YOUR SIGN IS NEXT",
+ "date": "2026-12-13",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Geminis aren't two-faced. They're reading what you need.",
+   "accent": [
+    "geminis",
+    "need"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They change their voice for each person, so nobody feels judged.",
+   "accent": [
+    "voice"
+   ],
+   "hud": [
+    "SCANNING",
+    "6 MOODS"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text you a joke exactly when your day goes wrong.",
+   "accent": [
+    "joke",
+    "wrong"
+   ],
+   "beats": [
+    "joke",
+    "wrong"
+   ],
+   "say": [
+    "you ok?",
+    "lol...yeah",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They laugh loudest, then sit alone replaying every single word they said.",
+   "accent": [
+    "laugh",
+    "replaying"
+   ],
+   "beats": [
+    "laugh",
+    "replaying"
+   ],
+   "say": [
+    "HAHA?"
+   ]
+  },
+  {
+   "id": "s4b",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They remember your coffee order, your sister's name, and your biggest fear.",
+   "accent": [
+    "remember",
+    "fear"
+   ],
+   "beats": [
+    "remember",
+    "fear"
+   ],
+   "say": [
+    "TRUST",
+    "SAVED",
+    "OPEN"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them fake, nosy, restless.",
+   "accent": [
+    "fake",
+    "nosy",
+    "restless"
+   ],
+   "labels": [
+    "fake",
+    "nosy",
+    "restless"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just get bored when nobody asks the deeper question.",
+   "accent": [
+    "deeper"
+   ],
+   "hud": [
+    "CURIOSITY",
+    "x10"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "wheel",
+   "text": "Gemini, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "GEMINI BIRTHDAY"
+  },
+  {
+   "id": "s9",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
