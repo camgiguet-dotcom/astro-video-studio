@@ -1,0 +1,150 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "aries",
+ "voice": "af_heart",
+ "next": "TOMORROW: TAURUS",
+ "date": "2026-12-14",
+ "title": "POV: you're dating an Aries",
+ "caption": "POV: you're dating an Aries ♈ Tag your Aries",
+ "hashtags": [
+  "#aries",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating an Aries.",
+   "accent": [
+    "aries"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text you the second they wake up, before coffee, before anything.",
+   "accent": [
+    "text",
+    "coffee"
+   ],
+   "beats": [
+    "text",
+    "anything"
+   ],
+   "say": [
+    "good morning!!",
+    "5:58 AM",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They say it's a five minute walk. It's a one hour hike.",
+   "accent": [
+    "hike"
+   ],
+   "beats": [
+    "five",
+    "hike"
+   ],
+   "say": [
+    "TRAIL 7"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "They get furious fast, then forget why ten minutes later.",
+   "accent": [
+    "furious",
+    "forget"
+   ],
+   "beats": [
+    "furious",
+    "forget"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "But they remember the one thing you said you wanted.",
+   "accent": [
+    "remember"
+   ],
+   "beats": [
+    "remember",
+    "wanted"
+   ],
+   "say": [
+    "YOU WANTED"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They will fight anyone who is rude to you, even a waiter.",
+   "accent": [
+    "fight",
+    "waiter"
+   ],
+   "beats": [
+    "fight",
+    "waiter"
+   ],
+   "say": [
+    "DEFENDED"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "And they believe in you louder than you do yourself.",
+   "accent": [
+    "believe",
+    "louder"
+   ],
+   "beats": [
+    "believe",
+    "louder"
+   ],
+   "say": [
+    "YOU CAN"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Aries, comment if this is you.",
+   "accent": [
+    "aries",
+    "comment"
+   ],
+   "bubble": "GUILTY. ALL OF IT."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Taurus is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "taurus",
+    "follow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "ex-texts",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-14",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when their ex texts",
+ "caption": "What each sign does when their ex texts 📱 Virgo's is the worst. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when their ex texts them. Virgo's is the worst.",
+   "accent": [
+    "ex",
+    "worst"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "phone",
+   "text": "Aries screenshots it, sends it to the group chat, then replies anyway.",
+   "accent": [
+    "aries",
+    "screenshots"
+   ],
+   "beats": [
+    "screenshots",
+    "replies"
+   ],
+   "say": [
+    "omg he texted",
+    "DON'T REPLY",
+    "GROUP CHAT"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "eye",
+   "text": "Taurus stares at the name for an hour and answers nothing.",
+   "accent": [
+    "taurus",
+    "nothing"
+   ],
+   "beats": [
+    "stares",
+    "nothing"
+   ],
+   "say": [
+    "SEEN"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "mute",
+   "text": "Gemini types four different replies and sends none of them.",
+   "accent": [
+    "gemini",
+    "none"
+   ],
+   "beats": [
+    "types",
+    "none"
+   ],
+   "say": [
+    "DELETED"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer cries a little, then bakes something, then cries again.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "cries",
+    "again"
+   ],
+   "say": [
+    "hey, how are you"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "night",
+   "text": "Leo replies in two seconds, just to look like they never care.",
+   "accent": [
+    "leo",
+    "care"
+   ],
+   "beats": [
+    "replies",
+    "care"
+   ],
+   "say": [
+    "oh hey :)"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "block",
+   "text": "Virgo rereads the whole old chat, then blocks them again.",
+   "accent": [
+    "virgo",
+    "blocks"
+   ],
+   "beats": [
+    "rereads",
+    "blocks"
+   ],
+   "say": [
+    "AGAIN"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "I'M THE GROUP CHAT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

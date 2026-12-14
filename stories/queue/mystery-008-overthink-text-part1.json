@@ -1,0 +1,132 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "overthink-text",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-14",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "sagittarius",
+ "rank2": "aries",
+ "reveal": {
+  "sign": "capricorn",
+  "fake": "leo"
+ },
+ "title": "The 3 signs who overthink every text they send",
+ "caption": "The 3 signs who overthink every text they send 📱 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs rewrite every text ten times. Number two will surprise you.",
+   "accent": [
+    "rewrite",
+    "surprise"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Sagittarius. They act so casual, but they check the text five times before sending.",
+   "accent": [
+    "sagittarius",
+    "casual"
+   ],
+   "beats": [
+    "casual",
+    "sending"
+   ],
+   "say": [
+    "haha yeah",
+    "SEND?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "rank": 3,
+   "prop": "fire",
+   "text": "Then they throw the phone across the bed and walk away.",
+   "accent": [
+    "phone",
+    "walk"
+   ],
+   "beats": [
+    "throw",
+    "walk"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 2,
+   "prop": "mute",
+   "text": "Number two, Aries. They look fearless, but they delete a reply three times before sending a single emoji.",
+   "accent": [
+    "aries",
+    "fearless"
+   ],
+   "beats": [
+    "fearless",
+    "emoji"
+   ],
+   "say": [
+    "DELETED"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 2,
+   "prop": "night",
+   "text": "Then they wait twenty minutes, just to seem relaxed.",
+   "accent": [
+    "wait",
+    "relaxed"
+   ],
+   "beats": [
+    "wait",
+    "relaxed"
+   ],
+   "say": [
+    "ANY REPLY?",
+    "?",
+    "?"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IS IT LEO?"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

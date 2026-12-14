@@ -1,0 +1,172 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "month",
+ "month": "february",
+ "day": 9,
+ "voice": "af_heart",
+ "next": "YOUR MONTH IS NEXT",
+ "date": "2026-12-14",
+ "title": "February babies act tough, but they're soft",
+ "caption": "February babies, is this you? 💜 Comment your birthday",
+ "hashtags": [
+  "#february",
+  "#birthmonth",
+  "#psychologytiktok",
+  "#zodiacsigns"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "month",
+   "text": "February babies say they don't need anyone. They're lying.",
+   "accent": [
+    "february",
+    "lying"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They hate asking for help, even when they're drowning.",
+   "accent": [
+    "help",
+    "drowning"
+   ],
+   "beats": [
+    "help",
+    "drowning"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "playlist",
+   "text": "They remember your favorite song and never say so.",
+   "accent": [
+    "remember"
+   ],
+   "beats": [
+    "remember",
+    "favorite"
+   ],
+   "say": [
+    "your song",
+    "from 2022",
+    "still here"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They leave a party early, then wait for you to text.",
+   "accent": [
+    "leave"
+   ],
+   "beats": [
+    "leave",
+    "text"
+   ],
+   "say": [
+    "PARTY",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "v3b",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They cry in the shower, then show up smiling and ready to help you.",
+   "accent": [
+    "cry",
+    "smiling"
+   ],
+   "beats": [
+    "cry",
+    "smiling"
+   ],
+   "say": [
+    "I'm fine, really"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "labels",
+   "text": "People call them cold, odd, independent.",
+   "accent": [
+    "cold",
+    "odd",
+    "independent"
+   ],
+   "labels": [
+    "cold",
+    "odd",
+    "independent"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just got hurt once, and learned to hide it well.",
+   "accent": [
+    "hurt",
+    "hide"
+   ],
+   "beats": [
+    "hurt",
+    "hide"
+   ],
+   "say": [
+    "HURT"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "February babies, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "FEBRUARY 9"
+  },
+  {
+   "id": "v7",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "And they stay loyal long after everyone else leaves.",
+   "accent": [
+    "loyal"
+   ],
+   "beats": [
+    "loyal",
+    "leaves"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your month? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
