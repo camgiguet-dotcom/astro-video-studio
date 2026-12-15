@@ -2,6 +2,14 @@
 
 Planning (Camille, 2026-12-07) : **OBJECTIF N°1 = GAGNER DES ABONNÉS.** 4 vidéos par jour, liste donnée par `python3 scripts/pick_concepts.py` (la suivre À LA LETTRE). Anglais uniquement. **ARRÊTÉS : horoscope, top3, flags, tarot, about, compatibilité.**
 
+## CE QUE DISENT LES STATS (analyse du 2026-12-15, 66 vidéos Instagram + 47 YouTube) — à appliquer
+- YouTube marche (1 000-1 900 vues par vidéo). Instagram bloque à ~150 vues sauf quand la 1re seconde accroche : les vidéos qui ont percé (1 300-4 500 vues) ont toutes moins de 45 % de swipe.
+- **each-sign = meilleur format** (le moins de swipe, 12-16 s regardées). Les thèmes qui percent sont des SITUATIONS DE COUPLE/RELATION que tout le monde a vécues, avec un signe désigné coupable dans le hook : « when they have a crush », « when they lie » (« Pisces is the sneakiest »), « when you cancel plans », « when you hurt them ». Choisir des thèmes de ce type (jalousie, ghosting, rupture, crush, mensonge, dispute, ex), jamais des thèmes neutres (« bored », « stressed » = flop).
+- **pov dating** : ce qui a percé (Gemini, 4 500 vues, 99 partages) = des phrases ultra précises et drôles qu'on veut ENVOYER à quelqu'un (« tag your Gemini »). Chaque vignette doit être une situation concrète et taquine, pas une qualité générale.
+- **portrait** : le hook « X isn't Y. They're Z. » marche quand Y est le reproche le plus connu du signe (Aquarius « distant », Pisces « zoning out », Taurus « stubborn »). Toujours prendre LE cliché n°1 du signe.
+- **month babies : ARRÊTÉ** (60-73 % de swipe, 3-7 s regardées).
+- Le titre s'affiche en gros sur la 1re demi-seconde (automatique) : le `title` doit donc être court (≤ 45 caractères) et compréhensible sans le son.
+
 ## RÈGLE D'OR (Camille, 2026-12-07) : JAMAIS « PART » AVANT LA TOUTE FIN
 Annoncer « part 1 », « part 2 », « yesterday », « tomorrow » au début ou au milieu fait FUIR les gens. Personne ne veut regarder une « partie 1 ».
 - Le titre, la légende et TOUTES les scènes sauf la finale n'ont JAMAIS les mots part / yesterday / tomorrow / series / episode (le validateur refuse).
@@ -99,7 +107,7 @@ Varie les props : jamais deux fois le même dans une vidéo (sauf each-sign où 
    podium → vignettes rank 3 et 2 → scène `slot` (le n°1 : `sign` + `fake`) → une vignette `rank` 1 qui explique (sans `reveal`) → wheel → finale. Signes : `python3 scripts/pick_signs.py 1` (rank3, rank2, rank1 et fake).
 7. **flags** (red flag / green flag d'un signe, ~20 s) — fichier `flags-<sign>-<slug>.json`, `"variant": "flags"`, `"sign"` à la racine
    flags (« Dating a <Sign>. Red flags and green flags. ») → 4 vignettes qui alternent `"flag": "red"` / `"green"`, texte commençant par « Red flag. » / « Green flag. » → wheel (« <Sign>s, comment your best green flag. ») → finale. Red flags taquins, jamais méchants.
-8. **month** (mois de naissance, ~20 s) — fichier `month-<month>-<slug>.json`, `"variant": "month"`, `"month"` + `"day"` à la racine, AUCUN signe
+8. **month** — ARRÊTÉ le 2026-12-15 (pire format sur Instagram : 60-73 % de swipe). Ne plus en écrire. Ancienne description : (mois de naissance, ~20 s) — fichier `month-<month>-<slug>.json`, `"variant": "month"`, `"month"` + `"day"` à la racine, AUCUN signe
    month (accroche-contradiction « <Month> babies … ») → 2 ou 3 vignettes → labels → flash → 1 vignette → wheel (« <Month> babies, comment your birthday. », bubble = « <MONTH> <jour> ») → finale. Changer de mois à chaque fois : prendre un mois jamais fait ; quand les 12 sont faits, reprendre le plus ancien avec un thème et des phrases entièrement nouveaux.
 
 ## Choix des signes et des thèmes

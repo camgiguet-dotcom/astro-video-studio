@@ -935,7 +935,10 @@ export const Portrait = ({ v, story, voice }) => {
   const shX = shake * Math.sin(t * 95), shY = shake * Math.cos(t * 83);
   const cam = `translate(${panX + whip + shX}px, ${panY + shY}px) rotate(${rot}deg) scale(${zoom})`;
   const content = <Scene sc={scMeta} v={v} story={story} t={t} fps={fps} sign={sign} signKey={signKey} />;
-  const stageOn = interpolate(t, [0.04, 0.35], [0, 1], clamp);
+  // 2026-12-15 (stats IG : 50-70 % de swipe) : plus d'image 0 noire, le décor est là tout de suite
+  const stageOn = 1;
+  // et le titre en gros (= miniature) sur la 1re demi-seconde, puis il s'efface : on comprend le sujet sans le son
+  const coverOn = interpolate(t, [0.45, 0.75], [1, 0], clamp);
   return (
     <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
       <AbsoluteFill style={{ transform: `translate(${(panX + whip) * 0.35}px, ${panY * 0.35}px) scale(${1.04 + (zoom - 1) * 0.3})` }}><Stage t={t} on={stageOn} /></AbsoluteFill>
@@ -945,7 +948,8 @@ export const Portrait = ({ v, story, voice }) => {
         ))}
         <AbsoluteFill style={{ filter: echo ? `blur(${echo * 2}px)` : undefined }}>{content}</AbsoluteFill>
       </AbsoluteFill>
-      <Caption v={v} story={story} t={t} />
+      {coverOn > 0 && <AbsoluteFill style={{ opacity: coverOn }}><PortraitCover story={story} /></AbsoluteFill>}
+      {coverOn < 1 && <Caption v={v} story={story} t={t} />}
       <Audio src={staticFile(voice)} />
       {/* musique « cosmic » très légère (validée par Camille le 2026-12-01 : ~15 dB sous la voix) */}
       {story.music !== 'none' && <BgMusic v={v} story={{ ...story, music: story.music || 'cosmic' }} base={MUSIC_BASE} duck={MUSIC_DUCK} />}

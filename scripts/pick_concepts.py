@@ -3,7 +3,7 @@
 Séries en 2 parties, la partie 2 sort le LENDEMAIN de la partie 1 :
   - each-sign : partie 1 = aries→virgo, partie 2 = libra→pisces (même thème)
   - mystery   : partie 1 = n°3 et n°2 (le n°1 est gardé secret), partie 2 = le n°1 (machine à sous)
-Jour « partie 1 » : each-sign P1 + mystery P1 + pov + month
+Jour « partie 1 » : each-sign P1 + mystery P1 + pov + portrait (month arrêté le 2026-12-15)
 Jour « partie 2 » : each-sign P2 + mystery P2 + pov + portrait
 Si la partie 1 d'hier n'existe pas (jour raté), on recommence une partie 1.
 Usage : python3 scripts/pick_concepts.py [AAAA-MM-JJ]"""
@@ -54,7 +54,8 @@ if my_file:
 else:
     lines.append('mystery PART 1 : new theme, signs from pick_signs.py, reveal number three and number two ONLY, keep number one secret in "reveal", "part": 1')
 lines.append(f'pov : sign = {pov_sign(day)} ; finale teases tomorrow\'s sign = {pov_sign((dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat())}')
-lines.append('portrait : sign from pick_signs.py (rank1)' if p2_day else 'month : a month never done (or the oldest one)')
+# 2026-12-15 : « month babies » arrêté (stats IG : 60-73 % de swipe, 3-7 s regardées, le pire format) -> portrait tous les jours
+lines.append('portrait : sign from pick_signs.py (rank1)')
 
 head, tail = lines[:2], lines[2:]
 random.Random(day).shuffle(tail)
