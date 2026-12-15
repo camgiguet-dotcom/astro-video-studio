@@ -48,3 +48,4 @@ each-sign-lose-argument-part2
 portrait-gemini-three-steps-ahead
 each-sign-ex-texts-part1
 pov-aries-dating
+each-sign-ex-texts-part2
