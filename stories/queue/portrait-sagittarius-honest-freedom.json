@@ -1,0 +1,133 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "portrait",
+ "sign": "sagittarius",
+ "hashtags": [
+  "#sagittarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-15",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Sagittarius isn't careless. They're just honest.",
+ "caption": "Sagittarius isn't careless. They're just honest. 🏹",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Sagittarius doesn't say it to hurt you. They say it because they respect you.",
+   "accent": [
+    "sagittarius",
+    "respect"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They crack a joke the second the room gets awkward, then check who laughed.",
+   "accent": [
+    "joke"
+   ],
+   "hud": [
+    "SCANNING",
+    "4 PEOPLE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They book a trip on a Tuesday, then forget the passport.",
+   "accent": [
+    "trip",
+    "passport"
+   ],
+   "beats": [
+    "book",
+    "passport"
+   ],
+   "say": [
+    "PASSPORT?"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They tell you the truth, then send a funny meme to soften it.",
+   "accent": [
+    "truth",
+    "meme"
+   ],
+   "beats": [
+    "truth",
+    "meme"
+   ],
+   "say": [
+    "honestly? no",
+    "lol sorry",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them reckless, blunt, unreliable.",
+   "accent": [
+    "reckless",
+    "blunt",
+    "unreliable"
+   ],
+   "labels": [
+    "reckless",
+    "blunt",
+    "unreliable"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just feel everything, louder than the jokes ever show.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Sagittarius, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

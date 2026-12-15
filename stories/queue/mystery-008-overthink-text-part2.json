@@ -1,0 +1,140 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "overthink-text",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-15",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who overthinks every text the most",
+ "caption": "The sign who overthinks every text the most 📱 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign rereads every text ten times. And you know one.",
+   "accent": [
+    "rereads",
+    "one"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "capricorn",
+   "fake": "leo",
+   "text": "And number one is Leo? Wait. Change of mind. It's Capricorn.",
+   "accent": [
+    "change",
+    "capricorn"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "phone",
+   "text": "Capricorn sends calm texts. But they proofread every comma first.",
+   "accent": [
+    "capricorn",
+    "comma"
+   ],
+   "beats": [
+    "calm",
+    "comma"
+   ],
+   "say": [
+    "see you at 8",
+    "SEND?",
+    "MESSAGES"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "list",
+   "text": "They draft the reply in notes, then edit it for an hour.",
+   "accent": [
+    "notes",
+    "hour"
+   ],
+   "beats": [
+    "draft",
+    "hour"
+   ],
+   "say": [
+    "DRAFTS"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "fine",
+   "text": "Then they send one word and say they're totally chill.",
+   "accent": [
+    "word",
+    "chill"
+   ],
+   "beats": [
+    "word",
+    "chill"
+   ],
+   "say": [
+    "ok. sounds good"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1e",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "night",
+   "text": "At three a.m., they still wonder if that period sounded angry.",
+   "accent": [
+    "period",
+    "angry"
+   ],
+   "beats": [
+    "wonder",
+    "angry"
+   ],
+   "say": [
+    "WAS IT RUDE?",
+    "?",
+    "?"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. CAPRICORN."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "taurus",
+ "hashtags": [
+  "#taurus",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-15",
+ "next": "TOMORROW: GEMINI",
+ "title": "POV: you're dating a Taurus",
+ "caption": "POV: you're dating a Taurus ♉ Tag your Taurus",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Taurus.",
+   "accent": [
+    "taurus"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They fall asleep during the movie they picked, then deny it.",
+   "accent": [
+    "asleep",
+    "deny"
+   ],
+   "beats": [
+    "asleep",
+    "deny"
+   ],
+   "say": [
+    "ZZZ"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They say few words, but remember your favorite snack forever.",
+   "accent": [
+    "remember",
+    "forever"
+   ],
+   "beats": [
+    "few",
+    "forever"
+   ],
+   "say": [
+    "TRUST"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "Ask where to eat, and they say anywhere. They don't mean it.",
+   "accent": [
+    "anywhere",
+    "mean"
+   ],
+   "beats": [
+    "anywhere",
+    "mean"
+   ],
+   "say": [
+    "ANYWHERE :)"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "Trust takes months. But once you're in, the door never closes.",
+   "accent": [
+    "months",
+    "never"
+   ],
+   "beats": [
+    "months",
+    "closes"
+   ],
+   "say": [
+    "TRUST",
+    "OPEN",
+    "CLOSED"
+   ]
+  },
+  {
+   "id": "v4b",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "They never rush, but they finish everything they promised you.",
+   "accent": [
+    "rush",
+    "promised"
+   ],
+   "beats": [
+    "rush",
+    "promised"
+   ],
+   "say": [
+    "DONE"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They answer slowly, because they mean every word they write.",
+   "accent": [
+    "slowly",
+    "mean"
+   ],
+   "beats": [
+    "answer",
+    "mean"
+   ],
+   "say": [
+    "I love you",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Taurus, comment if this is you.",
+   "accent": [
+    "taurus",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Gemini is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "gemini"
+   ]
+  }
+ ]
+}

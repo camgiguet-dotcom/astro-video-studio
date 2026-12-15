@@ -1,0 +1,158 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "ex-texts",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-15",
+ "part": 2,
+ "next": "NEW SERIES TOMORROW",
+ "title": "What each sign does when their ex texts",
+ "caption": "What each sign does when their ex texts 📱 Pisces is heartbreaking. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when their ex texts them. Wait for Pisces.",
+   "accent": [
+    "ex",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra asks three friends what to say, then agrees with all of them.",
+   "accent": [
+    "libra",
+    "all"
+   ],
+   "beats": [
+    "asks",
+    "all"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio opens it, says nothing, and remembers every single thing.",
+   "accent": [
+    "scorpio",
+    "nothing"
+   ],
+   "beats": [
+    "opens",
+    "nothing"
+   ],
+   "say": [
+    "READ"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a flight, then replies with a casual thumbs up.",
+   "accent": [
+    "sagittarius",
+    "casual"
+   ],
+   "beats": [
+    "flight",
+    "casual"
+   ],
+   "say": [
+    "ONE WAY"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn replies after work, perfectly polite, perfectly empty.",
+   "accent": [
+    "capricorn",
+    "empty"
+   ],
+   "beats": [
+    "replies",
+    "empty"
+   ],
+   "say": [
+    "PROFESSIONAL"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius says it's fine, then disappears for three days.",
+   "accent": [
+    "aquarius",
+    "disappears"
+   ],
+   "beats": [
+    "fine",
+    "disappears"
+   ],
+   "say": [
+    "FINE",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "Pisces replays the whole relationship at three a.m., then types hi.",
+   "accent": [
+    "pisces",
+    "hi"
+   ],
+   "beats": [
+    "replays",
+    "hi"
+   ],
+   "say": [
+    "hi...",
+    "?",
+    "?"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "I'M THE THUMBS UP"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

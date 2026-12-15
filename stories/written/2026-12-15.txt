@@ -1,0 +1,4 @@
+each-sign-ex-texts-part2.json
+mystery-008-overthink-text-part2.json
+portrait-sagittarius-honest-freedom.json
+pov-taurus-dating.json
