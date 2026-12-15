@@ -49,3 +49,4 @@ portrait-gemini-three-steps-ahead
 each-sign-ex-texts-part1
 pov-aries-dating
 each-sign-ex-texts-part2
+portrait-sagittarius-honest-freedom
