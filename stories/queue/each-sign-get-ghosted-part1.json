@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-16",
+ "series": "get-ghosted",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when they get ghosted",
+ "caption": "What each sign does when they get ghosted 👻 Virgo's is the funniest. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they get ghosted. Virgo's is the funniest.",
+   "accent": [
+    "ghosted",
+    "funniest"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries sends four angry texts, then deletes them all and acts fine.",
+   "accent": [
+    "aries",
+    "angry"
+   ],
+   "beats": [
+    "angry",
+    "fine"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus says nothing, but you're quietly removed from every group chat.",
+   "accent": [
+    "taurus",
+    "quietly"
+   ],
+   "beats": [
+    "nothing",
+    "removed"
+   ],
+   "say": [
+    "REMOVED"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini texts your best friend to ask what happened. Twice.",
+   "accent": [
+    "gemini",
+    "twice"
+   ],
+   "beats": [
+    "texts",
+    "twice"
+   ],
+   "say": [
+    "did they say smth",
+    "...",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer cries in the shower, then watches your stories anyway.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "cries",
+    "stories"
+   ],
+   "say": [
+    "seen by Cancer"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo posts a glowing photo, so you regret everything immediately.",
+   "accent": [
+    "leo",
+    "regret"
+   ],
+   "beats": [
+    "posts",
+    "regret"
+   ],
+   "say": [
+    "LOOK WHAT YOU LOST"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo writes a list of your red flags. It has forty items.",
+   "accent": [
+    "virgo",
+    "forty"
+   ],
+   "beats": [
+    "list",
+    "forty"
+   ],
+   "say": [
+    "WHY THEY LEFT"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LEO. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

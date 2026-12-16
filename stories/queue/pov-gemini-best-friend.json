@@ -1,0 +1,137 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "sign": "gemini",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "date": "2026-12-16",
+ "next": "TOMORROW: CANCER",
+ "title": "POV: your best friend is a Gemini",
+ "caption": "POV: your best friend is a Gemini ♊ Tag your Gemini",
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, your best friend is a Gemini.",
+   "accent": [
+    "gemini"
+   ],
+   "beats": [
+    "friend"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send you a voice note that lasts eleven minutes, plus a meme.",
+   "accent": [
+    "voice",
+    "eleven"
+   ],
+   "beats": [
+    "voice",
+    "eleven"
+   ],
+   "say": [
+    "listen to this",
+    "1 of 4",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They know your secrets, but they've told three other people.",
+   "accent": [
+    "secrets",
+    "three"
+   ],
+   "beats": [
+    "secrets",
+    "three"
+   ],
+   "say": [
+    "WAIT WHAT"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "They plan a trip on Tuesday and cancel it by Friday.",
+   "accent": [
+    "trip",
+    "cancel"
+   ],
+   "beats": [
+    "plan",
+    "cancel"
+   ],
+   "say": [
+    "BEACH"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "But when you cry, they drop everything and show up with snacks.",
+   "accent": [
+    "cry",
+    "drop"
+   ],
+   "beats": [
+    "cry",
+    "drop"
+   ],
+   "say": [
+    "ON MY WAY"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They make one dumb joke, so you stop feeling sad immediately.",
+   "accent": [
+    "joke",
+    "sad"
+   ],
+   "beats": [
+    "joke",
+    "sad"
+   ],
+   "say": [
+    "LOL I'M FINE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Geminis, comment if this is you.",
+   "accent": [
+    "geminis",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Cancer is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

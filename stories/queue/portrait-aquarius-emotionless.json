@@ -1,0 +1,134 @@
+{
+ "format": "portrait",
+ "sign": "aquarius",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "date": "2026-12-16",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Aquarius isn't emotionless. They hide it.",
+ "caption": "Aquarius isn't emotionless. They hide it. ♒",
+ "hashtags": [
+  "#aquarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aquarius isn't emotionless. They just cry where nobody sees.",
+   "accent": [
+    "aquarius",
+    "cry"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They remember your coffee order, your fears, and every smile you hide.",
+   "accent": [
+    "every"
+   ],
+   "hud": [
+    "DETAILS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They answer your sad text with a joke, then call you ten minutes later.",
+   "accent": [
+    "joke",
+    "call"
+   ],
+   "beats": [
+    "joke",
+    "call"
+   ],
+   "say": [
+    "lol ok",
+    "you good??",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They stay late at the party, just so you aren't alone.",
+   "accent": [
+    "late",
+    "alone"
+   ],
+   "beats": [
+    "late",
+    "alone"
+   ],
+   "say": [
+    "PARTY",
+    "STILL HERE",
+    "LEFT"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them robotic, cold, weird.",
+   "accent": [
+    "robotic",
+    "cold",
+    "weird"
+   ],
+   "labels": [
+    "robotic",
+    "cold",
+    "weird"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just feel everything, and process it alone, at three a.m., with headphones on.",
+   "accent": [
+    "everything"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Aquarius, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
