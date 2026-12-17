@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-17",
+ "sign": "cancer",
+ "next": "TOMORROW: LEO",
+ "title": "POV: you're dating a Cancer",
+ "caption": "POV: you're dating a Cancer ♋ Tag your Cancer",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Cancer.",
+   "accent": [
+    "cancer"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text did you eat at two p.m., and it means I love you.",
+   "accent": [
+    "eat",
+    "love"
+   ],
+   "beats": [
+    "eat",
+    "love"
+   ],
+   "say": [
+    "did you eat?",
+    "yes",
+    "CANCER"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They go quiet after one small comment, and you spend the night guessing why.",
+   "accent": [
+    "quiet",
+    "guessing"
+   ],
+   "beats": [
+    "quiet",
+    "guessing"
+   ],
+   "say": [
+    "it's nothing"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They remember every anniversary, even the day you first held hands.",
+   "accent": [
+    "anniversary",
+    "hands"
+   ],
+   "beats": [
+    "anniversary",
+    "hands"
+   ],
+   "say": [
+    "REMEMBERED"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "Their heart is a locked door, but once you're in, you never leave.",
+   "accent": [
+    "locked",
+    "never"
+   ],
+   "beats": [
+    "locked",
+    "leave"
+   ],
+   "say": [
+    "TRUST",
+    "OPEN",
+    "CLOSED"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They make you soup when you sneeze, then say it was nothing.",
+   "accent": [
+    "soup",
+    "nothing"
+   ],
+   "beats": [
+    "soup",
+    "nothing"
+   ],
+   "say": [
+    "IT WAS NOTHING"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They say they're not jealous, then ask who Alex is.",
+   "accent": [
+    "jealous",
+    "alex"
+   ],
+   "beats": [
+    "jealous",
+    "alex"
+   ],
+   "say": [
+    "WHO IS ALEX"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Cancers, comment if this is you.",
+   "accent": [
+    "cancers",
+    "comment"
+   ],
+   "bubble": "SOUP FOR EVERYONE"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Leo is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

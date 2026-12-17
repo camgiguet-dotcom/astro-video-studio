@@ -1,0 +1,150 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-17",
+ "sign": "aries",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Aries aren't angry. They're honest.",
+ "caption": "Aries aren't angry. They're honest. 🐏",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aries aren't angry. They're just honest faster than everyone else.",
+   "accent": [
+    "aries",
+    "honest"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They walk into a party and instantly check who's standing alone.",
+   "accent": [
+    "alone"
+   ],
+   "hud": [
+    "SCANNING",
+    "ONE LONELY"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "They snap in one second, then bring you a snack ten minutes later.",
+   "accent": [
+    "snap",
+    "snack"
+   ],
+   "beats": [
+    "snap",
+    "snack"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "After every fight, they text first and offer dinner, because pride isn't worth losing you.",
+   "accent": [
+    "first",
+    "dinner"
+   ],
+   "beats": [
+    "first",
+    "dinner"
+   ],
+   "say": [
+    "dinner? my treat",
+    "yes",
+    "ARIES"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They defend you in rooms you're not even in.",
+   "accent": [
+    "defend",
+    "rooms"
+   ],
+   "beats": [
+    "defend",
+    "rooms"
+   ],
+   "say": [
+    "PROTECTED"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "labels",
+   "text": "People call them angry, impatient, reckless.",
+   "accent": [
+    "angry",
+    "impatient",
+    "reckless"
+   ],
+   "labels": [
+    "angry",
+    "impatient",
+    "reckless"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "loud",
+   "text": "They just feel everything louder, and forgive faster than anyone you know.",
+   "accent": [
+    "louder",
+    "forgive"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "wheel",
+   "text": "Aries, comment your birthday.",
+   "accent": [
+    "aries",
+    "birthday"
+   ],
+   "bubble": "ARIES BIRTHDAY"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

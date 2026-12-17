@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-17",
+ "series": "kissers",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who kisses the best",
+ "caption": "The sign who kisses the best 💋 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign kisses like a movie. And you've definitely thought about one.",
+   "accent": [
+    "movie",
+    "thought"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "aquarius",
+   "fake": "cancer",
+   "text": "And number one is Cancer? Wait. Change of mind. It's Aquarius.",
+   "accent": [
+    "change",
+    "aquarius"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "eye",
+   "text": "Aquarius doesn't rush. They look at you for one full second, and the room disappears.",
+   "accent": [
+    "aquarius",
+    "disappears"
+   ],
+   "beats": [
+    "look",
+    "disappears"
+   ],
+   "say": [
+    "WOW"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "heart",
+   "text": "Their kiss is so gentle and so strange that you forget your own name.",
+   "accent": [
+    "gentle",
+    "forget"
+   ],
+   "beats": [
+    "gentle",
+    "forget"
+   ],
+   "say": [
+    "FORGOT MY NAME"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "phone",
+   "text": "Then they text that was fun, and you reread it for three days.",
+   "accent": [
+    "fun",
+    "reread"
+   ],
+   "beats": [
+    "fun",
+    "reread"
+   ],
+   "say": [
+    "that was fun",
+    "dead.",
+    "MESSAGES"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. AQUARIUS."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
