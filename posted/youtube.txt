@@ -55,3 +55,4 @@ portrait-aquarius-emotionless
 each-sign-get-ghosted-part2
 portrait-aries-honest
 each-sign-you-move-on-part1
+portrait-virgo-worried
