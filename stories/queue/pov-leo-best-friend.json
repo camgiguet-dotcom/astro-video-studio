@@ -1,0 +1,151 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#leo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-18",
+ "variant": "pov",
+ "sign": "leo",
+ "next": "TOMORROW: VIRGO",
+ "title": "POV: your best friend is a Leo",
+ "caption": "POV: your best friend is a Leo ♌ Tag your Leo",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, your best friend is a Leo.",
+   "accent": [
+    "leo"
+   ],
+   "beats": [
+    "best"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They reply to your ugliest selfie with ten fire emojis and one word, queen.",
+   "accent": [
+    "selfie",
+    "queen"
+   ],
+   "beats": [
+    "selfie",
+    "queen"
+   ],
+   "say": [
+    "ugly selfie",
+    "SLAY. POST IT.",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They hype you up louder than your own mother ever did.",
+   "accent": [
+    "hype",
+    "louder"
+   ],
+   "beats": [
+    "hype",
+    "louder"
+   ],
+   "say": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "Someone talks badly about you, and they go off, in public.",
+   "accent": [
+    "talks",
+    "public"
+   ],
+   "beats": [
+    "talks",
+    "off"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "But they will bring up the time you left them on read.",
+   "accent": [
+    "bring",
+    "read"
+   ],
+   "beats": [
+    "bring",
+    "read"
+   ],
+   "say": [
+    "LEFT ON READ"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "At three a.m., they still pick up and say, tell me everything.",
+   "accent": [
+    "three",
+    "everything"
+   ],
+   "beats": [
+    "three",
+    "everything"
+   ],
+   "say": [
+    "TELL ME EVERYTHING"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They would never say it, but you're their favorite person alive.",
+   "accent": [
+    "never",
+    "favorite"
+   ],
+   "beats": [
+    "never",
+    "favorite"
+   ],
+   "say": [
+    "FAVORITE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Leos, comment if this is you.",
+   "accent": [
+    "leos",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Virgo is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "virgo",
+    "follow"
+   ]
+  }
+ ]
+}

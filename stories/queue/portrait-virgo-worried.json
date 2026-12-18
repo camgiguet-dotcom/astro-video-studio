@@ -1,0 +1,144 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#virgo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-18",
+ "sign": "virgo",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Virgos aren't judging you. They're worried.",
+ "caption": "Virgos aren't judging you. They're worried about you. 🌿",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Virgos aren't judging you. They're worrying about you.",
+   "accent": [
+    "virgos",
+    "worrying"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They notice the tiny things: your cough, your skipped lunch, your quiet voice.",
+   "accent": [
+    "notice"
+   ],
+   "hud": [
+    "SCANNING",
+    "4 PEOPLE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "memory",
+   "text": "They remember your coffee order, your allergies, and the exact day it went wrong.",
+   "accent": [
+    "remember"
+   ],
+   "hud": [
+    "DETAILS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text, did you eat? Did you get home safe?",
+   "accent": [
+    "eat",
+    "safe"
+   ],
+   "beats": [
+    "eat",
+    "safe"
+   ],
+   "say": [
+    "did you eat?",
+    "yes mom",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3c",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "They fix your problem before you even finish explaining it.",
+   "accent": [
+    "fix",
+    "finish"
+   ],
+   "beats": [
+    "fix",
+    "finish"
+   ],
+   "say": [
+    "FIXED"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them picky, critical, controlling.",
+   "accent": [
+    "picky",
+    "critical",
+    "controlling"
+   ],
+   "labels": [
+    "picky",
+    "critical",
+    "controlling"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just care about everything louder than they would ever admit.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "CARING",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Virgo, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

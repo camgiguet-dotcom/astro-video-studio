@@ -1,0 +1,161 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-18",
+ "variant": "each-sign",
+ "series": "you-move-on",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when you move on",
+ "caption": "What each sign does when you move on 💔 Virgo's is the worst. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you move on. Virgo's is the worst.",
+   "accent": [
+    "move",
+    "worst"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "Aries pretends not to care, then watches your story four times in a row.",
+   "accent": [
+    "aries",
+    "watches"
+   ],
+   "beats": [
+    "watches",
+    "row"
+   ],
+   "say": [
+    "WATCHED AGAIN"
+   ],
+   "sign": "aries"
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "prop": "playlist",
+   "text": "Taurus acts totally fine, then plays your favorite song on repeat in the car.",
+   "accent": [
+    "taurus",
+    "repeat"
+   ],
+   "beats": [
+    "fine",
+    "repeat"
+   ],
+   "say": [
+    "our song",
+    "again",
+    "again"
+   ],
+   "sign": "taurus"
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "Gemini texts you a random joke at midnight, just to see if you reply.",
+   "accent": [
+    "gemini",
+    "midnight"
+   ],
+   "beats": [
+    "texts",
+    "reply"
+   ],
+   "say": [
+    "remember this lol",
+    "who's this?",
+    "MESSAGES"
+   ],
+   "sign": "gemini"
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "Cancer smiles at everyone, then cries in the shower the moment they're alone.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "smiles",
+    "cries"
+   ],
+   "say": [
+    "I'm happy for you"
+   ],
+   "sign": "cancer"
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "Leo posts the best photo of their life, then checks who liked it.",
+   "accent": [
+    "leo",
+    "liked"
+   ],
+   "beats": [
+    "posts",
+    "liked"
+   ],
+   "say": [
+    "WHO LIKED IT?"
+   ],
+   "sign": "leo"
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "Virgo says I'm happy for you, means it, and still can't sleep for weeks.",
+   "accent": [
+    "virgo",
+    "sleep"
+   ],
+   "beats": [
+    "happy",
+    "sleep"
+   ],
+   "say": [
+    "HAPPY FOR YOU :)"
+   ],
+   "sign": "virgo"
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LEO. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
