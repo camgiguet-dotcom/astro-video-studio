@@ -1,0 +1,137 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#taurus",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-19",
+ "variant": "portrait",
+ "sign": "taurus",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Taurus isn't lazy. They're picky.",
+ "caption": "Taurus isn't lazy. They're picky about who gets their energy. 🐂",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Taurus isn't lazy. They're just picky about who gets their energy.",
+   "accent": [
+    "taurus",
+    "picky"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They sleep until noon, but smile when you say anything, and remember every word.",
+   "accent": [
+    "smile",
+    "every"
+   ],
+   "hud": [
+    "WORDS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They cancel the party, then show up outside your door when you cry.",
+   "accent": [
+    "cancel",
+    "outside"
+   ],
+   "beats": [
+    "cancel",
+    "outside"
+   ],
+   "say": [
+    "can't come tonight",
+    "I'm outside",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They remember your favorite meal, and order it before you arrive.",
+   "accent": [
+    "favorite",
+    "arrive"
+   ],
+   "beats": [
+    "remember",
+    "arrive"
+   ],
+   "say": [
+    "YOUR ORDER"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them lazy, spoiled, stubborn.",
+   "accent": [
+    "lazy",
+    "spoiled",
+    "stubborn"
+   ],
+   "labels": [
+    "lazy",
+    "spoiled",
+    "stubborn"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "They just protect their peace, and give the rest to people who earn it.",
+   "accent": [
+    "peace",
+    "earn"
+   ],
+   "beats": [
+    "protect",
+    "earn"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Taurus, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "TAURUS. APRIL 29"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

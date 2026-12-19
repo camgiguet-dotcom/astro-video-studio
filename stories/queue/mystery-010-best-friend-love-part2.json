@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-19",
+ "variant": "ranking",
+ "series": "best-friend-love",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who loves their best friend",
+ "caption": "The sign who loves their best friend in silence 💘 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign falls for their best friend, and hides it for years. Quietly.",
+   "accent": [
+    "hides",
+    "years"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "virgo",
+   "fake": "pisces",
+   "text": "And number one is Pisces? Wait. Change of mind. It's Virgo.",
+   "accent": [
+    "change",
+    "virgo"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "Virgo notices your coffee order, your bad days, your exact laugh. Quietly.",
+   "accent": [
+    "virgo",
+    "quietly"
+   ],
+   "beats": [
+    "notices",
+    "quietly"
+   ],
+   "say": [
+    "NOTED"
+   ],
+   "sign": "virgo",
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They help you write a text to someone else, smiling the whole time.",
+   "accent": [
+    "write",
+    "smiling"
+   ],
+   "beats": [
+    "write",
+    "smiling"
+   ],
+   "say": [
+    "send it, you got this",
+    "omg thank you!!",
+    "MESSAGES"
+   ],
+   "sign": "virgo",
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "Three a.m., they are still awake, rereading every message you ever sent.",
+   "accent": [
+    "awake",
+    "rereading"
+   ],
+   "beats": [
+    "awake",
+    "rereading"
+   ],
+   "say": [
+    "SAVED"
+   ],
+   "sign": "virgo",
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. VIRGO."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

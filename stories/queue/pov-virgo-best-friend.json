@@ -1,0 +1,137 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#virgo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-19",
+ "variant": "pov",
+ "sign": "virgo",
+ "next": "TOMORROW: LIBRA",
+ "title": "POV: your best friend is a Virgo",
+ "caption": "POV: your best friend is a Virgo ♍ Tag your Virgo",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're best friends with a Virgo.",
+   "accent": [
+    "virgo"
+   ],
+   "beats": [
+    "friends"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text did you eat, before they even say good morning.",
+   "accent": [
+    "eat",
+    "morning"
+   ],
+   "beats": [
+    "eat",
+    "morning"
+   ],
+   "say": [
+    "did you eat?",
+    "yes mom",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They build a color coded spreadsheet for your trip, with backup plans.",
+   "accent": [
+    "spreadsheet",
+    "backup"
+   ],
+   "beats": [
+    "spreadsheet",
+    "backup"
+   ],
+   "say": [
+    "TRIP PLAN"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They notice your sad face before you even sit down.",
+   "accent": [
+    "notice",
+    "sad"
+   ],
+   "beats": [
+    "notice",
+    "sit"
+   ],
+   "say": [
+    "NOTICED"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They say I'm not worried, then text you at midnight: home safe?",
+   "accent": [
+    "worried",
+    "safe"
+   ],
+   "beats": [
+    "worried",
+    "safe"
+   ],
+   "say": [
+    "I'M NOT WORRIED"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They roast your ex for an hour, then bring you soup.",
+   "accent": [
+    "roast",
+    "soup"
+   ],
+   "beats": [
+    "roast",
+    "soup"
+   ],
+   "say": [
+    "he was never good enough"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Virgos, comment if this is you.",
+   "accent": [
+    "virgos",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Libra is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

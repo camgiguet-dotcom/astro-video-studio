@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-19",
+ "variant": "each-sign",
+ "series": "you-move-on",
+ "part": 2,
+ "next": "NEW SERIES TOMORROW",
+ "title": "What each sign does when you move on",
+ "caption": "What each sign does when you move on 💔 Wait for Pisces. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you move on. Wait for Pisces.",
+   "accent": [
+    "move",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "Libra makes a pros and cons list about you, then cries over it.",
+   "accent": [
+    "libra",
+    "cries"
+   ],
+   "beats": [
+    "list",
+    "cries"
+   ],
+   "say": [
+    "PROS AND CONS"
+   ],
+   "sign": "libra"
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "prop": "block",
+   "text": "Scorpio blocks you, then checks your profile from three fake accounts.",
+   "accent": [
+    "scorpio",
+    "fake"
+   ],
+   "beats": [
+    "blocks",
+    "fake"
+   ],
+   "say": [
+    "NEW ACCOUNT"
+   ],
+   "sign": "scorpio"
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "Sagittarius books a flight, and tells everyone they're finally free.",
+   "accent": [
+    "sagittarius",
+    "free"
+   ],
+   "beats": [
+    "flight",
+    "free"
+   ],
+   "say": [
+    "ONE WAY"
+   ],
+   "sign": "sagittarius"
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "Capricorn gets a promotion, then wonders who they should tell first.",
+   "accent": [
+    "capricorn",
+    "tell"
+   ],
+   "beats": [
+    "promotion",
+    "tell"
+   ],
+   "say": [
+    "PROMOTED"
+   ],
+   "sign": "capricorn"
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "prop": "mute",
+   "text": "Aquarius goes silent, then likes a photo from two years ago.",
+   "accent": [
+    "aquarius",
+    "likes"
+   ],
+   "beats": [
+    "silent",
+    "likes"
+   ],
+   "say": [
+    "GONE QUIET"
+   ],
+   "sign": "aquarius"
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "Pisces dreams about you, wakes up crying, and acts normal by breakfast.",
+   "accent": [
+    "pisces",
+    "normal"
+   ],
+   "beats": [
+    "dreams",
+    "normal"
+   ],
+   "say": [
+    "still thinking of u"
+   ],
+   "sign": "pisces"
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
