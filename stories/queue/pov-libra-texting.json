@@ -1,0 +1,138 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "libra",
+ "voice": "af_heart",
+ "hashtags": [
+  "#libra",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-20",
+ "next": "TOMORROW: SCORPIO",
+ "title": "POV: you're texting a Libra",
+ "caption": "POV: you're texting a Libra ♎ Tag your Libra",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're texting a Libra.",
+   "accent": [
+    "libra"
+   ],
+   "beats": [
+    "texting"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They write five replies, delete four, then send you one very polite emoji.",
+   "accent": [
+    "delete",
+    "emoji"
+   ],
+   "beats": [
+    "delete",
+    "emoji"
+   ],
+   "say": [
+    "lol sure!",
+    "wait no",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "You ask where to eat. They say, wherever you want, then judge it.",
+   "accent": [
+    "eat",
+    "judge"
+   ],
+   "beats": [
+    "wherever",
+    "judge"
+   ],
+   "say": [
+    "WHATEVER YOU WANT"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They're clearly annoyed, but they type, no worries at all, and add a smiley.",
+   "accent": [
+    "annoyed",
+    "worries"
+   ],
+   "beats": [
+    "annoyed",
+    "worries"
+   ],
+   "say": [
+    "NO WORRIES :)"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "You go quiet for one evening, and they check on you within the hour.",
+   "accent": [
+    "quiet",
+    "hour"
+   ],
+   "beats": [
+    "quiet",
+    "hour"
+   ],
+   "say": [
+    "you ok?"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "And their compliments always land, like they quietly studied you for months.",
+   "accent": [
+    "compliments",
+    "studied"
+   ],
+   "beats": [
+    "compliments",
+    "studied"
+   ],
+   "say": [
+    "LAND"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Libras, comment if this is you.",
+   "accent": [
+    "libras",
+    "comment"
+   ],
+   "bubble": "SURE, WHATEVER"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Scorpio is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "flirt",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-20",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "gemini",
+ "rank2": "aries",
+ "reveal": {
+  "sign": "libra",
+  "fake": "leo"
+ },
+ "title": "The 3 signs who flirt with everyone",
+ "caption": "Number two will surprise you. Guess number one in the comments 😏",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs flirt with everyone. Number two will surprise you.",
+   "accent": [
+    "flirt",
+    "surprise"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Gemini. They flirt by text, then swear it was just being friendly, every single time.",
+   "accent": [
+    "gemini",
+    "friendly"
+   ],
+   "beats": [
+    "flirt",
+    "friendly"
+   ],
+   "say": [
+    "you're funny",
+    "haha stop",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "night",
+   "text": "Fifteen people think they're the one. Gemini can't remember a single name.",
+   "accent": [
+    "fifteen",
+    "name"
+   ],
+   "beats": [
+    "fifteen",
+    "name"
+   ],
+   "say": [
+    "HAHA!"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 2,
+   "prop": "fire",
+   "text": "Number two, Aries. They flirt loudly, and the whole room feels it.",
+   "accent": [
+    "aries",
+    "loudly"
+   ],
+   "beats": [
+    "flirt",
+    "feels"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 2,
+   "prop": "eye",
+   "text": "Then they suddenly get shy, the second someone actually flirts back.",
+   "accent": [
+    "shy",
+    "back"
+   ],
+   "beats": [
+    "shy",
+    "back"
+   ],
+   "say": [
+    "PLOT TWIST"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S LEO RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

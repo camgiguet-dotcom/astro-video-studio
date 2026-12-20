@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "ex-new",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-20",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when they see their ex with someone new",
+ "caption": "Virgo's is the scariest. Which one are you? 💔",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they see their ex with someone new. Virgo's is the scariest.",
+   "accent": [
+    "ex",
+    "scariest"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries laughs it off, then punches a pillow in the car.",
+   "accent": [
+    "aries",
+    "pillow"
+   ],
+   "beats": [
+    "laughs",
+    "punches"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "eye",
+   "text": "Taurus stares at the new person and memorizes every flaw.",
+   "accent": [
+    "taurus",
+    "flaw"
+   ],
+   "beats": [
+    "stares",
+    "memorizes"
+   ],
+   "say": [
+    "FLAWS: 14"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini texts a friend, who is that, with six question marks.",
+   "accent": [
+    "gemini",
+    "who"
+   ],
+   "beats": [
+    "texts",
+    "question"
+   ],
+   "say": [
+    "who is THAT??",
+    "??????",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer says I'm happy for them, then cries at the grocery store.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "happy",
+    "cries"
+   ],
+   "say": [
+    "I'm happy for them"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo walks past with perfect hair, pretending not to care.",
+   "accent": [
+    "leo",
+    "perfect"
+   ],
+   "beats": [
+    "walks",
+    "pretending"
+   ],
+   "say": [
+    "DOESN'T CARE"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo finds their whole life online, then builds a list of reasons.",
+   "accent": [
+    "virgo",
+    "list"
+   ],
+   "beats": [
+    "finds",
+    "list"
+   ],
+   "say": [
+    "WHY THEY'RE WORSE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "ARIES. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

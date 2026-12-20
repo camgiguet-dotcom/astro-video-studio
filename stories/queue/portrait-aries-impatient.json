@@ -1,0 +1,128 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "aries",
+ "hashtags": [
+  "#aries",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-20",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Aries isn't impatient. They're real.",
+ "caption": "Aries isn't impatient. They're real. 🔥",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aries isn't impatient. They just can't fake what they feel.",
+   "accent": [
+    "aries",
+    "feel"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They walk into a room, and everyone's mood shifts within five minutes.",
+   "accent": [
+    "mood"
+   ],
+   "hud": [
+    "SCANNING",
+    "ENERGY"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text back in seconds, because waiting feels like being ignored.",
+   "accent": [
+    "seconds",
+    "ignored"
+   ],
+   "beats": [
+    "text",
+    "ignored"
+   ],
+   "say": [
+    "you up?",
+    "yes obviously",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "memory",
+   "text": "They smile big, and they remember every single person who showed up for them.",
+   "accent": [
+    "smile",
+    "every"
+   ],
+   "hud": [
+    "PEOPLE WHO CAME",
+    ""
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them rude, bossy, intense.",
+   "accent": [
+    "rude",
+    "intense"
+   ],
+   "labels": [
+    "rude",
+    "bossy",
+    "intense"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just love everything louder than anyone else even dares to, and mean every word.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "LOVE",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Aries, comment your birthday.",
+   "accent": [
+    "aries",
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
