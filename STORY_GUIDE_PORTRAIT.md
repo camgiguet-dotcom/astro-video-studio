@@ -8,6 +8,8 @@ Planning (Camille, 2026-12-07) : **OBJECTIF N°1 = GAGNER DES ABONNÉS.** 4 vid�
 - **pov dating** : ce qui a percé (Gemini, 4 500 vues, 99 partages) = des phrases ultra précises et drôles qu'on veut ENVOYER à quelqu'un (« tag your Gemini »). Chaque vignette doit être une situation concrète et taquine, pas une qualité générale.
 - **portrait** : le hook « X isn't Y. They're Z. » marche quand Y est le reproche le plus connu du signe (Aquarius « distant », Pisces « zoning out », Taurus « stubborn »). Toujours prendre LE cliché n°1 du signe.
 - **month babies : ARRÊTÉ** (60-73 % de swipe, 3-7 s regardées).
+- **2026-12-20 : le visuel ne doit plus se répéter.** Couleur et pose de départ changent automatiquement à chaque vidéo (src/portrait.jsx, grâce au champ `date`, obligatoire). Côté texte : la 1re phrase, la 1re mini-scène et la chute doivent être différentes des 12 dernières vidéos ; ne pas reprendre toujours « messages », « 3 AM », l'œil ou le cœur comme props.
+- Instagram reste bloqué vers 135 vues (50 % de swipe) même depuis le titre en gros du 16/12 : ce changement seul n'a rien débloqué.
 - Le titre s'affiche en gros sur la 1re demi-seconde (automatique) : le `title` doit donc être court (≤ 45 caractères) et compréhensible sans le son.
 
 ## RÈGLE D'OR (Camille, 2026-12-07) : JAMAIS « PART » AVANT LA TOUTE FIN

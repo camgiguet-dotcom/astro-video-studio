@@ -897,6 +897,17 @@ const sfxFor = (sc, v) => {
   }
 };
 
+// ---------- une couleur différente par vidéo (2026-12-20 : toutes les vidéos étaient identiques, violet + même pose) ----------
+// les 4 vidéos d'un même jour ont 4 teintes différentes, et chaque format change de teinte tous les jours
+const HUES = [0, -58, 48, -105, 88];
+const VARIANTS = ['each-sign', 'ranking', 'portrait', 'pov'];
+const COVER_POSES = ['up', 'open', 'point', 'think', 'pointL'];
+const lookOf = (story) => {
+  const d = Math.floor(Date.parse(story.date || '2026-12-20') / 86400000) || 0;
+  const vi = Math.max(0, VARIANTS.indexOf(story.variant || 'portrait'));
+  return { hue: HUES[(d + vi) % HUES.length], pose: COVER_POSES[(d + vi * 2) % COVER_POSES.length] || 'up' };
+};
+
 // ---------- composition ----------
 export const Portrait = ({ v, story, voice }) => {
   const frame = useCurrentFrame();
@@ -938,9 +949,10 @@ export const Portrait = ({ v, story, voice }) => {
   // 2026-12-15 (stats IG : 50-70 % de swipe) : plus d'image 0 noire, le décor est là tout de suite
   const stageOn = 1;
   // et le titre en gros (= miniature) sur la 1re demi-seconde, puis il s'efface : on comprend le sujet sans le son
-  const coverOn = interpolate(t, [0.45, 0.75], [1, 0], clamp);
+  // 2026-12-20 : coupe nette (le fondu superposait le titre et les sous-titres)
+  const coverOn = t < 0.55 ? 1 : 0;
   return (
-    <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
+    <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden', filter: `hue-rotate(${lookOf(story).hue}deg)` }}>
       <AbsoluteFill style={{ transform: `translate(${(panX + whip) * 0.35}px, ${panY * 0.35}px) scale(${1.04 + (zoom - 1) * 0.3})` }}><Stage t={t} on={stageOn} /></AbsoluteFill>
       <AbsoluteFill style={{ opacity: stageOn, transform: cam, transformOrigin: `540px ${FLOOR - 300}px`, filter: whipK > 0.05 ? `blur(${whipK * 7}px)` : undefined }}>
         {echo > 0 && [-90, -45].map((dy, i) => (
@@ -948,7 +960,7 @@ export const Portrait = ({ v, story, voice }) => {
         ))}
         <AbsoluteFill style={{ filter: echo ? `blur(${echo * 2}px)` : undefined }}>{content}</AbsoluteFill>
       </AbsoluteFill>
-      {coverOn > 0 && <AbsoluteFill style={{ opacity: coverOn }}><PortraitCover story={story} /></AbsoluteFill>}
+      {coverOn > 0 && <AbsoluteFill style={{ opacity: coverOn }}><PortraitCover story={story} nested /></AbsoluteFill>}
       {coverOn < 1 && <Caption v={v} story={story} t={t} />}
       <Audio src={staticFile(voice)} />
       {/* musique « cosmic » très légère (validée par Camille le 2026-12-01 : ~15 dB sous la voix) */}
@@ -964,7 +976,7 @@ export const Portrait = ({ v, story, voice }) => {
 };
 
 // ---------- couverture (miniature Instagram / TikTok) ----------
-export const PortraitCover = ({ story }) => {
+export const PortraitCover = ({ story, nested }) => {
   const sKey = ['each-sign', 'horoscope'].includes(story.variant) ? null : story.sign || (story.scenes.find((s) => s.sign) || {}).sign || null;
   const sign = sKey ? SIGNS[sKey] : null;
   const acc = new Set(story.scenes.flatMap((s) => s.accent || []).map(norm));
@@ -975,7 +987,7 @@ export const PortraitCover = ({ story }) => {
   const badge = { 'each-sign': 'ALL 12 SIGNS', ranking: 'TOP 3', pov: 'POV', horoscope: story.date || 'HOROSCOPE', flags: 'RED FLAG / GREEN FLAG', month: `${(story.month || '').toUpperCase()} BABIES` }[variant];
   const badge2 = story.part && variant === 'each-sign' ? 'EACH SIGN' : badge;  // jamais de « PART » sur la miniature (Camille, 2026-12-07)
   return (
-    <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden' }}>
+    <AbsoluteFill style={{ background: '#05020c', overflow: 'hidden', filter: nested ? undefined : `hue-rotate(${lookOf(story).hue}deg)` }}>
       <Stage t={3} on={1} />
       {badge2 && <div style={{ position: 'absolute', left: 0, right: 0, top: 230, display: 'flex', justifyContent: 'center' }}>
         <div style={{ fontFamily: MONO, fontSize: 40, letterSpacing: 8, color: '#fff', padding: '14px 34px', borderRadius: 40, border: `3px solid ${PINK}`, background: 'rgba(255,79,200,0.2)', boxShadow: `0 0 30px ${PINK}88` }}>{badge2}</div>
@@ -987,7 +999,7 @@ export const PortraitCover = ({ story }) => {
         })}
       </div>
       {variant === 'flags' && <><Flag x={120} color={RED} t={1} /><Flag x={760} color={GREEN} t={2} /></>}
-      <Stick x={540} y={FLOOR} s={0.85} color="white" glyph={sign && sign.glyph} pose="up" t={0} />
+      <Stick x={540} y={FLOOR} s={0.85} color="white" glyph={sign && sign.glyph} pose={lookOf(story).pose} t={0} />
       {sign && <div style={{ position: 'absolute', left: 0, right: 0, top: 330, textAlign: 'center', fontFamily: SYMBOL, fontSize: 120, color: PINK2, filter: `drop-shadow(0 0 20px ${PINK})` }}>{G(sign.glyph)}</div>}
     </AbsoluteFill>
   );
