@@ -1,0 +1,158 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "ex-new",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-21",
+ "part": 2,
+ "next": "NEW ONE TOMORROW",
+ "title": "What each sign does when they see their ex with someone new",
+ "caption": "Wait for Pisces. Which one are you? 💔",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they see their ex with someone new. Wait for Pisces.",
+   "accent": [
+    "ex",
+    "Pisces"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra says they're fine with it, then asks everyone for their opinion.",
+   "accent": [
+    "libra",
+    "opinion"
+   ],
+   "beats": [
+    "fine",
+    "opinion"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "block",
+   "text": "Scorpio smiles, nods, and quietly blocks the new person too.",
+   "accent": [
+    "scorpio",
+    "blocks"
+   ],
+   "beats": [
+    "smiles",
+    "blocks"
+   ],
+   "say": [
+    "NEW PERSON: GONE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a flight to somewhere far, that very same night.",
+   "accent": [
+    "sagittarius",
+    "flight"
+   ],
+   "beats": [
+    "books",
+    "night"
+   ],
+   "say": [
+    "ONE WAY"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn gets a promotion by Friday, and mentions it casually.",
+   "accent": [
+    "capricorn",
+    "promotion"
+   ],
+   "beats": [
+    "promotion",
+    "casually"
+   ],
+   "say": [
+    "PROMOTED"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius says good for them, and truly disappears for two weeks.",
+   "accent": [
+    "aquarius",
+    "disappears"
+   ],
+   "beats": [
+    "good",
+    "disappears"
+   ],
+   "say": [
+    "MOVED ON",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "playlist",
+   "text": "Pisces makes a playlist called not crying, then cries to it.",
+   "accent": [
+    "pisces",
+    "crying"
+   ],
+   "beats": [
+    "playlist",
+    "crying"
+   ],
+   "say": [
+    "not crying",
+    "sad song 1",
+    "sad song 2"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "SCORPIO. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "flirt",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-21",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who flirts with everyone",
+ "caption": "The sign who flirts with everyone 😏 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign flirts with everyone. And you've probably fallen for one.",
+   "accent": [
+    "flirts",
+    "fallen"
+   ]
+  },
+  {
+   "id": "sl",
+   "scene": "slot",
+   "sign": "libra",
+   "fake": "leo",
+   "text": "And number one is Leo? Wait. Change of mind. It's Libra.",
+   "accent": [
+    "change",
+    "libra"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "eye",
+   "text": "Libra doesn't try. They just look at you like you're the only one.",
+   "accent": [
+    "libra",
+    "only"
+   ],
+   "beats": [
+    "look",
+    "only"
+   ],
+   "say": [
+    "NOTICED"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "phone",
+   "text": "Then they send the same warm text to four people, and mean it every time.",
+   "accent": [
+    "four",
+    "mean"
+   ],
+   "beats": [
+    "warm",
+    "mean"
+   ],
+   "say": [
+    "thinking of you",
+    "you're so sweet",
+    "MESSAGES"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "They can't pick, because everyone gets their charm, and nobody leaves disappointed.",
+   "accent": [
+    "pick",
+    "charm"
+   ],
+   "beats": [
+    "pick",
+    "charm"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. LIBRA."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

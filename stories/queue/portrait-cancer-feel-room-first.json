@@ -1,0 +1,125 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "cancer",
+ "title": "Cancers aren't moody. They notice.",
+ "caption": "Cancers aren't moody. They felt it first. \ud83e\udd80",
+ "hashtags": [
+  "#cancer",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-21",
+ "next": "YOUR SIGN IS NEXT",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Cancers aren't moody. They felt the room change before you did.",
+   "accent": [
+    "cancers",
+    "moody"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They notice the one person who stopped laughing at dinner.",
+   "accent": [
+    "dinner"
+   ],
+   "hud": [
+    "SCANNING",
+    "6 PEOPLE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "memory",
+   "text": "They smile, and quietly remember every little thing you mentioned once.",
+   "accent": [
+    "every"
+   ],
+   "hud": [
+    "DETAILS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "Then they show up with soup and a blanket before you say you're sick.",
+   "accent": [
+    "soup",
+    "blanket"
+   ],
+   "beats": [
+    "soup",
+    "blanket"
+   ],
+   "say": [
+    "CARE"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them moody, sensitive, clingy.",
+   "accent": [
+    "moody",
+    "sensitive",
+    "clingy"
+   ],
+   "labels": [
+    "moody",
+    "sensitive",
+    "clingy"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just feel everything louder than they ever let you see, and love you anyway.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Cancer, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

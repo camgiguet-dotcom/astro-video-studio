@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "voice": "af_heart",
+ "variant": "pov",
+ "sign": "scorpio",
+ "title": "POV: you just lied to a Scorpio",
+ "caption": "POV: you lied to a Scorpio \ud83e\udd82 Tag your Scorpio",
+ "hashtags": [
+  "#scorpio",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-21",
+ "next": "TOMORROW: SAGITTARIUS",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you just lied to a Scorpio.",
+   "accent": [
+    "scorpio"
+   ],
+   "beats": [
+    "lied"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They don't yell. They just look at you, and wait.",
+   "accent": [
+    "yell",
+    "wait"
+   ],
+   "beats": [
+    "yell",
+    "wait"
+   ],
+   "say": [
+    "WAITING"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They already screenshotted the proof, three weeks ago.",
+   "accent": [
+    "screenshotted",
+    "proof"
+   ],
+   "beats": [
+    "screenshotted",
+    "proof"
+   ],
+   "say": [
+    "i never said that",
+    "SCREENSHOT",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They say it's fine, in a voice that isn't.",
+   "accent": [
+    "fine"
+   ],
+   "beats": [
+    "fine",
+    "isn't"
+   ],
+   "say": [
+    "IT'S FINE :)"
+   ]
+  },
+  {
+   "id": "v3b",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "Then they calmly list every other time you did it.",
+   "accent": [
+    "list",
+    "time"
+   ],
+   "beats": [
+    "list",
+    "time"
+   ],
+   "say": [
+    "EVERY TIME"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "You apologize for an hour, and the door stays closed.",
+   "accent": [
+    "apologize",
+    "closed"
+   ],
+   "beats": [
+    "apologize",
+    "closed"
+   ],
+   "say": [
+    "TRUST",
+    "CLOSED",
+    "OPEN"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "But tell them the truth first, and they'd protect you forever.",
+   "accent": [
+    "truth",
+    "forever"
+   ],
+   "beats": [
+    "truth",
+    "forever"
+   ],
+   "say": [
+    "LOYAL"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Scorpios, comment if this is you.",
+   "accent": [
+    "scorpios",
+    "comment"
+   ],
+   "bubble": "NOTED. FOREVER."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Sagittarius is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
