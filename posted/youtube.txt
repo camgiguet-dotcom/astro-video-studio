@@ -61,3 +61,4 @@ portrait-taurus-picky-energy
 each-sign-ex-new-part1
 portrait-aries-impatient
 each-sign-ex-new-part2
+portrait-cancer-feel-room-first
