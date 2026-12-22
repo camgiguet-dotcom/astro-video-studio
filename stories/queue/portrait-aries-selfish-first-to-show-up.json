@@ -1,0 +1,131 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "aries",
+ "date": "2026-12-22",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Aries aren't selfish. They show up first.",
+ "caption": "Aries aren't selfish. They show up first. 🔥",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aries aren't selfish. They're the first person to show up.",
+   "accent": [
+    "aries",
+    "first"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They smile, then quietly remember every little thing you ever said you needed.",
+   "accent": [
+    "smile",
+    "every"
+   ],
+   "hud": [
+    "NEEDS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "Your text says bad day. Their reply says I'm outside, right now.",
+   "accent": [
+    "bad",
+    "outside"
+   ],
+   "beats": [
+    "bad",
+    "outside"
+   ],
+   "say": [
+    "bad day",
+    "I'm outside",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "They'll argue with your landlord, your ex, and your boss, all before breakfast.",
+   "accent": [
+    "argue",
+    "boss"
+   ],
+   "beats": [
+    "argue",
+    "boss"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them selfish, bossy, reckless.",
+   "accent": [
+    "selfish",
+    "bossy",
+    "reckless"
+   ],
+   "labels": [
+    "selfish",
+    "bossy",
+    "reckless"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just love with everything, and it comes out louder than planned.",
+   "accent": [
+    "everything",
+    "louder"
+   ],
+   "hud": [
+    "LOVE",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Aries, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#aries",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ]
+}

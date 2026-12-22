@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "need-to-talk",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-22",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when you say we need to talk",
+ "caption": "What each sign does when you say we need to talk 😬 Virgo's is the funniest. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you say we need to talk. Virgo's is the funniest.",
+   "accent": [
+    "talk",
+    "funniest"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries says go ahead, then interrupts before you finish the first sentence.",
+   "accent": [
+    "aries",
+    "interrupts"
+   ],
+   "beats": [
+    "go",
+    "interrupts"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus goes completely silent and stares at you like a locked door.",
+   "accent": [
+    "taurus",
+    "silent"
+   ],
+   "beats": [
+    "silent",
+    "locked"
+   ],
+   "say": [
+    "LOCKED"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini cracks a joke first, then checks your face to see how bad it is.",
+   "accent": [
+    "gemini",
+    "joke"
+   ],
+   "beats": [
+    "joke",
+    "bad"
+   ],
+   "say": [
+    "lol ok what",
+    "we need to talk",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer is already crying in their head before you say the next word.",
+   "accent": [
+    "cancer",
+    "crying"
+   ],
+   "beats": [
+    "crying",
+    "word"
+   ],
+   "say": [
+    "what did I do"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo says sure, then panics all day about what they did wrong.",
+   "accent": [
+    "leo",
+    "panics"
+   ],
+   "beats": [
+    "sure",
+    "panics"
+   ],
+   "say": [
+    "WHAT DID I DO"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo has already written down five possible reasons, with solutions attached.",
+   "accent": [
+    "virgo",
+    "solutions"
+   ],
+   "beats": [
+    "written",
+    "solutions"
+   ],
+   "say": [
+    "POSSIBLE REASONS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "VIRGO. SO TRUE."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

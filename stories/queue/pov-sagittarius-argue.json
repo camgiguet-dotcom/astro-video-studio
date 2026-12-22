@@ -1,0 +1,132 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "sagittarius",
+ "voice": "af_heart",
+ "date": "2026-12-22",
+ "next": "TOMORROW: CAPRICORN",
+ "title": "POV: you're arguing with a Sagittarius",
+ "caption": "POV: you're arguing with a Sagittarius ♐ Tag yours",
+ "hashtags": [
+  "#sagittarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're arguing with a Sagittarius.",
+   "accent": [
+    "sagittarius"
+   ],
+   "beats": [
+    "arguing"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "They get loud fast, then laugh like nothing happened five seconds ago.",
+   "accent": [
+    "loud",
+    "laugh"
+   ],
+   "beats": [
+    "loud",
+    "laugh"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They say the blunt thing you were avoiding, and it's annoyingly right.",
+   "accent": [
+    "blunt",
+    "right"
+   ],
+   "beats": [
+    "blunt",
+    "right"
+   ],
+   "say": [
+    "RIGHT"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "Ten minutes later, they forgot who started it and want snacks.",
+   "accent": [
+    "forgot",
+    "snacks"
+   ],
+   "beats": [
+    "forgot",
+    "snacks"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "And somehow you feel closer afterwards, which is the most annoying part.",
+   "accent": [
+    "closer",
+    "annoying"
+   ],
+   "beats": [
+    "closer",
+    "annoying"
+   ],
+   "say": [
+    "CLOSER"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text you a meme an hour later. That's their whole apology.",
+   "accent": [
+    "meme",
+    "apology"
+   ],
+   "beats": [
+    "meme",
+    "apology"
+   ],
+   "say": [
+    "lol this is us",
+    "ok fine",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Sagittarians, comment if this is you.",
+   "accent": [
+    "comment",
+    "sagittarians"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Capricorn is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

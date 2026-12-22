@@ -1,0 +1,135 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "love-bomb",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-22",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "gemini",
+ "rank2": "libra",
+ "reveal": {
+  "sign": "aries",
+  "fake": "scorpio"
+ },
+ "title": "The 3 signs who love bomb you",
+ "caption": "The 3 signs who love bomb you 💣 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs will love bomb you in a week. Number two is the most dangerous.",
+   "accent": [
+    "week",
+    "dangerous"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Gemini. Good morning texts, a made-up nickname, and a playlist by day two.",
+   "accent": [
+    "gemini",
+    "nickname"
+   ],
+   "beats": [
+    "texts",
+    "playlist"
+   ],
+   "say": [
+    "good morning you",
+    "miss u already",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "heart",
+   "text": "Then your Friday plans go quiet, and they're suddenly busy for weeks.",
+   "accent": [
+    "quiet",
+    "busy"
+   ],
+   "beats": [
+    "quiet",
+    "busy"
+   ],
+   "say": [
+    "FEELINGS"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "libra",
+   "rank": 2,
+   "prop": "list",
+   "text": "Number two, Libra. They fall for the idea of you and pick the wedding colors.",
+   "accent": [
+    "libra",
+    "wedding"
+   ],
+   "beats": [
+    "idea",
+    "wedding"
+   ],
+   "say": [
+    "WEDDING COLORS"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "libra",
+   "rank": 2,
+   "prop": "door",
+   "text": "Then one honest argument, and they quietly vanish.",
+   "accent": [
+    "argument",
+    "vanish"
+   ],
+   "beats": [
+    "argument",
+    "vanish"
+   ],
+   "say": [
+    "ARGUMENT",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S SCORPIO RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
