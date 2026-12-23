@@ -1,0 +1,154 @@
+{
+ "format": "portrait",
+ "gap": 0.2,
+ "tight": true,
+ "voice": "af_heart",
+ "speed": 1.05,
+ "variant": "pov",
+ "sign": "capricorn",
+ "date": "2026-12-23",
+ "next": "TOMORROW: AQUARIUS",
+ "title": "POV: you're dating a Capricorn",
+ "caption": "POV: you're dating a Capricorn \u2651 Tag your Capricorn",
+ "hashtags": [
+  "#capricorn",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Capricorn.",
+   "accent": [
+    "capricorn"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "work",
+   "text": "They arrive ten minutes early, then judge the restaurant like an investor.",
+   "accent": [
+    "early",
+    "investor"
+   ],
+   "beats": [
+    "early",
+    "investor"
+   ],
+   "say": [
+    "5 STARS?"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "You mention a bracelet once, and your birthday gift is that exact bracelet.",
+   "accent": [
+    "bracelet",
+    "exact"
+   ],
+   "beats": [
+    "bracelet",
+    "exact"
+   ],
+   "say": [
+    "NOTES TAKEN"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "You vent about your boss, and they send a five-step plan.",
+   "accent": [
+    "boss",
+    "plan"
+   ],
+   "beats": [
+    "boss",
+    "plan"
+   ],
+   "say": [
+    "my boss is awful",
+    "step one:",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "They say I love you by fixing your car without telling you.",
+   "accent": [
+    "fixing",
+    "car"
+   ],
+   "beats": [
+    "love",
+    "fixing"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "Surprise parties? Terrifying. Unless they planned it themselves, weeks ago.",
+   "accent": [
+    "surprise",
+    "planned"
+   ],
+   "beats": [
+    "terrifying",
+    "planned"
+   ],
+   "say": [
+    "SURPRISE!"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "And behind the serious face, they're secretly the softest one in the room.",
+   "accent": [
+    "serious",
+    "softest"
+   ],
+   "beats": [
+    "serious",
+    "softest"
+   ],
+   "say": [
+    "SERIOUS",
+    "SOFT",
+    "SERIOUS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Capricorns, comment if this is you.",
+   "accent": [
+    "capricorns",
+    "comment"
+   ],
+   "bubble": "NOTED. AND TRUE."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating an Aquarius is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

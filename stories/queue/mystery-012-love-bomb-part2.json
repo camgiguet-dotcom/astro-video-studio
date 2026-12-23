@@ -1,0 +1,114 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "love-bomb",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who love bombs the hardest",
+ "caption": "The sign who love bombs the hardest \ud83d\udca3 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign falls for you in a weekend. And you've probably met one.",
+   "accent": [
+    "weekend",
+    "met"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "aries",
+   "fake": "scorpio",
+   "text": "And number one is Scorpio? Wait. Change of mind. It's Aries.",
+   "accent": [
+    "change",
+    "aries"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 1,
+   "prop": "heart",
+   "text": "Aries says you're special on the first date, and they mean it.",
+   "accent": [
+    "aries",
+    "mean"
+   ],
+   "beats": [
+    "special",
+    "mean"
+   ],
+   "say": [
+    "FEELINGS"
+   ]
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 1,
+   "prop": "trip",
+   "text": "By Sunday, they've booked a trip and introduced you to their mom.",
+   "accent": [
+    "sunday",
+    "mom"
+   ],
+   "beats": [
+    "booked",
+    "mom"
+   ],
+   "say": [
+    "MEET MOM"
+   ]
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 1,
+   "prop": "fire",
+   "text": "It's not a game. They just jump in first, with their whole heart, and hope you jump too.",
+   "accent": [
+    "game",
+    "heart"
+   ],
+   "beats": [
+    "game",
+    "heart"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. ARIES."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-23"
+}

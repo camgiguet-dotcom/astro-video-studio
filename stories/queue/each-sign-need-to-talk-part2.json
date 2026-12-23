@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "need-to-talk",
+ "part": 2,
+ "next": "NEW ONE TOMORROW",
+ "title": "What each sign does when you say we need to talk",
+ "caption": "Wait for Pisces. Which one are you? \ud83d\ude2c",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you say we need to talk. Wait for Pisces.",
+   "accent": [
+    "talk",
+    "Pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra says of course, then asks if it's serious or just medium serious.",
+   "accent": [
+    "libra",
+    "serious"
+   ],
+   "beats": [
+    "course",
+    "serious"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio goes calm and says nothing, because they already know everything.",
+   "accent": [
+    "scorpio",
+    "nothing"
+   ],
+   "beats": [
+    "calm",
+    "everything"
+   ],
+   "say": [
+    "KNOWS"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius laughs nervously, then suggests talking while walking, far away from here.",
+   "accent": [
+    "sagittarius",
+    "walking"
+   ],
+   "beats": [
+    "laughs",
+    "walking"
+   ],
+   "say": [
+    "ESCAPE ROUTE"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn opens a calendar and books the conversation for Thursday at five.",
+   "accent": [
+    "capricorn",
+    "thursday"
+   ],
+   "beats": [
+    "calendar",
+    "thursday"
+   ],
+   "say": [
+    "MEETING"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius says sure, then needs three hours alone to prepare.",
+   "accent": [
+    "aquarius",
+    "alone"
+   ],
+   "beats": [
+    "sure",
+    "alone"
+   ],
+   "say": [
+    "PREPARING",
+    "HERE",
+    "GONE"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "Pisces is already crying, and you haven't even said what it's about.",
+   "accent": [
+    "pisces",
+    "crying"
+   ],
+   "beats": [
+    "crying",
+    "about"
+   ],
+   "say": [
+    "it's about me",
+    "right?"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-23"
+}

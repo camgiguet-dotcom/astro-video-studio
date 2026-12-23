@@ -1,0 +1,138 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "portrait",
+ "sign": "aries",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Aries aren't bossy. They're protecting the plan.",
+ "caption": "Aries aren't bossy. They care too much about the plan. \ud83d\udc0f",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aries aren't bossy. They just can't watch a good plan fall apart.",
+   "accent": [
+    "aries",
+    "bossy"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "Everyone says I don't mind, so they pick the restaurant and book it.",
+   "accent": [
+    "mind",
+    "book"
+   ],
+   "beats": [
+    "mind",
+    "book"
+   ],
+   "say": [
+    "DINNER: BOOKED"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "They organize the birthday group chat, the cake, and the surprise.",
+   "accent": [
+    "organize",
+    "surprise"
+   ],
+   "beats": [
+    "organize",
+    "surprise"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "When you're nervous, they stand next to you and say, let's go.",
+   "accent": [
+    "nervous",
+    "go"
+   ],
+   "beats": [
+    "nervous",
+    "go"
+   ],
+   "say": [
+    "SCARED",
+    "BRAVE",
+    "SCARED"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them bossy, loud, controlling.",
+   "accent": [
+    "bossy",
+    "loud",
+    "controlling"
+   ],
+   "labels": [
+    "bossy",
+    "loud",
+    "controlling"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just care about everyone having a great night, and carry it alone.",
+   "accent": [
+    "care",
+    "alone"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "wheel",
+   "text": "Aries, comment your birthday.",
+   "accent": [
+    "aries",
+    "birthday"
+   ],
+   "bubble": "ARIES. PLAN READY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-23"
+}
