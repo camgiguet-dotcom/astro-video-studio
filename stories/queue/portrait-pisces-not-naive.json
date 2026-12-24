@@ -1,0 +1,132 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "portrait",
+ "sign": "pisces",
+ "hashtags": [
+  "#pisces",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-24",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Pisces aren't naive. They choose to believe.",
+ "caption": "Pisces aren't naive. They choose to believe. 🐟",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Pisces aren't naive. They know you're lying. They choose you anyway.",
+   "accent": [
+    "pisces",
+    "naive"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They smile, they nod, and they remember every excuse you ever gave.",
+   "accent": [
+    "every"
+   ],
+   "hud": [
+    "EXCUSES SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They give you a second chance because you looked tired, not sorry.",
+   "accent": [
+    "second",
+    "tired"
+   ],
+   "beats": [
+    "second",
+    "tired"
+   ],
+   "say": [
+    "still here"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They write a long message, delete it, and send a heart instead.",
+   "accent": [
+    "delete",
+    "heart"
+   ],
+   "beats": [
+    "delete",
+    "heart"
+   ],
+   "say": [
+    "I need to say--",
+    "ok :)",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them gullible, soft, easy to fool, and way too trusting.",
+   "accent": [
+    "gullible",
+    "soft"
+   ],
+   "labels": [
+    "gullible",
+    "soft",
+    "fool"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just hope you'll become the person they see, and honestly, sometimes you do.",
+   "accent": [
+    "hope"
+   ],
+   "hud": [
+    "HOPE",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Pisces, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

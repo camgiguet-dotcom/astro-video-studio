@@ -1,0 +1,135 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "say-i-love-you-first",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-24",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "gemini",
+ "rank2": "capricorn",
+ "reveal": {
+  "sign": "pisces",
+  "fake": "leo"
+ },
+ "title": "The 3 signs who say I love you first",
+ "caption": "The 3 signs who say I love you first 💌 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs always say I love you first. Number two will surprise you.",
+   "accent": [
+    "first",
+    "surprise"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Gemini. They blurt it out over text, then add a laughing emoji.",
+   "accent": [
+    "gemini",
+    "blurt"
+   ],
+   "beats": [
+    "blurt",
+    "emoji"
+   ],
+   "say": [
+    "i love you lol",
+    "...i meant it",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "gemini",
+   "rank": 3,
+   "prop": "night",
+   "text": "Then they stare at the ceiling, hoping you answer before three a.m.",
+   "accent": [
+    "ceiling",
+    "answer"
+   ],
+   "beats": [
+    "ceiling",
+    "answer"
+   ],
+   "say": [
+    "??"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "rank": 2,
+   "prop": "work",
+   "text": "Number two, Capricorn. They plan the whole speech for weeks, like a business meeting.",
+   "accent": [
+    "capricorn",
+    "speech"
+   ],
+   "beats": [
+    "plan",
+    "meeting"
+   ],
+   "say": [
+    "READY"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "rank": 2,
+   "prop": "door",
+   "text": "Then they say it at the airport, right before you board.",
+   "accent": [
+    "airport",
+    "board"
+   ],
+   "beats": [
+    "airport",
+    "board"
+   ],
+   "say": [
+    "SAID IT",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S SCORPIO RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

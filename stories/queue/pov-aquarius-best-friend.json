@@ -1,0 +1,122 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "aquarius",
+ "hashtags": [
+  "#aquarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-24",
+ "next": "TOMORROW: PISCES",
+ "title": "POV: you're best friends with an Aquarius",
+ "caption": "POV: you're best friends with an Aquarius ♒ Tag your Aquarius",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're best friends with an Aquarius.",
+   "accent": [
+    "aquarius"
+   ],
+   "beats": [
+    "friends"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They reply to your crisis with a three minute voice note and a meme.",
+   "accent": [
+    "crisis",
+    "meme"
+   ],
+   "beats": [
+    "crisis",
+    "meme"
+   ],
+   "say": [
+    "emergency!!!",
+    "give me 3 days",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They cancel Saturday, then show up at your door with soup at midnight, no explanation.",
+   "accent": [
+    "cancel",
+    "soup"
+   ],
+   "beats": [
+    "cancel",
+    "soup"
+   ],
+   "say": [
+    "PLANS",
+    "SOUP",
+    "CANCELED"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They remember your weird fear from four years ago, and never bring it up.",
+   "accent": [
+    "remember",
+    "fear"
+   ],
+   "beats": [
+    "remember",
+    "fear"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "Ask how they feel, and they say fascinating question, then change the subject to space.",
+   "accent": [
+    "feel",
+    "fascinating"
+   ],
+   "beats": [
+    "feel",
+    "subject"
+   ],
+   "say": [
+    "FASCINATING :)"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Aquarius, comment if this is you.",
+   "accent": [
+    "aquarius",
+    "comment"
+   ],
+   "bubble": "GUILTY. SORRY. SOUP."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Pisces is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

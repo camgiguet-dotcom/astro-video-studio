@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "forget-birthday",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-24",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when you forget their birthday",
+ "caption": "What each sign does when you forget their birthday 🎂 Virgo's is terrifying. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you forget their birthday. Virgo's is terrifying.",
+   "accent": [
+    "forget",
+    "terrifying"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries goes loud, calls you out at dinner, then orders you cake.",
+   "accent": [
+    "aries",
+    "loud"
+   ],
+   "beats": [
+    "loud",
+    "cake"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus says it's fine and quietly stops answering your good morning texts.",
+   "accent": [
+    "taurus",
+    "quietly"
+   ],
+   "beats": [
+    "fine",
+    "stops"
+   ],
+   "say": [
+    "MUTED"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini jokes about it for hours. Then asks if you even remembered.",
+   "accent": [
+    "gemini",
+    "jokes"
+   ],
+   "beats": [
+    "jokes",
+    "remembered"
+   ],
+   "say": [
+    "haha it's fine",
+    "you forgot??",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer smiles at the party, then cries in the bathroom for ten minutes.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "smiles",
+    "cries"
+   ],
+   "say": [
+    "it's nothing"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo posts a picture of their own party, tagging everyone but you.",
+   "accent": [
+    "leo",
+    "tagging"
+   ],
+   "beats": [
+    "posts",
+    "tagging"
+   ],
+   "say": [
+    "NOT TAGGED"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo already made a list of every birthday you remembered, and the dates.",
+   "accent": [
+    "virgo",
+    "list"
+   ],
+   "beats": [
+    "list",
+    "dates"
+   ],
+   "say": [
+    "YOU OWE ME"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LEO. I TAG EVERYONE."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
