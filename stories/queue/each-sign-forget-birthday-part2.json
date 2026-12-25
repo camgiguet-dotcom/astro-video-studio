@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "forget-birthday",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-25",
+ "part": 2,
+ "next": "NEW ONE TOMORROW",
+ "title": "What each sign does when you forget their birthday",
+ "caption": "What each sign does when you forget their birthday 🎂 Wait for Pisces. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you forget their birthday. Wait for Pisces.",
+   "accent": [
+    "forget",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra says it's totally fine, then asks your friends if you're okay.",
+   "accent": [
+    "libra",
+    "fine"
+   ],
+   "beats": [
+    "fine",
+    "okay"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio doesn't say a word. They just remember it forever.",
+   "accent": [
+    "scorpio",
+    "forever"
+   ],
+   "beats": [
+    "word",
+    "forever"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius books a weekend away and forgets to invite you.",
+   "accent": [
+    "sagittarius",
+    "invite"
+   ],
+   "beats": [
+    "books",
+    "invite"
+   ],
+   "say": [
+    "WEEKEND AWAY"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn works all day, then quietly adds it to your record.",
+   "accent": [
+    "capricorn",
+    "record"
+   ],
+   "beats": [
+    "works",
+    "record"
+   ],
+   "say": [
+    "LOGGED"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius says birthdays are fake, then waits by the door.",
+   "accent": [
+    "aquarius",
+    "door"
+   ],
+   "beats": [
+    "fake",
+    "door"
+   ],
+   "say": [
+    "WAITING",
+    "HERE",
+    "GONE"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "Pisces cries at midnight, then writes you a poem anyway.",
+   "accent": [
+    "pisces",
+    "poem"
+   ],
+   "beats": [
+    "cries",
+    "poem"
+   ],
+   "say": [
+    "it's fine..."
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. THE POEM."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

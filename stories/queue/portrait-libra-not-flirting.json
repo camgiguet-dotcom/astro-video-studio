@@ -1,0 +1,155 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-25",
+ "next": "YOUR SIGN IS NEXT",
+ "sign": "libra",
+ "title": "Libras aren't flirting. They're just kind.",
+ "caption": "Libras aren't flirting. They're just kind. ♎",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Libras aren't flirting with everyone. They're just kind.",
+   "accent": [
+    "libras",
+    "kind"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They make every person in the room feel chosen.",
+   "accent": [
+    "chosen"
+   ],
+   "hud": [
+    "SCANNING",
+    "4 PEOPLE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text back fast, because ignoring someone feels cruel.",
+   "accent": [
+    "fast",
+    "cruel"
+   ],
+   "beats": [
+    "fast",
+    "cruel"
+   ],
+   "say": [
+    "hey you!",
+    "omg hi!!",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "They compliment the waiter, the stranger, and your sad haircut.",
+   "accent": [
+    "compliment",
+    "haircut"
+   ],
+   "beats": [
+    "compliment",
+    "haircut"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them flirty, fake, flaky.",
+   "accent": [
+    "flirty",
+    "fake",
+    "flaky"
+   ],
+   "labels": [
+    "flirty",
+    "fake",
+    "flaky"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6b",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They stay at the party an hour longer, just so nobody leaves alone.",
+   "accent": [
+    "party",
+    "alone"
+   ],
+   "beats": [
+    "party",
+    "alone"
+   ],
+   "say": [
+    "STAYED",
+    "WITH YOU",
+    "GONE"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They just hate when anyone feels left out, even for a second.",
+   "accent": [
+    "left",
+    "second"
+   ],
+   "beats": [
+    "hate",
+    "second"
+   ],
+   "say": [
+    "INCLUDED"
+   ]
+  },
+  {
+   "id": "w",
+   "scene": "wheel",
+   "text": "Libra, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "LIBRA. 10/04"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

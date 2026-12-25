@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "say-i-love-you-first",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-25",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who says I love you first",
+ "caption": "The sign who says I love you first 💌 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign says I love you first. And you'd never see it coming.",
+   "accent": [
+    "first",
+    "never"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "pisces",
+   "fake": "leo",
+   "text": "And number one is Leo? Wait. Change of mind. It's Pisces.",
+   "accent": [
+    "change",
+    "pisces"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "phone",
+   "text": "Pisces says it on the second date, then asks if that was too soon.",
+   "accent": [
+    "pisces",
+    "soon"
+   ],
+   "beats": [
+    "says",
+    "soon"
+   ],
+   "say": [
+    "i love you",
+    "...too soon?",
+    "MESSAGES"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "heart",
+   "text": "They fall for the way you laugh, and already picture your future.",
+   "accent": [
+    "laugh",
+    "future"
+   ],
+   "beats": [
+    "laugh",
+    "future"
+   ],
+   "say": [
+    "IN LOVE"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "They rehearse it for weeks, then blurt it out in the car.",
+   "accent": [
+    "weeks",
+    "car"
+   ],
+   "beats": [
+    "rehearse",
+    "car"
+   ],
+   "say": [
+    "READY?"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. PISCES."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

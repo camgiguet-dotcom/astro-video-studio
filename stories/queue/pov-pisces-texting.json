@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-25",
+ "next": "TOMORROW: ARIES",
+ "sign": "pisces",
+ "title": "POV: you're texting a Pisces",
+ "caption": "POV: you're texting a Pisces ♓ Tag your Pisces",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're texting a Pisces.",
+   "accent": [
+    "pisces"
+   ],
+   "beats": [
+    "texting"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They type for five minutes, then send just one word.",
+   "accent": [
+    "five",
+    "word"
+   ],
+   "beats": [
+    "type",
+    "word"
+   ],
+   "say": [
+    "...",
+    "ok :)",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They reply to your message from three days ago, with a meme.",
+   "accent": [
+    "three",
+    "meme"
+   ],
+   "beats": [
+    "reply",
+    "meme"
+   ],
+   "say": [
+    "lol sorry"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "playlist",
+   "text": "They can't say I miss you, so they send you a sad song.",
+   "accent": [
+    "miss",
+    "song"
+   ],
+   "beats": [
+    "miss",
+    "song"
+   ],
+   "say": [
+    "2AM",
+    "FOR YOU",
+    "SAD",
+    "SLOW"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "They read your message, smile, and then forget to answer.",
+   "accent": [
+    "smile",
+    "forget"
+   ],
+   "beats": [
+    "smile",
+    "forget"
+   ],
+   "say": [
+    "??"
+   ]
+  },
+  {
+   "id": "v4b",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They screenshot your funniest message and send it to their best friend.",
+   "accent": [
+    "screenshot",
+    "funniest"
+   ],
+   "beats": [
+    "screenshot",
+    "friend"
+   ],
+   "say": [
+    "SAVED"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "But when you're sad, they call you immediately.",
+   "accent": [
+    "sad",
+    "immediately"
+   ],
+   "beats": [
+    "sad",
+    "immediately"
+   ],
+   "say": [
+    "ALWAYS THERE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Pisces, comment if this is you.",
+   "accent": [
+    "pisces",
+    "comment"
+   ],
+   "bubble": "SORRY, JUST SAW THIS"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Texting an Aries is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
