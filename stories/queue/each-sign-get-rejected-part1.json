@@ -1,0 +1,159 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "get-rejected",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-26",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when you reject them",
+ "caption": "What each sign does when you reject them 💔 Virgo's is the worst. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you reject them. Virgo's is the worst.",
+   "accent": [
+    "reject",
+    "worst"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "phone",
+   "text": "Aries says they're totally over it, then asks your friends about you.",
+   "accent": [
+    "aries",
+    "friends"
+   ],
+   "beats": [
+    "over",
+    "asks"
+   ],
+   "say": [
+    "are you ok?",
+    "why do you ask",
+    "FRIENDS"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus goes silent for a week, then shows up like nothing happened.",
+   "accent": [
+    "taurus",
+    "silent"
+   ],
+   "beats": [
+    "silent",
+    "nothing"
+   ],
+   "say": [
+    "SILENCE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "night",
+   "text": "Gemini jokes about it loudly, then rereads your last message alone.",
+   "accent": [
+    "gemini",
+    "alone"
+   ],
+   "beats": [
+    "jokes",
+    "alone"
+   ],
+   "say": [
+    "HAHA SO FUNNY"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer smiles politely at you, then cries in the car.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "smiles",
+    "cries"
+   ],
+   "say": [
+    "it's fine"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "eye",
+   "text": "Leo acts untouchable, but checks who viewed their story.",
+   "accent": [
+    "leo",
+    "viewed"
+   ],
+   "beats": [
+    "untouchable",
+    "viewed"
+   ],
+   "say": [
+    "VIEWED"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo writes a list of what went wrong. Then rereads it daily.",
+   "accent": [
+    "virgo",
+    "rereads"
+   ],
+   "beats": [
+    "list",
+    "rereads"
+   ],
+   "say": [
+    "WHAT WENT WRONG"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "TAURUS. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

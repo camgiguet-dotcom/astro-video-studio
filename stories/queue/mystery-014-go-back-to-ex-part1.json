@@ -1,0 +1,133 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "go-back-to-ex",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-26",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "aries",
+ "rank2": "taurus",
+ "reveal": {
+  "sign": "pisces",
+  "fake": "gemini"
+ },
+ "title": "The 3 signs who go back to their ex",
+ "caption": "The 3 signs who go back to their ex 🔙 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs always go back to their ex. Number two will shock you.",
+   "accent": [
+    "always",
+    "shock"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Aries. They swear they're done, then text hey stranger at midnight.",
+   "accent": [
+    "aries",
+    "stranger"
+   ],
+   "beats": [
+    "done",
+    "stranger"
+   ],
+   "say": [
+    "hey stranger",
+    "who is this?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "aries",
+   "rank": 3,
+   "prop": "fine",
+   "text": "It's never love. They just can't stand watching someone else win.",
+   "accent": [
+    "love",
+    "win"
+   ],
+   "beats": [
+    "love",
+    "win"
+   ],
+   "say": [
+    "I'M OVER IT"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "rank": 2,
+   "prop": "list",
+   "text": "Number two, Taurus. They still keep the hoodie, the playlist, and the spare key.",
+   "accent": [
+    "taurus",
+    "hoodie"
+   ],
+   "beats": [
+    "hoodie",
+    "key"
+   ],
+   "say": [
+    "THINGS THEY KEPT"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "taurus",
+   "rank": 2,
+   "prop": "heart",
+   "text": "Familiar feels safe, so they walk back in every single time.",
+   "accent": [
+    "familiar",
+    "safe"
+   ],
+   "beats": [
+    "familiar",
+    "safe"
+   ],
+   "say": [
+    "HOME"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IS IT GEMINI"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

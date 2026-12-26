@@ -1,0 +1,135 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "aries",
+ "voice": "af_heart",
+ "hashtags": [
+  "#aries",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-26",
+ "next": "TOMORROW: TAURUS",
+ "title": "POV: your best friend is an Aries",
+ "caption": "POV: your best friend is an Aries ♈ Tag your Aries",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, your best friend is an Aries.",
+   "accent": [
+    "aries"
+   ],
+   "beats": [
+    "friend"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text outside when you haven't even picked an outfit yet.",
+   "accent": [
+    "outside",
+    "outfit"
+   ],
+   "beats": [
+    "outside",
+    "outfit"
+   ],
+   "say": [
+    "i'm outside",
+    "NOT READY",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "They call your ex trash in public, then forget it by dinner.",
+   "accent": [
+    "trash",
+    "dinner"
+   ],
+   "beats": [
+    "trash",
+    "dinner"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "You cry once, and they have already booked the flights.",
+   "accent": [
+    "cry",
+    "flights"
+   ],
+   "beats": [
+    "cry",
+    "flights"
+   ],
+   "say": [
+    "BEST FRIEND TRIP"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "mute",
+   "text": "They never gossip about you, and they'll fight anyone who does.",
+   "accent": [
+    "gossip",
+    "fight"
+   ],
+   "beats": [
+    "gossip",
+    "fight"
+   ],
+   "say": [
+    "NO GOSSIP"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "And they believe in your dumb plan louder than you do.",
+   "accent": [
+    "believe",
+    "louder"
+   ],
+   "beats": [
+    "believe",
+    "louder"
+   ],
+   "say": [
+    "BELIEF"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Aries, comment if this is you.",
+   "accent": [
+    "aries",
+    "comment"
+   ],
+   "bubble": "GUILTY AS CHARGED"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "A Taurus best friend is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

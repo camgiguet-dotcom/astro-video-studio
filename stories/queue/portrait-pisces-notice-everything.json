@@ -1,0 +1,140 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "pisces",
+ "hashtags": [
+  "#pisces",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-26",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Pisces aren't too sensitive",
+ "caption": "Pisces aren't too sensitive. They notice what everyone ignores. 🐟",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Pisces aren't too sensitive. They just notice what everyone else ignores.",
+   "accent": [
+    "pisces",
+    "notice"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They hear the crack in your voice when you say you're fine.",
+   "accent": [
+    "crack",
+    "fine"
+   ],
+   "beats": [
+    "crack",
+    "fine"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They notice when you stop laughing at your own jokes at dinner.",
+   "accent": [
+    "stop",
+    "jokes"
+   ],
+   "beats": [
+    "stop",
+    "jokes"
+   ],
+   "say": [
+    "NOTICED"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text you okay right when you needed it most, somehow.",
+   "accent": [
+    "okay",
+    "needed"
+   ],
+   "beats": [
+    "okay",
+    "needed"
+   ],
+   "say": [
+    "you okay?",
+    "how did you know",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them dramatic, fragile, too soft.",
+   "accent": [
+    "dramatic",
+    "fragile",
+    "soft"
+   ],
+   "labels": [
+    "dramatic",
+    "fragile",
+    "soft"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just feel everything, so they love you louder than most people.",
+   "accent": [
+    "everything",
+    "louder"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "wheel",
+   "text": "Pisces, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "PISCES. GUILTY."
+  },
+  {
+   "id": "s9",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
