@@ -71,3 +71,4 @@ portrait-pisces-not-naive
 each-sign-forget-birthday-part2
 portrait-libra-not-flirting
 each-sign-get-rejected-part1
+portrait-pisces-notice-everything
