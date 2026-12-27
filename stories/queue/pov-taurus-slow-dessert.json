@@ -1,0 +1,148 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-27",
+ "variant": "pov",
+ "sign": "taurus",
+ "next": "TOMORROW: GEMINI",
+ "title": "POV: you're dating a Taurus",
+ "caption": "POV: you're dating a Taurus ♉ Tag your Taurus",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're dating a Taurus.",
+   "accent": [
+    "taurus"
+   ],
+   "beats": [
+    "dating"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "trip",
+   "text": "You say quick walk. Two hours later, they're ordering dessert.",
+   "accent": [
+    "walk",
+    "dessert"
+   ],
+   "beats": [
+    "walk",
+    "dessert"
+   ],
+   "say": [
+    "DESSERT STOP"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "mute",
+   "text": "You're angry. They say nothing, then bring your favorite snack.",
+   "accent": [
+    "angry",
+    "snack"
+   ],
+   "beats": [
+    "angry",
+    "snack"
+   ],
+   "say": [
+    "SNACK"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "fire",
+   "text": "Move their couch pillows once, and watch that calm disappear.",
+   "accent": [
+    "pillows",
+    "calm"
+   ],
+   "beats": [
+    "pillows",
+    "disappear"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They never say it loudly. But they never miss your birthday.",
+   "accent": [
+    "loudly",
+    "birthday"
+   ],
+   "beats": [
+    "loudly",
+    "birthday"
+   ],
+   "say": [
+    "EVERY YEAR"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "Their idea of romance is a blanket, takeout, and zero plans.",
+   "accent": [
+    "blanket",
+    "zero"
+   ],
+   "beats": [
+    "blanket",
+    "zero"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "And once they pick you, they stay. Even when it's hard.",
+   "accent": [
+    "pick",
+    "stay"
+   ],
+   "beats": [
+    "pick",
+    "stay"
+   ],
+   "say": [
+    "THEIRS",
+    "STAYED",
+    "FREE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Tauruses, comment if this is you.",
+   "accent": [
+    "tauruses",
+    "comment"
+   ],
+   "bubble": "STUBBORN? NEVER."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Gemini is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "gemini",
+    "follow"
+   ]
+  }
+ ]
+}

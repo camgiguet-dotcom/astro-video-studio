@@ -1,0 +1,139 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-27",
+ "sign": "capricorn",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Capricorns aren't cold",
+ "caption": "Capricorns aren't cold. They're carrying everything alone. 🐐",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Capricorns aren't cold. They're carrying everything alone.",
+   "accent": [
+    "capricorns",
+    "alone"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They remember your interview date, and text good luck before you wake up.",
+   "accent": [
+    "interview",
+    "luck"
+   ],
+   "beats": [
+    "interview",
+    "luck"
+   ],
+   "say": [
+    "good luck. you got this",
+    "thank you!",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They say they're fine, then reorganize the whole kitchen at midnight.",
+   "accent": [
+    "fine",
+    "kitchen"
+   ],
+   "beats": [
+    "fine",
+    "kitchen"
+   ],
+   "say": [
+    "ALL GOOD"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They never ask for help, but they notice exactly who shows up, and who doesn't.",
+   "accent": [
+    "help",
+    "shows"
+   ],
+   "beats": [
+    "help",
+    "shows"
+   ],
+   "say": [
+    "WHO SHOWED UP"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them cold, boring, workaholics.",
+   "accent": [
+    "cold",
+    "boring",
+    "workaholics"
+   ],
+   "labels": [
+    "cold",
+    "boring",
+    "workaholics"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just show love through effort. Quietly, constantly, and louder than anyone notices.",
+   "accent": [
+    "effort",
+    "louder"
+   ],
+   "hud": [
+    "EFFORT",
+    "x10"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Capricorn, comment your birthday.",
+   "accent": [
+    "capricorn",
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

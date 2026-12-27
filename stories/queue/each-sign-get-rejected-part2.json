@@ -1,0 +1,164 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-27",
+ "variant": "each-sign",
+ "series": "get-rejected",
+ "part": 2,
+ "next": "NEW ONE TOMORROW",
+ "title": "What each sign does when you reject them",
+ "caption": "What each sign does when you reject them 💔 Pisces' is the saddest. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you reject them. Wait for Pisces.",
+   "accent": [
+    "reject",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "phone",
+   "text": "Libra says it's totally fine, then asks everyone whose side they're on.",
+   "accent": [
+    "libra",
+    "side"
+   ],
+   "beats": [
+    "fine",
+    "asks"
+   ],
+   "say": [
+    "no worries!",
+    "so... thoughts?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "block",
+   "text": "Scorpio deletes your number, but somehow still knows where you eat lunch.",
+   "accent": [
+    "scorpio",
+    "lunch"
+   ],
+   "beats": [
+    "deletes",
+    "knows"
+   ],
+   "say": [
+    "NEVER AGAIN"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius laughs, books a flight, and tells everyone it was mutual.",
+   "accent": [
+    "sagittarius",
+    "mutual"
+   ],
+   "beats": [
+    "flight",
+    "mutual"
+   ],
+   "say": [
+    "MUTUAL"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn buries it in work, then announces a promotion by Friday.",
+   "accent": [
+    "capricorn",
+    "promotion"
+   ],
+   "beats": [
+    "work",
+    "promotion"
+   ],
+   "say": [
+    "PROMOTED"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius says whatever, then disappears for three whole weeks.",
+   "accent": [
+    "aquarius",
+    "disappears"
+   ],
+   "beats": [
+    "whatever",
+    "disappears"
+   ],
+   "say": [
+    "WHATEVER",
+    "GONE",
+    "HERE"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "playlist",
+   "text": "Pisces says okay, then builds a sad playlist and cries on the bus.",
+   "accent": [
+    "pisces",
+    "playlist"
+   ],
+   "beats": [
+    "okay",
+    "playlist"
+   ],
+   "say": [
+    "Almost",
+    "Why Not Me",
+    "Okay",
+    "Goodnight"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one are you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LIBRA. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

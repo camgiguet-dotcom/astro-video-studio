@@ -1,0 +1,122 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-27",
+ "variant": "ranking",
+ "series": "go-back-to-ex",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who always goes back",
+ "caption": "The sign who always goes back to their ex 🔙 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign always goes back to their ex. And you'd never guess who.",
+   "accent": [
+    "always",
+    "guess"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "text": "And number one is Gemini? Wait. Change of mind. It's Pisces.",
+   "accent": [
+    "change",
+    "pisces"
+   ],
+   "sign": "pisces",
+   "fake": "gemini"
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "pisces",
+   "rank": 1,
+   "prop": "playlist",
+   "text": "Pisces hears one old song, and suddenly the breakup was a misunderstanding.",
+   "accent": [
+    "pisces",
+    "misunderstanding"
+   ],
+   "beats": [
+    "song",
+    "misunderstanding"
+   ],
+   "say": [
+    "Our Song",
+    "Maybe Again",
+    "Miss You",
+    "Why Did We"
+   ]
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "pisces",
+   "rank": 1,
+   "prop": "phone",
+   "text": "One text, thinking of you, and every promise to themselves disappears.",
+   "accent": [
+    "text",
+    "disappears"
+   ],
+   "beats": [
+    "text",
+    "disappears"
+   ],
+   "say": [
+    "thinking of you",
+    "I miss you too",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "pisces",
+   "rank": 1,
+   "prop": "heart",
+   "text": "They're not weak. They just believe everyone deserves a second chance, especially someone they once loved.",
+   "accent": [
+    "weak",
+    "chance"
+   ],
+   "beats": [
+    "weak",
+    "chance"
+   ],
+   "say": [
+    "SECOND CHANCE"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. PISCES."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
