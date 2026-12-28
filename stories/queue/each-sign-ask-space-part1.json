@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "ask-space",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-28",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when you ask for space",
+ "caption": "What each sign does when you ask for space 🌙 Virgo's is unreal. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you ask for space. Virgo's is unreal.",
+   "accent": [
+    "space",
+    "unreal"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries says fine, then paces the kitchen and sends four angry texts.",
+   "accent": [
+    "aries",
+    "angry"
+   ],
+   "beats": [
+    "paces",
+    "angry"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "mute",
+   "text": "Taurus gives you space, then quietly holds a grudge for a month.",
+   "accent": [
+    "taurus",
+    "grudge"
+   ],
+   "beats": [
+    "space",
+    "grudge"
+   ],
+   "say": [
+    "SILENCE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini says okay, then posts ten stories about how fine they are.",
+   "accent": [
+    "gemini",
+    "fine"
+   ],
+   "beats": [
+    "okay",
+    "fine"
+   ],
+   "say": [
+    "okay no worries",
+    "all good!",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer gives you all the space, then cries into a pillow about it.",
+   "accent": [
+    "cancer",
+    "cries"
+   ],
+   "beats": [
+    "space",
+    "cries"
+   ],
+   "say": [
+    "take your time"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "heart",
+   "text": "Leo acts unbothered, but checks who viewed their story every ten minutes.",
+   "accent": [
+    "leo",
+    "viewed"
+   ],
+   "beats": [
+    "unbothered",
+    "viewed"
+   ],
+   "say": [
+    "WHO VIEWED?"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo says take your time, then makes a list of everything that went wrong.",
+   "accent": [
+    "virgo",
+    "list"
+   ],
+   "beats": [
+    "list",
+    "wrong"
+   ],
+   "say": [
+    "WHAT WENT WRONG"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LEO. GUILTY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "gemini",
+ "date": "2026-12-28",
+ "next": "TOMORROW: CANCER",
+ "title": "POV: you're arguing with a Gemini",
+ "caption": "POV: you're arguing with a Gemini ♊ Tag your Gemini",
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're arguing with a Gemini.",
+   "accent": [
+    "gemini"
+   ],
+   "beats": [
+    "arguing"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They win by sending a screenshot of something you said back in March.",
+   "accent": [
+    "screenshot",
+    "march"
+   ],
+   "beats": [
+    "win",
+    "march"
+   ],
+   "say": [
+    "you said this",
+    "from MARCH",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "Halfway through, they switch sides and argue against themselves, better.",
+   "accent": [
+    "switch",
+    "better"
+   ],
+   "beats": [
+    "switch",
+    "better"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They stop you mid-sentence to say, wait, that's actually a really good point.",
+   "accent": [
+    "wait",
+    "point"
+   ],
+   "beats": [
+    "stop",
+    "point"
+   ],
+   "say": [
+    "GOOD POINT"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They end it with one joke, and you forget why you were mad.",
+   "accent": [
+    "joke",
+    "mad"
+   ],
+   "beats": [
+    "joke",
+    "mad"
+   ],
+   "say": [
+    "LOL I'M FINE"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "At midnight, they text, still thinking about our fight. It's been six hours.",
+   "accent": [
+    "midnight",
+    "fight"
+   ],
+   "beats": [
+    "midnight",
+    "fight"
+   ],
+   "say": [
+    "still mad lol"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Geminis, comment if this is you.",
+   "accent": [
+    "geminis",
+    "comment"
+   ],
+   "bubble": "I WON. SORRY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Cancer is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "aquarius",
+ "hashtags": [
+  "#aquarius",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-28",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Aquarius isn't a flake. They're recharging.",
+ "caption": "Aquarius isn't a flake. They're recharging. 🔋",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Aquarius isn't a flake. They're recharging.",
+   "accent": [
+    "aquarius",
+    "recharging"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They love people, but three hours of small talk drains them completely.",
+   "accent": [
+    "drains"
+   ],
+   "hud": [
+    "SCANNING",
+    "4 PEOPLE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "memory",
+   "text": "They remember every plan you made, and they feel guilty about the cancel.",
+   "accent": [
+    "remember"
+   ],
+   "hud": [
+    "PLANS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text, so sorry, can we move it? And they mean it.",
+   "accent": [
+    "sorry",
+    "mean"
+   ],
+   "beats": [
+    "sorry",
+    "mean"
+   ],
+   "say": [
+    "so sorry!!",
+    "next week?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3c",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "Then they sit alone in silence, and finally feel like themselves again.",
+   "accent": [
+    "silence",
+    "themselves"
+   ],
+   "beats": [
+    "silence",
+    "themselves"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them flaky, distant, unreliable.",
+   "accent": [
+    "flaky",
+    "distant",
+    "unreliable"
+   ],
+   "labels": [
+    "flaky",
+    "distant",
+    "unreliable"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just feel everything, so they recharge to love you louder.",
+   "accent": [
+    "everything",
+    "louder"
+   ],
+   "hud": [
+    "BATTERY",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Aquarius, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

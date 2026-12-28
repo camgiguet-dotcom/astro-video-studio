@@ -1,0 +1,132 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "screenshot-texts",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-28",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "cancer",
+ "rank2": "leo",
+ "reveal": {
+  "sign": "virgo",
+  "fake": "pisces"
+ },
+ "title": "The 3 signs who screenshot your texts",
+ "caption": "The 3 signs who screenshot your texts 📸 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs screenshot your texts and show their friends. Number two is brutal.",
+   "accent": [
+    "screenshot",
+    "brutal"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "cancer",
+   "rank": 3,
+   "prop": "phone",
+   "text": "Number three, Cancer. They send it to their best friend with three crying emojis.",
+   "accent": [
+    "cancer",
+    "crying"
+   ],
+   "beats": [
+    "send",
+    "crying"
+   ],
+   "say": [
+    "look what they said",
+    "WAIT WHAT",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "cancer",
+   "rank": 3,
+   "prop": "list",
+   "text": "Then they ask the whole group chat, is this mean? And wait for a vote.",
+   "accent": [
+    "mean"
+   ],
+   "beats": [
+    "ask",
+    "mean"
+   ],
+   "say": [
+    "IS THIS MEAN?"
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "leo",
+   "rank": 2,
+   "prop": "heart",
+   "text": "Number two, Leo. They screenshot your sweetest text and show everyone at dinner, proudly.",
+   "accent": [
+    "leo",
+    "proudly"
+   ],
+   "beats": [
+    "screenshot",
+    "proudly"
+   ],
+   "say": [
+    "LOOK AT ME"
+   ]
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "leo",
+   "rank": 2,
+   "prop": "work",
+   "text": "Compliment them once, and it's saved forever. Pinned. Probably framed. Maybe printed.",
+   "accent": [
+    "saved",
+    "framed"
+   ],
+   "beats": [
+    "saved",
+    "framed"
+   ],
+   "say": [
+    "SAVED"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "I KNOW IT'S PISCES"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
