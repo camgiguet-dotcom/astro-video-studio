@@ -1,0 +1,117 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "screenshot-texts",
+ "part": 2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-29",
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who screenshots your texts",
+ "caption": "The sign who screenshots your texts 📸 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign screenshots everything you text. And trust me, you've texted one.",
+   "accent": [
+    "screenshots",
+    "texted"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "virgo",
+   "fake": "pisces",
+   "text": "And number one is Pisces? Wait. Change of mind. It's Virgo.",
+   "accent": [
+    "change",
+    "virgo"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "virgo",
+   "rank": 1,
+   "prop": "eye",
+   "text": "Virgo zooms in on your punctuation. That period was on purpose, right?",
+   "accent": [
+    "zooms",
+    "period"
+   ],
+   "beats": [
+    "zooms",
+    "period"
+   ],
+   "say": [
+    "ZOOM IN"
+   ]
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "virgo",
+   "rank": 1,
+   "prop": "work",
+   "text": "Three weeks later, they send it back. Word for word. With a timestamp, in the middle of dinner.",
+   "accent": [
+    "weeks",
+    "timestamp"
+   ],
+   "beats": [
+    "later",
+    "timestamp"
+   ],
+   "say": [
+    "EVIDENCE"
+   ]
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "virgo",
+   "rank": 1,
+   "prop": "list",
+   "text": "Virgo keeps a folder named receipts. Yours is the biggest one, and it's color coded.",
+   "accent": [
+    "folder",
+    "biggest"
+   ],
+   "beats": [
+    "folder",
+    "biggest"
+   ],
+   "say": [
+    "RECEIPTS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. VIRGO."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

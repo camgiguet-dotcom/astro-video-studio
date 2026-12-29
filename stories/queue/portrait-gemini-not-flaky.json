@@ -1,0 +1,134 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "gemini",
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-29",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Geminis aren't flaky. They're overwhelmed.",
+ "caption": "Geminis aren't flaky. They're overwhelmed. ♊",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Geminis aren't flaky. They already pictured the whole night.",
+   "accent": [
+    "geminis",
+    "pictured"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They say yes, picture the whole evening, and feel like it already happened, so why go?",
+   "accent": [
+    "yes",
+    "happened"
+   ],
+   "beats": [
+    "yes",
+    "happened"
+   ],
+   "say": [
+    "I'm in!",
+    "wait what time?",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "memory",
+   "text": "They smile at every invite, and honestly mean it every single time.",
+   "accent": [
+    "smile",
+    "every"
+   ],
+   "hud": [
+    "INVITES SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "Then six p.m. comes, the couch whispers, and they feel awful about it all night.",
+   "accent": [
+    "couch",
+    "awful"
+   ],
+   "beats": [
+    "couch",
+    "awful"
+   ],
+   "say": [
+    "ON MY WAY :)"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "labels",
+   "text": "People call them flaky, unreliable, scattered.",
+   "accent": [
+    "flaky",
+    "unreliable",
+    "scattered"
+   ],
+   "labels": [
+    "flaky",
+    "unreliable",
+    "scattered"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "loud",
+   "text": "They just feel everything louder when they let someone down.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "GUILT",
+    "x10"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Gemini, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

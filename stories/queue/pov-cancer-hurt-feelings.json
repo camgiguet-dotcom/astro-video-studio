@@ -1,0 +1,157 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "cancer",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-29",
+ "next": "TOMORROW: LEO",
+ "title": "POV: you hurt a Cancer's feelings",
+ "caption": "POV: you hurt a Cancer's feelings 🦀 Tag your Cancer",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you just hurt a Cancer.",
+   "accent": [
+    "cancer",
+    "hurt"
+   ],
+   "beats": [
+    "hurt"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They say I'm fine, then wash the same dish for ten minutes.",
+   "accent": [
+    "fine",
+    "dish"
+   ],
+   "beats": [
+    "fine",
+    "dish"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "Their texts go from three exclamation marks to a single period.",
+   "accent": [
+    "exclamation",
+    "period"
+   ],
+   "beats": [
+    "exclamation",
+    "period"
+   ],
+   "say": [
+    "see you soon!!!",
+    "ok.",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "They don't fight back. They cry in the shower and call it steam.",
+   "accent": [
+    "shower",
+    "steam"
+   ],
+   "beats": [
+    "shower",
+    "steam"
+   ],
+   "say": [
+    "it's steam"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They pull into their shell and hide there for days.",
+   "accent": [
+    "shell",
+    "days"
+   ],
+   "beats": [
+    "shell",
+    "days"
+   ],
+   "say": [
+    "SHELL",
+    "CLOSED",
+    "OPEN"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "Then you say sorry, and they hug you before you finish.",
+   "accent": [
+    "sorry",
+    "hug"
+   ],
+   "beats": [
+    "sorry",
+    "hug"
+   ],
+   "say": [
+    "FORGIVEN"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They never forget, but they bring it up only in March, gently.",
+   "accent": [
+    "forget",
+    "march"
+   ],
+   "beats": [
+    "forget",
+    "march"
+   ],
+   "say": [
+    "MARCH"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Cancers, comment if this is you.",
+   "accent": [
+    "cancers",
+    "comment"
+   ],
+   "bubble": "MY SHELL IS OPEN"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Leo is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
