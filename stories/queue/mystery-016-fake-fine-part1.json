@@ -1,0 +1,130 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "fake-fine",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-30",
+ "part": 1,
+ "next": "NUMBER 1 TOMORROW",
+ "rank3": "aquarius",
+ "rank2": "libra",
+ "reveal": {
+  "sign": "gemini",
+  "fake": "leo"
+ },
+ "title": "The 3 signs who say they're fine and aren't",
+ "caption": "The 3 signs who say they're fine and aren't 🎭 Guess number 1 in the comments.",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "Three signs say they're fine, and they're not. Number two will fool you.",
+   "accent": [
+    "fine",
+    "fool"
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "fine",
+   "text": "Number three, Aquarius. They say I'm fine, change the subject, and vanish for a weekend.",
+   "accent": [
+    "aquarius",
+    "vanish"
+   ],
+   "beats": [
+    "fine",
+    "vanish"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ],
+   "rank": 3
+  },
+  {
+   "id": "r3b",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "phone",
+   "text": "You ask twice. They answer with a random meme.",
+   "accent": [
+    "twice",
+    "meme"
+   ],
+   "beats": [
+    "ask",
+    "meme"
+   ],
+   "say": [
+    "you ok?",
+    "lol meme",
+    "MESSAGES"
+   ],
+   "rank": 3
+  },
+  {
+   "id": "r2",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Number two, Libra. They smile, keep the peace, and swallow everything so you never feel awkward.",
+   "accent": [
+    "libra",
+    "swallow"
+   ],
+   "beats": [
+    "smile",
+    "swallow"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "r2b",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "night",
+   "text": "Then at three a.m., they replay it all in their head.",
+   "accent": [
+    "three",
+    "replay"
+   ],
+   "beats": [
+    "three",
+    "replay"
+   ],
+   "say": [
+    "what I should've said"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "So who is number one? Comment your guess.",
+   "accent": [
+    "one",
+    "comment"
+   ],
+   "bubble": "IT'S GEMINI RIGHT"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want to know number one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

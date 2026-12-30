@@ -1,0 +1,123 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "gemini",
+ "date": "2026-12-30",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Geminis aren't indecisive. They see it all.",
+ "caption": "Geminis aren't indecisive. They see it all. ♊",
+ "hashtags": [
+  "#gemini",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Geminis aren't indecisive. They see every ending at once.",
+   "accent": [
+    "geminis",
+    "ending"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "crowdscan",
+   "text": "They read every face at the table before they pick a restaurant.",
+   "accent": [
+    "table"
+   ],
+   "hud": [
+    "SCANNING",
+    "6 PEOPLE"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "memory",
+   "text": "They smile, listen, and remember every dish you ever said you loved.",
+   "accent": [
+    "every"
+   ],
+   "hud": [
+    "ORDERS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "They say anything is fine, then spend ten minutes finding your perfect place.",
+   "accent": [
+    "fine",
+    "perfect"
+   ],
+   "beats": [
+    "fine",
+    "perfect"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them indecisive, confused, scattered.",
+   "accent": [
+    "indecisive",
+    "confused",
+    "scattered"
+   ],
+   "labels": [
+    "indecisive",
+    "confused",
+    "scattered"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just think about everything, and care about you louder than they show.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "OPTIONS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Gemini, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

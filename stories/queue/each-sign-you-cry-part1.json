@@ -1,0 +1,158 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "series": "you-cry",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-30",
+ "part": 1,
+ "next": "PART 2 TOMORROW",
+ "title": "What each sign does when you cry in front of them",
+ "caption": "What each sign does when you cry in front of them 💧 Virgo's is the sweetest. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you cry in front of them. Virgo's is the sweetest.",
+   "accent": [
+    "cry",
+    "sweetest"
+   ]
+  },
+  {
+   "id": "s1",
+   "scene": "vignette",
+   "sign": "aries",
+   "prop": "fire",
+   "text": "Aries gets furious at whatever hurt you, and offers to fight it.",
+   "accent": [
+    "aries",
+    "furious"
+   ],
+   "beats": [
+    "furious",
+    "fight"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "vignette",
+   "sign": "taurus",
+   "prop": "heart",
+   "text": "Taurus holds you silently for ten minutes and never checks the time.",
+   "accent": [
+    "taurus",
+    "silently"
+   ],
+   "beats": [
+    "holds",
+    "never"
+   ],
+   "say": [
+    "10 MIN HUG"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "Gemini panics, then sends you a dumb dog video to make you laugh.",
+   "accent": [
+    "gemini",
+    "laugh"
+   ],
+   "beats": [
+    "panics",
+    "laugh"
+   ],
+   "say": [
+    "ok don't cry",
+    "look at this dog",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "vignette",
+   "sign": "cancer",
+   "prop": "rain",
+   "text": "Cancer starts crying too, then shows up with soup and a blanket.",
+   "accent": [
+    "cancer",
+    "soup"
+   ],
+   "beats": [
+    "crying",
+    "soup"
+   ],
+   "say": [
+    "I'm here"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "vignette",
+   "sign": "leo",
+   "prop": "door",
+   "text": "Leo cancels their entire night, and tells everyone you're the priority.",
+   "accent": [
+    "leo",
+    "priority"
+   ],
+   "beats": [
+    "cancels",
+    "priority"
+   ],
+   "say": [
+    "PLANS",
+    "CANCELLED",
+    "ON"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "vignette",
+   "sign": "virgo",
+   "prop": "list",
+   "text": "Virgo makes tea, fixes your problem, and pretends it was nothing.",
+   "accent": [
+    "virgo",
+    "nothing"
+   ],
+   "beats": [
+    "tea",
+    "nothing"
+   ],
+   "say": [
+    "DONE FOR YOU"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "LEO. I CANCELLED."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

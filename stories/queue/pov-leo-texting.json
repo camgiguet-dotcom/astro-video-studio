@@ -1,0 +1,155 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "sign": "leo",
+ "date": "2026-12-30",
+ "next": "TOMORROW: VIRGO",
+ "voice": "af_heart",
+ "title": "POV: you're texting a Leo",
+ "caption": "POV: you're texting a Leo ♌ Tag your Leo",
+ "hashtags": [
+  "#leo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're texting a Leo.",
+   "accent": [
+    "leo"
+   ],
+   "beats": [
+    "texting"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send a voice note that's four minutes long, about nothing.",
+   "accent": [
+    "voice",
+    "nothing"
+   ],
+   "beats": [
+    "voice",
+    "nothing"
+   ],
+   "say": [
+    "voice note 4:12",
+    "you ok??",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They watch for the word seen, and take it personally.",
+   "accent": [
+    "seen",
+    "personally"
+   ],
+   "beats": [
+    "seen",
+    "personally"
+   ],
+   "say": [
+    "SEEN"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They compliment your selfies like they're magazine covers.",
+   "accent": [
+    "selfies",
+    "magazine"
+   ],
+   "beats": [
+    "selfies",
+    "magazine"
+   ],
+   "say": [
+    "COVER STAR"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "But leave them on read once, and it goes on the list.",
+   "accent": [
+    "read",
+    "list"
+   ],
+   "beats": [
+    "read",
+    "list"
+   ],
+   "say": [
+    "THINGS YOU DID"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "Then they say lol it's fine, with three exclamation marks.",
+   "accent": [
+    "fine",
+    "exclamation"
+   ],
+   "beats": [
+    "fine",
+    "exclamation"
+   ],
+   "say": [
+    "LOL IT'S FINE!!!"
+   ]
+  },
+  {
+   "id": "v6",
+   "scene": "vignette",
+   "prop": "night",
+   "text": "And at midnight, they text you first anyway.",
+   "accent": [
+    "midnight",
+    "first"
+   ],
+   "beats": [
+    "midnight",
+    "first"
+   ],
+   "say": [
+    "miss u. not really."
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Leos, comment if this is you.",
+   "accent": [
+    "leos",
+    "comment"
+   ],
+   "bubble": "MY BAD, IT'S ME"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Virgo is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
