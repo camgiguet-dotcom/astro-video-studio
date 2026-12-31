@@ -1,0 +1,137 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "pov",
+ "sign": "virgo",
+ "hashtags": [
+  "#virgo",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-31",
+ "next": "TOMORROW: LIBRA",
+ "title": "POV: you're in love with a Virgo",
+ "caption": "POV: you're in love with a Virgo ♍ Tag your Virgo",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're in love with a Virgo.",
+   "accent": [
+    "virgo"
+   ],
+   "beats": [
+    "love"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They correct your grammar in a text, then add a little heart.",
+   "accent": [
+    "grammar",
+    "heart"
+   ],
+   "beats": [
+    "correct",
+    "heart"
+   ],
+   "say": [
+    "*you're",
+    "sorry. love you",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They remember the weird allergy you mentioned once, three months ago.",
+   "accent": [
+    "allergy",
+    "months"
+   ],
+   "beats": [
+    "allergy",
+    "months"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They have a folder on their phone named gift ideas for you.",
+   "accent": [
+    "folder",
+    "gift"
+   ],
+   "beats": [
+    "folder",
+    "gift"
+   ],
+   "say": [
+    "GIFT IDEAS"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "When they're upset, they say it's nothing and clean the whole kitchen.",
+   "accent": [
+    "nothing",
+    "clean"
+   ],
+   "beats": [
+    "nothing",
+    "clean"
+   ],
+   "say": [
+    "IT'S NOTHING :)"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "But when you're sick, they show up with medicine and a thermometer.",
+   "accent": [
+    "sick",
+    "thermometer"
+   ],
+   "beats": [
+    "sick",
+    "thermometer"
+   ],
+   "say": [
+    "CARE METER"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Virgos, comment if this is you.",
+   "accent": [
+    "virgos",
+    "comment"
+   ],
+   "bubble": "GUILTY. I PROOFREAD."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Libra is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "ranking",
+ "series": "fake-fine",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-31",
+ "part": 2,
+ "next": "NEW TOP 3 TOMORROW",
+ "title": "The sign who fakes being fine the best",
+ "caption": "The sign who fakes being fine the best 🎭 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign says I'm fine better than anyone. And you've believed them.",
+   "accent": [
+    "fine",
+    "believed"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "gemini",
+   "fake": "leo",
+   "text": "And number one is Leo? Wait. Change of mind. It's Gemini.",
+   "accent": [
+    "change",
+    "gemini"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "fine",
+   "text": "Gemini jokes, laughs, and talks so fast that you never notice the panic.",
+   "accent": [
+    "gemini",
+    "panic"
+   ],
+   "beats": [
+    "jokes",
+    "panic"
+   ],
+   "say": [
+    "I'M FINE :)"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "phone",
+   "text": "They send ten happy emojis while their whole world falls apart.",
+   "accent": [
+    "emojis",
+    "apart"
+   ],
+   "beats": [
+    "emojis",
+    "apart"
+   ],
+   "say": [
+    "so fun!!",
+    "you ok?",
+    "MESSAGES"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "gemini",
+   "prop": "night",
+   "text": "Then at three a.m., a hundred tabs open in their head. And nobody ever asked.",
+   "accent": [
+    "three",
+    "nobody"
+   ],
+   "beats": [
+    "three",
+    "nobody"
+   ],
+   "say": [
+    "nobody asked"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "KNEW IT. GEMINI."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

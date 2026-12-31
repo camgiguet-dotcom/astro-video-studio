@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "each-sign",
+ "series": "you-cry",
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2026-12-31",
+ "part": 2,
+ "next": "NEW SERIES TOMORROW",
+ "title": "What each sign does when you cry in front of them",
+ "caption": "What each sign does when you cry in front of them 💧 Wait for Pisces. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when you cry in front of them. Wait for Pisces.",
+   "accent": [
+    "cry",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra cancels the argument, the plans, and the whole week, just to sit beside you.",
+   "accent": [
+    "libra",
+    "beside"
+   ],
+   "beats": [
+    "cancels",
+    "beside"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "block",
+   "text": "Scorpio says nothing, but quietly blocks whoever made you cry.",
+   "accent": [
+    "scorpio",
+    "blocks"
+   ],
+   "beats": [
+    "quietly",
+    "blocks"
+   ],
+   "say": [
+    "BLOCKED"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "heart",
+   "text": "Sagittarius tells a terrible joke, then worse ones, until you finally laugh.",
+   "accent": [
+    "sagittarius",
+    "laugh"
+   ],
+   "beats": [
+    "joke",
+    "laugh"
+   ],
+   "say": [
+    "LAUGH METER"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "list",
+   "text": "Capricorn has no idea what to say, so they make you a five step plan.",
+   "accent": [
+    "capricorn",
+    "plan"
+   ],
+   "beats": [
+    "five",
+    "plan"
+   ],
+   "say": [
+    "YOUR PLAN"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "phone",
+   "text": "Aquarius gets awkward, then texts you at midnight: I'm here. Always.",
+   "accent": [
+    "aquarius",
+    "here"
+   ],
+   "beats": [
+    "awkward",
+    "here"
+   ],
+   "say": [
+    "you ok?",
+    "I'm here. Always.",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "rain",
+   "text": "Pisces cries harder than you, and somehow you end up comforting them.",
+   "accent": [
+    "pisces",
+    "comforting"
+   ],
+   "beats": [
+    "cries",
+    "comforting"
+   ],
+   "say": [
+    "it's ok, I'm here"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. I CRIED."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want a new one? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "format": "portrait",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "variant": "portrait",
+ "sign": "pisces",
+ "hashtags": [
+  "#pisces",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2026-12-31",
+ "next": "YOUR SIGN IS NEXT",
+ "title": "Pisces aren't clingy. They remember.",
+ "caption": "Pisces aren't clingy. They just remember. 🐟",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Pisces aren't clingy. They just remember everything about you.",
+   "accent": [
+    "pisces",
+    "remember"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They smile, and they remember every tiny thing you ever told them.",
+   "accent": [
+    "smile",
+    "every"
+   ],
+   "hud": [
+    "DETAILS SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They text you happy birthday at midnight, with a whole paragraph.",
+   "accent": [
+    "birthday",
+    "paragraph"
+   ],
+   "beats": [
+    "birthday",
+    "paragraph"
+   ],
+   "say": [
+    "HAPPY BIRTHDAY!!",
+    "omg that's so sweet",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "And when they finally leave, they hold the door open a little longer.",
+   "accent": [
+    "leave",
+    "longer"
+   ],
+   "beats": [
+    "leave",
+    "longer"
+   ],
+   "say": [
+    "LOVE",
+    "GONE",
+    "STAYED"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them clingy, needy, too attached.",
+   "accent": [
+    "clingy",
+    "needy",
+    "attached"
+   ],
+   "labels": [
+    "clingy",
+    "needy",
+    "attached"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just love with their whole heart, and it shows louder than they planned.",
+   "accent": [
+    "louder"
+   ],
+   "hud": [
+    "LOVE",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Pisces, comment your birthday.",
+   "accent": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
