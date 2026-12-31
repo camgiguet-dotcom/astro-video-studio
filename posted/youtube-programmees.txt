@@ -44,3 +44,4 @@
 2026-12-29 portrait-gemini-not-flaky
 2026-12-30 each-sign-you-cry-part1
 2026-12-30 portrait-gemini-indecisive
+2026-12-31 each-sign-you-cry-part2
