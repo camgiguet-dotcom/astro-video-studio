@@ -1,0 +1,133 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "sign": "libra",
+ "next": "TOMORROW: SCORPIO",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#libra",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2027-01-01",
+ "title": "POV: you're in love with a Libra",
+ "caption": "POV: you're in love with a Libra ♎ Tag your Libra",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, you're in love with a Libra.",
+   "accent": [
+    "libra"
+   ],
+   "beats": [
+    "love"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They ask where to eat, then say they don't mind. They absolutely mind.",
+   "accent": [
+    "mind"
+   ],
+   "beats": [
+    "eat",
+    "mind"
+   ],
+   "say": [
+    "RESTAURANTS"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "They remember the tiny thing you said once, and buy it for you.",
+   "accent": [
+    "tiny",
+    "buy"
+   ],
+   "beats": [
+    "tiny",
+    "buy"
+   ],
+   "say": [
+    "YOU MENTIONED IT"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "balance",
+   "text": "In every fight, they explain both sides. Yours first, always.",
+   "accent": [
+    "fight",
+    "yours"
+   ],
+   "beats": [
+    "fight",
+    "yours"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "fine",
+   "text": "They hate conflict so much, they'll say it's fine and need a week.",
+   "accent": [
+    "conflict",
+    "fine"
+   ],
+   "beats": [
+    "conflict",
+    "week"
+   ],
+   "say": [
+    "IT'S FINE :)"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send you three outfits and ask which one. They already chose.",
+   "accent": [
+    "outfits",
+    "chose"
+   ],
+   "beats": [
+    "outfits",
+    "chose"
+   ],
+   "say": [
+    "1, 2 or 3?",
+    "2 obviously",
+    "OUTFITS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Libras, comment if this is you.",
+   "accent": [
+    "libras",
+    "comment"
+   ],
+   "bubble": "I'M JUST FAIR"
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Scorpio is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

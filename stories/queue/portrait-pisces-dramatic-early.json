@@ -1,0 +1,136 @@
+{
+ "format": "portrait",
+ "variant": "portrait",
+ "sign": "pisces",
+ "next": "YOUR SIGN IS NEXT",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#pisces",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2027-01-01",
+ "title": "Pisces aren't dramatic. They feel it first.",
+ "caption": "Pisces aren't dramatic. They feel it first. 🐟",
+ "scenes": [
+  {
+   "id": "s1",
+   "scene": "scan",
+   "text": "Pisces aren't dramatic. They just felt it three days before you did.",
+   "accent": [
+    "pisces",
+    "dramatic"
+   ],
+   "hud": [
+    "PROFILE",
+    "???"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "memory",
+   "text": "They notice the tiny change in your voice, your smile, your pause.",
+   "accent": [
+    "smile",
+    "voice"
+   ],
+   "hud": [
+    "CHANGES SAVED",
+    ""
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "vignette",
+   "prop": "rain",
+   "text": "Then they ask if you're okay, and you say yes, and they know.",
+   "accent": [
+    "okay",
+    "know"
+   ],
+   "beats": [
+    "okay",
+    "know"
+   ],
+   "say": [
+    "I'm fine"
+   ]
+  },
+  {
+   "id": "s3b",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "They stay at the party until everyone is okay, then leave quietly.",
+   "accent": [
+    "party",
+    "quietly"
+   ],
+   "beats": [
+    "party",
+    "quietly"
+   ],
+   "say": [
+    "PEOPLE",
+    "SAFE",
+    "WORRIED"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "labels",
+   "text": "People call them dramatic, emotional, dreamy.",
+   "accent": [
+    "dramatic",
+    "emotional",
+    "dreamy"
+   ],
+   "labels": [
+    "dramatic",
+    "emotional",
+    "dreamy"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "flash",
+   "text": "They're not.",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "loud",
+   "text": "They just hear everything the room is not saying, and it gets louder.",
+   "accent": [
+    "everything",
+    "louder"
+   ],
+   "hud": [
+    "FEELINGS",
+    "x10"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "wheel",
+   "text": "Pisces, comment your birthday.",
+   "accent": [
+    "birthday"
+   ],
+   "bubble": "FEB 19"
+  },
+  {
+   "id": "s8",
+   "scene": "finale",
+   "text": "Want your sign? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
