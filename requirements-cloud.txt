@@ -1,3 +1,4 @@
 chatterbox-tts==0.1.7
 faster-whisper
 setuptools<81
+av==18.1.1
