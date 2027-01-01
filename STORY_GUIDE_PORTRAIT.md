@@ -1,6 +1,6 @@
 # Guide des histoires — format PORTRAIT (néon, style MindLoop) — depuis le 2026-12-01
 
-Planning (Camille, 2026-12-07) : **OBJECTIF N°1 = GAGNER DES ABONNÉS.** 4 vidéos par jour, liste donnée par `python3 scripts/pick_concepts.py` (la suivre À LA LETTRE). Anglais uniquement. **ARRÊTÉS : horoscope, top3, flags, tarot, about, compatibilité.**
+Planning (Camille, 2026-12-07) : **OBJECTIF N°1 = GAGNER DES ABONNÉS.** 3 vidéos par jour (depuis le 2027-01-01 ; YouTube n'en reçoit qu'UNE, le pov), liste donnée par `python3 scripts/pick_concepts.py` (la suivre À LA LETTRE). Anglais uniquement. **ARRÊTÉS : mystery (sauf une partie 2 demandée par pick_concepts), horoscope, top3, flags, tarot, about, compatibilité.**
 
 ## CE QUE DISENT LES STATS (analyse du 2026-12-15, 66 vidéos Instagram + 47 YouTube) — à appliquer
 - YouTube marche (1 000-1 900 vues par vidéo). Instagram bloque à ~150 vues sauf quand la 1re seconde accroche : les vidéos qui ont percé (1 300-4 500 vues) ont toutes moins de 45 % de swipe.

@@ -1,10 +1,10 @@
-"""Concepts du jour : 4 vidéos, objectif n°1 = gagner des ABONNÉS (Camille, 2026-12-07).
+"""Concepts du jour : 3 vidéos (Camille, 2027-01-01 ; mystery arrêté, format le plus faible), objectif n°1 = gagner des ABONNÉS (Camille, 2026-12-07).
 
 Séries en 2 parties, la partie 2 sort le LENDEMAIN de la partie 1 :
   - each-sign : partie 1 = aries→virgo, partie 2 = libra→pisces (même thème)
   - mystery   : partie 1 = n°3 et n°2 (le n°1 est gardé secret), partie 2 = le n°1 (machine à sous)
-Jour « partie 1 » : each-sign P1 + mystery P1 + pov + portrait (month arrêté le 2026-12-15)
-Jour « partie 2 » : each-sign P2 + mystery P2 + pov + portrait
+Jour « partie 1 » : each-sign P1 + pov + portrait
+Jour « partie 2 » : each-sign P2 + pov + portrait (si un mystery P1 est sorti la veille, sa P2 remplace le portrait)
 Si la partie 1 d'hier n'existe pas (jour raté), on recommence une partie 1.
 Usage : python3 scripts/pick_concepts.py [AAAA-MM-JJ]"""
 import datetime as dt, glob, json, os, random, sys
@@ -51,13 +51,12 @@ if my_file:
     rv = my.get('reveal') or {}
     lines.append(f'mystery PART 2 : continue {my_file} (same theme « {my.get("series")} »), number one = {rv.get("sign")}, fake = {rv.get("fake")}, '
                  f'yesterday number three = {my.get("rank3")}, number two = {my.get("rank2")}, "part": 2')
-else:
-    lines.append('mystery PART 1 : new theme, signs from pick_signs.py, reveal number three and number two ONLY, keep number one secret in "reveal", "part": 1')
 lines.append(f'pov : sign = {pov_sign(day)} ; finale teases tomorrow\'s sign = {pov_sign((dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat())}')
 # 2026-12-15 : « month babies » arrêté (stats IG : 60-73 % de swipe, 3-7 s regardées, le pire format) -> portrait tous les jours
-lines.append('portrait : sign from pick_signs.py (rank1)')
+if not my_file:
+    lines.append('portrait : sign from pick_signs.py (rank1)')
 
-head, tail = lines[:2], lines[2:]
+head, tail = lines[:1], lines[1:]
 random.Random(day).shuffle(tail)
 picked = head + tail
 plan = os.path.join(ROOT, 'stories', 'plan', day + '.txt')

@@ -2,7 +2,7 @@
 
 Secrets : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN ; GH_TOKEN pour lire les Releases.
   python3 scripts/publish_youtube.py --kind horoscope|other     -> publie 1 vidéo
-  python3 scripts/publish_youtube.py --kind schedule            -> envoie les 2 vidéos du jour, PROGRAMMÉES vers 20:00 et 22:00
+  python3 scripts/publish_youtube.py --kind schedule            -> envoie LA vidéo du jour, PROGRAMMÉE vers 20:00
                                                                    (heure de Paris), comme les chaînes horreur et géo
   python3 scripts/publish_youtube.py --check                    -> vérifie juste l'accès
 Liste des vidéos déjà publiées : posted/youtube.txt.
@@ -15,8 +15,8 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'camgiguet-dotcom/astro-video-studio'
 START = os.environ.get('START_TAG', 'videos-20261130')
 POSTED = 'posted/youtube.txt'
 SCHEDULED = 'posted/youtube-programmees.txt'  # « AAAA-MM-JJ nom » : vidéos programmées ce jour-là
-SLOTS = [(20, 0), (22, 0)]  # heure de Paris : vers 20:00 puis vers 22:00 (± 25 min selon le jour), Camille 2026-12-07
-ORDER = ['horoscope', 'each-sign', 'portrait', 'pov', 'mystery', 'month', 'top3', 'flags', 'ranking', 'about', 'tarot']  # YouTube = les 2 meilleurs formats (stats 07/12) : 12 signes + portrait (ou POV les jours sans portrait)
+SLOTS = [(20, 0)]  # 1 SEULE vidéo par jour (Camille, 2027-01-01 : chaîne coupée du flux Shorts depuis le 21/12). Vues normales revenues -> remettre [(20, 0), (22, 0)]
+ORDER = ['pov', 'portrait', 'each-sign', 'mystery', 'horoscope', 'month', 'top3', 'flags', 'ranking', 'about', 'tarot']  # 1 par jour = le meilleur format (pov : 1 413 vues médianes) ; jamais les 2 moitiés d'each-sign au même titre
 KIND = sys.argv[sys.argv.index('--kind') + 1] if '--kind' in sys.argv else 'other'
 TODAY = time.strftime('%Y-%m-%d', time.gmtime())
 
