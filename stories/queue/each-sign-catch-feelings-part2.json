@@ -1,0 +1,156 @@
+{
+ "format": "portrait",
+ "variant": "each-sign",
+ "part": 2,
+ "series": "catch-feelings",
+ "next": "NEW SERIES TOMORROW",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2027-01-02",
+ "title": "What each sign does when they catch feelings",
+ "caption": "What each sign does when they catch feelings 💘 Pisces is a lot. Which one are you?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "intro12",
+   "text": "What each sign does when they catch feelings. Wait for Pisces.",
+   "accent": [
+    "feelings",
+    "pisces"
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "vignette",
+   "sign": "libra",
+   "prop": "balance",
+   "text": "Libra suddenly can't decide anything, except that they want to see you again.",
+   "accent": [
+    "libra",
+    "again"
+   ],
+   "beats": [
+    "decide",
+    "again"
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "vignette",
+   "sign": "scorpio",
+   "prop": "eye",
+   "text": "Scorpio goes cold and mysterious on purpose. Secretly, they watch your every reply.",
+   "accent": [
+    "scorpio",
+    "reply"
+   ],
+   "beats": [
+    "cold",
+    "reply"
+   ],
+   "say": [
+    "NOTED"
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "vignette",
+   "sign": "sagittarius",
+   "prop": "trip",
+   "text": "Sagittarius invites you on a spontaneous trip, then panics about what it means.",
+   "accent": [
+    "sagittarius",
+    "trip"
+   ],
+   "beats": [
+    "trip",
+    "panics"
+   ],
+   "say": [
+    "ONE TICKET?"
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "vignette",
+   "sign": "capricorn",
+   "prop": "work",
+   "text": "Capricorn puts you in their schedule. That's how you know it's serious.",
+   "accent": [
+    "capricorn",
+    "schedule"
+   ],
+   "beats": [
+    "puts",
+    "serious"
+   ],
+   "say": [
+    "PRIORITY"
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "vignette",
+   "sign": "aquarius",
+   "prop": "door",
+   "text": "Aquarius talks about everything except feelings, but keeps staying an hour longer.",
+   "accent": [
+    "aquarius",
+    "longer"
+   ],
+   "beats": [
+    "everything",
+    "longer"
+   ],
+   "say": [
+    "LEAVING",
+    "STILL HERE",
+    "LEAVING"
+   ]
+  },
+  {
+   "id": "s12",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "night",
+   "text": "Pisces plans your wedding at three a.m. and still says we're just friends.",
+   "accent": [
+    "pisces",
+    "wedding"
+   ],
+   "beats": [
+    "wedding",
+    "friends"
+   ],
+   "say": [
+    "we're just friends"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Which one is you? Comment your sign.",
+   "accent": [
+    "you",
+    "comment"
+   ],
+   "bubble": "PISCES. OBVIOUSLY."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Your sign isn't here? Follow, and I'll see you tomorrow for the other half.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}

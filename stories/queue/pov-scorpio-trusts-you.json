@@ -1,0 +1,141 @@
+{
+ "format": "portrait",
+ "variant": "pov",
+ "sign": "scorpio",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#scorpio",
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok"
+ ],
+ "date": "2027-01-02",
+ "title": "POV: a Scorpio finally trusts you",
+ "caption": "POV: a Scorpio finally trusts you 🦂 Tag your Scorpio",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "pov",
+   "text": "POV, a Scorpio finally trusts you.",
+   "accent": [
+    "scorpio",
+    "trusts"
+   ],
+   "beats": [
+    "trusts"
+   ]
+  },
+  {
+   "id": "v1",
+   "scene": "vignette",
+   "prop": "phone",
+   "text": "They send you a voice note, just to say goodnight. Scorpios never send voice notes.",
+   "accent": [
+    "voice",
+    "never"
+   ],
+   "beats": [
+    "voice",
+    "never"
+   ],
+   "say": [
+    "voice note 0:42",
+    "WOW",
+    "MESSAGES"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "vignette",
+   "prop": "list",
+   "text": "They tell you the thing they've never told anyone.",
+   "accent": [
+    "thing",
+    "anyone"
+   ],
+   "beats": [
+    "thing",
+    "anyone"
+   ],
+   "say": [
+    "SECRETS"
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "vignette",
+   "prop": "eye",
+   "text": "They stop studying you. They finally just look at you, and smile.",
+   "accent": [
+    "studying",
+    "look"
+   ],
+   "beats": [
+    "studying",
+    "look"
+   ],
+   "say": [
+    "SAFE"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "vignette",
+   "prop": "door",
+   "text": "The door you couldn't open for months? It's wide open now.",
+   "accent": [
+    "door",
+    "open"
+   ],
+   "beats": [
+    "door",
+    "open"
+   ],
+   "say": [
+    "TRUST",
+    "OPEN",
+    "CLOSED"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "vignette",
+   "prop": "heart",
+   "text": "Suddenly you're their person. The one they text first, every single morning.",
+   "accent": [
+    "person",
+    "first"
+   ],
+   "beats": [
+    "person",
+    "first"
+   ],
+   "say": [
+    "YOURS"
+   ]
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Scorpios, comment if this is you.",
+   "accent": [
+    "scorpios",
+    "comment"
+   ],
+   "bubble": "TRUST IS EARNED."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Dating a Sagittarius is tomorrow. Follow, and I'll see you there.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ],
+ "next": "TOMORROW: SAGITTARIUS"
+}

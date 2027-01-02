@@ -1,0 +1,119 @@
+{
+ "format": "portrait",
+ "variant": "ranking",
+ "part": 2,
+ "series": "go-silent",
+ "next": "NEW TOP 3 TOMORROW",
+ "speed": 1.05,
+ "tight": true,
+ "gap": 0.2,
+ "hashtags": [
+  "#zodiacsigns",
+  "#astrology",
+  "#psychologytiktok",
+  "#zodiac"
+ ],
+ "date": "2027-01-02",
+ "title": "The 3 signs who vanish without a word",
+ "caption": "The 3 signs who vanish without a word 👻 Did you guess right?",
+ "scenes": [
+  {
+   "id": "h",
+   "scene": "podium",
+   "text": "One sign disappears the fastest. And you probably chased them anyway.",
+   "accent": [
+    "disappears",
+    "chased"
+   ]
+  },
+  {
+   "id": "r1",
+   "scene": "slot",
+   "sign": "pisces",
+   "fake": "libra",
+   "text": "And number one is Libra? Wait. Change of mind. It's Pisces.",
+   "accent": [
+    "change",
+    "pisces"
+   ]
+  },
+  {
+   "id": "r1b",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "mute",
+   "text": "Pisces doesn't say goodbye. They just fade, one unanswered message at a time.",
+   "accent": [
+    "pisces",
+    "fade"
+   ],
+   "beats": [
+    "goodbye",
+    "fade"
+   ],
+   "say": [
+    "SEEN"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1c",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "rain",
+   "text": "They feel too much, so they hide, and secretly hope you'll come find them.",
+   "accent": [
+    "feel",
+    "find"
+   ],
+   "beats": [
+    "feel",
+    "find"
+   ],
+   "say": [
+    "are you okay?"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "r1d",
+   "scene": "vignette",
+   "sign": "pisces",
+   "prop": "phone",
+   "text": "Then months later, a sweet message arrives at midnight. As if they never left.",
+   "accent": [
+    "months",
+    "never"
+   ],
+   "beats": [
+    "months",
+    "left"
+   ],
+   "say": [
+    "I miss you",
+    "hey you",
+    "MESSAGES"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "c",
+   "scene": "wheel",
+   "text": "Did you guess right? Comment your sign.",
+   "accent": [
+    "guess",
+    "comment"
+   ],
+   "bubble": "PISCES. I KNEW IT."
+  },
+  {
+   "id": "f",
+   "scene": "finale",
+   "text": "Want the next top three? Follow, and I'll see you tomorrow.",
+   "accent": [
+    "follow",
+    "tomorrow"
+   ]
+  }
+ ]
+}
